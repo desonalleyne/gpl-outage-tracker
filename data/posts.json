@@ -1,5 +1,59 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1795902519",
+  "fb_time": 1795902519,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- WEST DEMERARA",
+  "published": "2026-11-28T21:48:39+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- WEST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers in sections of Leonora, Tuschen and Meter-Meer-Zorg that due to a feeder going offline, you are currently experiencing a service interruption.\n\nOur teams are working towards restoring power to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 1,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-11-28T21:50:03.728044+00:00",
+  "type": "unplanned",
+  "region": "West Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Leonora"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1795902341",
+  "fb_time": 1795902341,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST BANK DEMERARA",
+  "published": "2026-11-28T21:45:41+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST BANK DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Grove to Nandy Park that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring power in the shortest possible time.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 5,
+  "comments": 8,
+  "shares": 1,
+  "captured_at": "2026-11-28T21:50:03.728044+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Grove to Nandy Park"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1795890571",
   "fb_time": 1795890571,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +62,7 @@
   "text": "WATCH || Vice-President Dr Bharrat Jagdeo, speaking at the GMSA’s 31st Annual Presentation of Awards and Dinner, highlighted that peak electricity demand has surged from 130 MW to 268 MW, driven by rising household incomes and business expansion, while available generation capacity has increased from 115 MW to 255 MW.\n\n#PuttingPeopleFirst #MOPUA #EnergySecurity #PoweringGuyana #GuyanaDevelopment #ElectricityExpansion #PPPC",
   "images": [],
   "reactions": 0,
-  "comments": 1,
+  "comments": 2,
   "shares": 0,
   "captured_at": "2026-11-28T18:30:03.615415+00:00",
   "type": "other",
@@ -53,8 +107,8 @@
   "published": "2026-11-28T18:08:52+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Low Lands to Bygeval that you are experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring power to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 18,
-  "comments": 16,
+  "reactions": 19,
+  "comments": 18,
   "shares": 6,
   "captured_at": "2026-11-28T18:10:02.915085+00:00",
   "type": "unplanned",
