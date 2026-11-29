@@ -24,7 +24,8 @@
    "Garden of Eden"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795975151",
@@ -50,7 +51,8 @@
    "Garden of Eden"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795973310",
@@ -83,7 +85,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 31,
+  "missing_runs": 32,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T19:00:03.635729+00:00"
  },
@@ -156,7 +158,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 109,
+  "missing_runs": 110,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -181,7 +183,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 109,
+  "missing_runs": 110,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -209,7 +211,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 193,
+  "missing_runs": 194,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -238,7 +240,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 181,
+  "missing_runs": 182,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T06:30:03.621433+00:00"
  },
@@ -269,7 +271,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 193,
+  "missing_runs": 194,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -298,7 +300,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 201,
+  "missing_runs": 202,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -325,7 +327,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 197,
+  "missing_runs": 198,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:10:03.224520+00:00"
  },
@@ -355,7 +357,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 232,
+  "missing_runs": 233,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -386,7 +388,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 208,
+  "missing_runs": 209,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -417,7 +419,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 222,
+  "missing_runs": 223,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -457,7 +459,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
   ],
-  "reactions": 207,
+  "reactions": 211,
   "comments": 218,
   "shares": 188,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
@@ -497,7 +499,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
@@ -530,7 +532,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 180,
+  "missing_runs": 181,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-28T22:30:03.365650+00:00"
  },
@@ -560,7 +562,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
@@ -590,7 +592,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
