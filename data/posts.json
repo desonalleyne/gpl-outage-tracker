@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1795911391",
+  "fb_time": 1795911391,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "FOR IMMEDIATE RELEASE || GPL UNDERTAKES CRITICAL MAINTENANCE TO STRENGTHEN CHRISTMAS GENERATION AVAILABILITY",
+  "published": "2026-11-29T00:16:31+00:00",
+  "text": "FOR IMMEDIATE RELEASE || GPL UNDERTAKES CRITICAL MAINTENANCE TO STRENGTHEN CHRISTMAS GENERATION AVAILABILITY\n\nGuyana Power and Light Inc. (GPL) has commenced essential maintenance on several of its larger generating units to ensure they are fully operational and available to meet electricity demand during the Christmas season.\n\nThe maintenance exercise will be conducted over a 72-hour period, from November 28 to November 30, 2026.\n\nWhile these units are temporarily removed from service for maintenance, the reduction in available generation capacity will result in periodic outages across the Demerara-Berbice Interconnected System (DBIS).\n\nThe maintenance cannot be deferred, as it is critical to ensuring that the generating units are fully operational and available to meet electricity demand during the Christmas season, particularly amid the current El Niño phenomenon.\n\nGPL’s technical teams will work continuously throughout the 72-hour period to complete the maintenance safely and within the shortest possible time. Every effort will also be made to minimise the duration and frequency of outages while the work is underway.\n\nThe work being undertaken is necessary to strengthen generation availability and support a more reliable electricity supply throughout the festive season.\n\nGPL recognises the inconvenience customers may experience during this period and is making every effort to ensure reliable electricity supply is restored and maintained for all customers.\n\nGPL thanks its customers for their patience, understanding and continued support.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
+  ],
+  "reactions": 1,
+  "comments": 1,
+  "shares": 5,
+  "captured_at": "2026-11-29T00:20:03.775421+00:00",
+  "type": "planned",
+  "region": "Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Planned works",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1795904634",
   "fb_time": 1795904634,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +32,7 @@
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Lusignan to Success that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring power in the shortest possible time.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
   "reactions": 63,
-  "comments": 68,
+  "comments": 70,
   "shares": 10,
   "captured_at": "2026-11-28T22:25:03.308512+00:00",
   "type": "unplanned",
@@ -55,7 +79,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 23,
+  "missing_runs": 24,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-28T22:30:03.365650+00:00"
  },
@@ -67,8 +91,8 @@
   "published": "2026-11-28T21:48:39+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- WEST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers in sections of Leonora, Tuschen and Meter-Meer-Zorg that due to a feeder going offline, you are currently experiencing a service interruption.\n\nOur teams are working towards restoring power to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 78,
-  "comments": 109,
+  "reactions": 80,
+  "comments": 110,
   "shares": 23,
   "captured_at": "2026-11-28T21:50:03.728044+00:00",
   "type": "unplanned",
