@@ -7,7 +7,7 @@
   "published": "2026-11-29T17:59:11+00:00",
   "text": "ADVISORY – EMERGENCY SERVICE INTERRUPTION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that they are currently experiencing an interruption in electricity supply:\n\n- Enmore to Victoria\n- Water Street, Lombard Street, Alexander Village and River View\n- Columbia to Central Mahaicony\n\nThe service interruption is necessary to facilitate emergency works at the Garden of Eden Substation to replace a defective fuel pump.\n\nGPL’s technical teams are working to complete the necessary works and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 22,
+  "reactions": 23,
   "comments": 14,
   "shares": 4,
   "captured_at": "2026-11-29T18:00:03.493027+00:00",
@@ -56,7 +56,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T19:00:03.635729+00:00"
  },
@@ -129,7 +129,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 82,
+  "missing_runs": 83,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -154,7 +154,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 82,
+  "missing_runs": 83,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -182,7 +182,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 166,
+  "missing_runs": 167,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -211,7 +211,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 154,
+  "missing_runs": 155,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T06:30:03.621433+00:00"
  },
@@ -242,7 +242,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 166,
+  "missing_runs": 167,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -271,7 +271,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 174,
+  "missing_runs": 175,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -298,7 +298,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 170,
+  "missing_runs": 171,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:10:03.224520+00:00"
  },
@@ -328,7 +328,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 205,
+  "missing_runs": 206,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -359,7 +359,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 181,
+  "missing_runs": 182,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -390,7 +390,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 195,
+  "missing_runs": 196,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -432,7 +432,7 @@
   ],
   "reactions": 207,
   "comments": 217,
-  "shares": 185,
+  "shares": 186,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
   "type": "planned",
   "region": "Demerara",
