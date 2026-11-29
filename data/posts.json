@@ -25,7 +25,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -37,8 +37,8 @@
   "published": "2026-11-29T01:33:08+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Better Hope to Success and Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 25,
-  "comments": 29,
+  "reactions": 26,
+  "comments": 34,
   "shares": 7,
   "captured_at": "2026-11-29T01:35:03.541644+00:00",
   "type": "unplanned",
@@ -65,8 +65,8 @@
   "published": "2026-11-29T01:30:09+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- GEORGETOWN \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers at East & West Ruimveldt, La Penitence, North East La Penitence and Albouystown are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring power to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 26,
-  "comments": 40,
+  "reactions": 27,
+  "comments": 43,
   "shares": 11,
   "captured_at": "2026-11-29T01:35:03.541644+00:00",
   "type": "unplanned",
@@ -95,7 +95,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/930699806_122214689576585308_7854366907585150682_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-nTzY1VX0BwQ7kNvwE9Ohxg&_nc_oc=Adr8xYhYW-ACrTAPSFaMsubauxIR6c9_rPCvogYnuyQeEHIvunRy38gICOs9hrvI7Yc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=faiSErIlVedw-mhit_fEzA&oh=00_AQUSQ-XWYCRh46ggPma9tELKzR7kwfA1osUPlBfYnCzSrA&oe=6B115F66"
   ],
-  "reactions": 35,
+  "reactions": 36,
   "comments": 41,
   "shares": 18,
   "captured_at": "2026-11-29T01:25:03.786058+00:00",
@@ -121,9 +121,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
   ],
-  "reactions": 149,
-  "comments": 181,
-  "shares": 142,
+  "reactions": 153,
+  "comments": 182,
+  "shares": 144,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
   "type": "planned",
   "region": "Demerara",
@@ -143,7 +143,7 @@
   "published": "2026-11-28T22:23:54+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Lusignan to Success that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring power in the shortest possible time.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 81,
+  "reactions": 82,
   "comments": 89,
   "shares": 14,
   "captured_at": "2026-11-28T22:25:03.308512+00:00",
