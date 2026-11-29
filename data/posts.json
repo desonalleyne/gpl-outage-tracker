@@ -7,9 +7,9 @@
   "published": "2026-11-29T17:59:11+00:00",
   "text": "ADVISORY – EMERGENCY SERVICE INTERRUPTION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that they are currently experiencing an interruption in electricity supply:\n\n- Enmore to Victoria\n- Water Street, Lombard Street, Alexander Village and River View\n- Columbia to Central Mahaicony\n\nThe service interruption is necessary to facilitate emergency works at the Garden of Eden Substation to replace a defective fuel pump.\n\nGPL’s technical teams are working to complete the necessary works and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 14,
-  "comments": 12,
-  "shares": 3,
+  "reactions": 18,
+  "comments": 13,
+  "shares": 4,
   "captured_at": "2026-11-29T18:00:03.493027+00:00",
   "type": "unplanned",
   "region": null,
@@ -33,8 +33,8 @@
   "published": "2026-11-29T17:28:30+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in South Ruimveldt, North Ruimveldt, Tucville, Lamaha Park, Lamaha Springs, Guyhoc Park, Guyhoc Gardens, Roxanne Burnham Gardens and Shirley Field Ridley Square that they are currently experiencing an interruption in electricity supply due to a distribution feeder going offline.\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 24,
-  "comments": 27,
+  "reactions": 25,
+  "comments": 29,
   "shares": 1,
   "captured_at": "2026-11-29T17:30:03.878797+00:00",
   "type": "unplanned",
@@ -126,7 +126,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 77,
+  "missing_runs": 78,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -151,7 +151,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 77,
+  "missing_runs": 78,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -179,7 +179,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 161,
+  "missing_runs": 162,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -208,7 +208,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 149,
+  "missing_runs": 150,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T06:30:03.621433+00:00"
  },
@@ -239,7 +239,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 161,
+  "missing_runs": 162,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -268,7 +268,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 169,
+  "missing_runs": 170,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -295,7 +295,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 165,
+  "missing_runs": 166,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:10:03.224520+00:00"
  },
@@ -325,7 +325,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 200,
+  "missing_runs": 201,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -356,7 +356,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 176,
+  "missing_runs": 177,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -387,7 +387,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 190,
+  "missing_runs": 191,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
