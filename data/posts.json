@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1795923051",
+  "fb_time": 1795923051,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA)",
+  "published": "2026-11-29T03:30:51+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Windsor Forest and surrounding environs that they are currently experiencing an interruption in electricity supply due to a section of the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 2,
+  "comments": 2,
+  "shares": 1,
+  "captured_at": "2026-11-29T03:35:03.760863+00:00",
+  "type": "unplanned",
+  "region": "West Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1795916334",
   "fb_time": 1795916334,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -25,7 +49,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 17,
+  "missing_runs": 18,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -37,9 +61,9 @@
   "published": "2026-11-29T01:33:08+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Better Hope to Success and Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 33,
+  "reactions": 34,
   "comments": 53,
-  "shares": 8,
+  "shares": 9,
   "captured_at": "2026-11-29T01:35:03.541644+00:00",
   "type": "unplanned",
   "region": "East Coast Demerara",
@@ -84,7 +108,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -99,8 +123,8 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/930699806_122214689576585308_7854366907585150682_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-nTzY1VX0BwQ7kNvwE9Ohxg&_nc_oc=Adr8xYhYW-ACrTAPSFaMsubauxIR6c9_rPCvogYnuyQeEHIvunRy38gICOs9hrvI7Yc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=faiSErIlVedw-mhit_fEzA&oh=00_AQUSQ-XWYCRh46ggPma9tELKzR7kwfA1osUPlBfYnCzSrA&oe=6B115F66"
   ],
   "reactions": 42,
-  "comments": 45,
-  "shares": 20,
+  "comments": 46,
+  "shares": 21,
   "captured_at": "2026-11-29T01:25:03.786058+00:00",
   "type": "update",
   "region": "Demerara",
@@ -124,9 +148,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
   ],
-  "reactions": 167,
+  "reactions": 168,
   "comments": 186,
-  "shares": 157,
+  "shares": 158,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
   "type": "planned",
   "region": "Demerara",
@@ -163,7 +187,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795904028",
@@ -194,7 +219,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 45,
+  "missing_runs": 46,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-28T22:30:03.365650+00:00"
  },
@@ -223,7 +248,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795902341",
@@ -250,7 +276,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795890571",
