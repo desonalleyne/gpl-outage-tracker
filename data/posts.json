@@ -53,9 +53,9 @@
   "published": "2026-11-29T09:40:11+00:00",
   "text": "ADVISORY — SERVICE INTERRUPTION (EAST BERBICE & DEMERARA)\n\nDear Customers in East Berbice and sections of Demerara, please be advised that you are currently experiencing a service interruption due to a trip on the L21 Transmission Line, which interconnects the Onverwagt and Canefield Substations. This has resulted in service interruptions affecting several areas. \n\nOur teams are actively working to determine the cause and restore electricity supply to all affected customers. \n\nWe sincerely apologise for the inconvenience caused and thank you for your patience and understanding.",
   "images": [],
-  "reactions": 22,
+  "reactions": 23,
   "comments": 14,
-  "shares": 3,
+  "shares": 4,
   "captured_at": "2026-11-29T09:45:03.086329+00:00",
   "type": "unplanned",
   "region": "East Berbice",
@@ -91,7 +91,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 67,
+  "missing_runs": 68,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -120,7 +120,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 55,
+  "missing_runs": 56,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T06:30:03.621433+00:00"
  },
@@ -151,7 +151,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 67,
+  "missing_runs": 68,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -180,7 +180,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 75,
+  "missing_runs": 76,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -207,7 +207,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 71,
+  "missing_runs": 72,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:10:03.224520+00:00"
  },
@@ -237,7 +237,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 106,
+  "missing_runs": 107,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -268,7 +268,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 82,
+  "missing_runs": 83,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -299,7 +299,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 96,
+  "missing_runs": 97,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -339,8 +339,8 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
   ],
-  "reactions": 189,
-  "comments": 202,
+  "reactions": 190,
+  "comments": 201,
   "shares": 166,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
   "type": "planned",
