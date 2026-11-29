@@ -8,7 +8,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (BERBICE) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nGPL’s technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 7,
-  "comments": 5,
+  "comments": 6,
   "shares": 1,
   "captured_at": "2026-11-29T04:50:03.471240+00:00",
   "type": "unplanned",
@@ -34,7 +34,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Craig to Providence and Heroes Highway, Agricola to Nandy Park that they are currently experiencing a service interruption due to the distribution feeders going offline. \n\nOur technical teams are working to identify the cause and restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 16,
-  "comments": 33,
+  "comments": 34,
   "shares": 5,
   "captured_at": "2026-11-29T04:35:03.913677+00:00",
   "type": "unplanned",
@@ -78,7 +78,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -104,7 +104,8 @@
   "times": [],
   "suspected_shedding": [
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795916334",
@@ -132,7 +133,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -163,7 +164,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -194,7 +195,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 25,
+  "missing_runs": 26,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -209,7 +210,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/930699806_122214689576585308_7854366907585150682_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-nTzY1VX0BwQ7kNvwE9Ohxg&_nc_oc=Adr8xYhYW-ACrTAPSFaMsubauxIR6c9_rPCvogYnuyQeEHIvunRy38gICOs9hrvI7Yc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=faiSErIlVedw-mhit_fEzA&oh=00_AQUSQ-XWYCRh46ggPma9tELKzR7kwfA1osUPlBfYnCzSrA&oe=6B115F66"
   ],
   "reactions": 43,
-  "comments": 48,
+  "comments": 49,
   "shares": 21,
   "captured_at": "2026-11-29T01:25:03.786058+00:00",
   "type": "update",
@@ -274,7 +275,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 13,
+  "missing_runs": 14,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
@@ -307,7 +308,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-28T22:30:03.365650+00:00"
  },
@@ -337,7 +338,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 13,
+  "missing_runs": 14,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
@@ -367,7 +368,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 13,
+  "missing_runs": 14,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:40:03.912169+00:00"
  },
