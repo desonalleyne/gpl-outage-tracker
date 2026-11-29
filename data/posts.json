@@ -7,8 +7,8 @@
   "published": "2026-11-29T04:45:21+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (BERBICE) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nGPL’s technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 3,
-  "comments": 1,
+  "reactions": 6,
+  "comments": 2,
   "shares": 1,
   "captured_at": "2026-11-29T04:50:03.471240+00:00",
   "type": "unplanned",
@@ -33,8 +33,8 @@
   "published": "2026-11-29T04:34:09+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Craig to Providence and Heroes Highway, Agricola to Nandy Park that they are currently experiencing a service interruption due to the distribution feeders going offline. \n\nOur technical teams are working to identify the cause and restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 12,
-  "comments": 27,
+  "reactions": 14,
+  "comments": 28,
   "shares": 5,
   "captured_at": "2026-11-29T04:35:03.913677+00:00",
   "type": "unplanned",
@@ -78,7 +78,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -91,7 +91,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Windsor Forest and surrounding environs that they are currently experiencing an interruption in electricity supply due to a section of the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 18,
-  "comments": 32,
+  "comments": 33,
   "shares": 7,
   "captured_at": "2026-11-29T03:35:03.760863+00:00",
   "type": "unplanned",
@@ -132,7 +132,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 33,
+  "missing_runs": 34,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -163,7 +163,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -194,7 +194,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 23,
+  "missing_runs": 24,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
