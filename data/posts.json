@@ -25,7 +25,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -38,7 +38,7 @@
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Better Hope to Success and Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
   "reactions": 31,
-  "comments": 44,
+  "comments": 45,
   "shares": 8,
   "captured_at": "2026-11-29T01:35:03.541644+00:00",
   "type": "unplanned",
@@ -84,7 +84,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
@@ -99,7 +99,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/930699806_122214689576585308_7854366907585150682_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-nTzY1VX0BwQ7kNvwE9Ohxg&_nc_oc=Adr8xYhYW-ACrTAPSFaMsubauxIR6c9_rPCvogYnuyQeEHIvunRy38gICOs9hrvI7Yc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=faiSErIlVedw-mhit_fEzA&oh=00_AQUSQ-XWYCRh46ggPma9tELKzR7kwfA1osUPlBfYnCzSrA&oe=6B115F66"
   ],
   "reactions": 38,
-  "comments": 42,
+  "comments": 43,
   "shares": 20,
   "captured_at": "2026-11-29T01:25:03.786058+00:00",
   "type": "update",
@@ -124,9 +124,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/926881506_122214681968585308_1224005527508066409_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ZS9HpoQB2kQ7kNvwH_G51Y&_nc_oc=AdoJtK3HkoJ2TT1XIo-QqAP9v5fJNaz4wat2cmV2Sjny_ddQS5ZVvgUH42w0v6gn_FM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=OhyzCtEOhhrLqLisL2yYAQ&oh=00_AQW6KEAITolH8b6NowJjeOj4dBEZcQCYdpFhBeVWf3a-zg&oe=6B114193"
   ],
-  "reactions": 163,
+  "reactions": 165,
   "comments": 185,
-  "shares": 153,
+  "shares": 154,
   "captured_at": "2026-11-29T00:20:03.775421+00:00",
   "type": "planned",
   "region": "Demerara",
@@ -194,7 +194,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 40,
+  "missing_runs": 41,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-28T22:30:03.365650+00:00"
  },
