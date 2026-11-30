@@ -1,5 +1,103 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796001268",
+  "fb_time": 1796001268,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — GEORGETOWN",
+  "published": "2026-11-30T01:14:28+00:00",
+  "text": "ADVISORY — GEORGETOWN\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in Charlestown, Princess and Louisa streets to North Road and Cummings Street that the service interruption being experienced is due to a feeder coming offline as a result of a generation shortfall.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-11-30T01:15:02.931659+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Charlestown",
+   "Princess",
+   "Louisa"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1796001249",
+  "fb_time": 1796001249,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — EAST COAST DEMERARA",
+  "published": "2026-11-30T01:14:09+00:00",
+  "text": "ADVISORY — EAST COAST DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Low Lands to Bygeval that the service interruption being experienced is due to a feeder coming offline as a result of a generation shortfall.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-11-30T01:15:02.931659+00:00",
+  "type": "unplanned",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Low Lands to Bygeval"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1796001229",
+  "fb_time": 1796001229,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — EAST BANK DEMERARA",
+  "published": "2026-11-30T01:13:49+00:00",
+  "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden to Grove that the service interruption being experienced is due to a feeder coming offline as a result of a generation shortfall.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-11-30T01:15:02.931659+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Garden of Eden to Grove"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1796001207",
+  "fb_time": 1796001207,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — GEORGETOWN",
+  "published": "2026-11-30T01:13:27+00:00",
+  "text": "ADVISORY — GEORGETOWN\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from North Sophia to Better Hope that the service interruption being experienced is due to a feeder coming offline as a result of a generation shortfall.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 1,
+  "comments": 2,
+  "shares": 2,
+  "captured_at": "2026-11-30T01:15:02.931659+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "North Sophia to Better Hope"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796000116",
   "fb_time": 1796000116,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -34,7 +132,9 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-11-30T01:15:02.931659+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1795997750",
@@ -44,9 +144,9 @@
   "published": "2026-11-30T00:15:50+00:00",
   "text": "ADVISORY — GEORGETOWN\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from North Sophia to Better Hope that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 37,
-  "comments": 73,
-  "shares": 6,
+  "reactions": 39,
+  "comments": 80,
+  "shares": 7,
   "captured_at": "2026-11-30T00:20:03.566497+00:00",
   "type": "unplanned",
   "region": "Georgetown",
