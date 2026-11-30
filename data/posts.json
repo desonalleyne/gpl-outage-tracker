@@ -8,7 +8,7 @@
   "text": "ADVISORY – WEST DEMERARA/EAST BANK ESSEQUIBO \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Leonora to Naamryck that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 75,
-  "comments": 128,
+  "comments": 131,
   "shares": 23,
   "captured_at": "2026-11-29T21:45:03.096867+00:00",
   "type": "unplanned",
@@ -34,8 +34,8 @@
   "published": "2026-11-29T21:41:19+00:00",
   "text": "ADVISORY – BERBICE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Moleson Creek to #76 Village that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 66,
-  "comments": 45,
+  "reactions": 67,
+  "comments": 46,
   "shares": 13,
   "captured_at": "2026-11-29T21:45:03.096867+00:00",
   "type": "unplanned",
@@ -77,7 +77,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 33,
+  "missing_runs": 34,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T21:35:02.910813+00:00"
  },
@@ -106,7 +106,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 33,
+  "missing_runs": 34,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T21:35:02.910813+00:00"
  },
@@ -141,7 +141,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T19:00:03.635729+00:00"
  },
@@ -214,7 +214,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 142,
+  "missing_runs": 143,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -239,7 +239,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 142,
+  "missing_runs": 143,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T12:30:03.250110+00:00"
  },
@@ -267,7 +267,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 226,
+  "missing_runs": 227,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -296,7 +296,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 214,
+  "missing_runs": 215,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T06:30:03.621433+00:00"
  },
@@ -327,7 +327,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 226,
+  "missing_runs": 227,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:30:03.782556+00:00"
  },
@@ -356,7 +356,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 234,
+  "missing_runs": 235,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:50:03.471240+00:00"
  },
@@ -383,7 +383,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T05:10:03.224520+00:00"
  },
@@ -413,7 +413,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 265,
+  "missing_runs": 266,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T02:15:02.865678+00:00"
  },
@@ -444,7 +444,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 241,
+  "missing_runs": 242,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T04:15:03.391307+00:00"
  },
@@ -475,7 +475,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 255,
+  "missing_runs": 256,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-29T03:05:02.899264+00:00"
  },
