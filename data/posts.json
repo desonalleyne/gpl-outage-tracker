@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/904479079_2937813889952032_4064313055459834045_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2nUb0zu-D1IQ7kNvwF8Cr3d&_nc_oc=AdoRabTDS4Ddbx0sdXXV0pM0p2t5X3F_-LMOaluD8Q0UaQ-x2F6tv7rimL4uNlAbv5s&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=K37vEbTn97_4vpAandCVfw&oh=00_AQVXNqLM_jMIhuZSwn4q4lTrS78oPsAP2fbcHpmyuIOO_g&oe=6B1408D6"
   ],
-  "reactions": 107,
-  "comments": 29,
-  "shares": 25,
+  "reactions": 112,
+  "comments": 31,
+  "shares": 26,
   "captured_at": "2026-12-01T01:40:03.589331+00:00",
   "type": "planned",
   "region": "East Coast",
@@ -48,7 +48,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
@@ -103,7 +103,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T21:10:04.100221+00:00"
  },
@@ -118,8 +118,8 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/928562950_122214895880585308_1093174185742134156_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3XLi37Y6QocQ7kNvwGfwjav&_nc_oc=Ado2V954D-si-vVwtBIfQQXyvB5HqctF8TyiuGAvQaUSNVmHwdzQS4xGdELMMokY_xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=d71s7zNUVulATIbtDzTiqQ&oh=00_AQXidlViRhqhtw6uvo_CFAQ60X_insoqrWYdsNiXkNjAyg&oe=6B138185"
   ],
   "reactions": 82,
-  "comments": 14,
-  "shares": 56,
+  "comments": 17,
+  "shares": 57,
   "captured_at": "2026-11-30T16:05:03.830088+00:00",
   "type": "other",
   "region": null,
@@ -155,7 +155,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 178,
+  "missing_runs": 179,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T16:15:03.333439+00:00"
  },
@@ -170,7 +170,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/934075556_122214886052585308_2516784819720522766_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Ps_ykokaY2UQ7kNvwH_hVWS&_nc_oc=AdrZZ6VNY_eCZxkUs0G5FhxycVKmh4ImWsnmaddLDwsl5zQg_8jj1wNReltAgV_KA8A&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=ufCh3AK-VnEU811S8JxZKQ&oh=00_AQWbxtHsiqhdNKhwT_xomD4zcQkm9B0SbPzpIaWn3WdOmg&oe=6B135C95"
   ],
   "reactions": 54,
-  "comments": 28,
+  "comments": 29,
   "shares": 8,
   "captured_at": "2026-11-30T14:25:03.853905+00:00",
   "type": "other",
