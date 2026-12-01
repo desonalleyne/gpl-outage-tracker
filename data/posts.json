@@ -46,7 +46,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -95,7 +95,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 32,
+  "missing_runs": 33,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
@@ -109,9 +109,9 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/930531827_122215010450585308_8035483990492629530_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oOr5JhqEZxsQ7kNvwGX7fDB&_nc_oc=Adoj1R08qj-oNJMyVq39CL1FDUAhWscIiFdAexuUwUbNpVykCZv-qy8CDYUQj6dZcys&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KXzZanNkZLcRtULw-b1Gxg&oh=00_AQU_lWIhRuKN-KDC7kEQzA4gj2pIhmoJVEM5q2imvYWKqA&oe=6B14B085"
   ],
-  "reactions": 17,
+  "reactions": 18,
   "comments": 7,
-  "shares": 13,
+  "shares": 14,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
   "region": "East Coast",
@@ -155,7 +155,7 @@
   "published": "2026-12-01T10:32:18+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Onverwagt to Canefield that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are currently on the ground working to restore electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 32,
+  "reactions": 33,
   "comments": 5,
   "shares": 4,
   "captured_at": "2026-12-01T10:35:03.479886+00:00",
