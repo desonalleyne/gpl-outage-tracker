@@ -7,7 +7,7 @@
   "published": "2026-12-01T18:03:39+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (DEMERARA & BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that they are currently experiencing a service interruption. \n\nOur technical teams are working to identify the cause of the interruption and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 26,
+  "reactions": 28,
   "comments": 24,
   "shares": 8,
   "captured_at": "2026-12-01T18:05:03.330814+00:00",
@@ -68,7 +68,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -117,7 +117,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
