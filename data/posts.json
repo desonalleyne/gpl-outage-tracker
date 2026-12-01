@@ -7,9 +7,9 @@
   "published": "2026-11-30T23:38:02+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION - BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Canje to Auchylne that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply as soon as possible to all affected areas.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 45,
-  "comments": 59,
-  "shares": 7,
+  "reactions": 48,
+  "comments": 72,
+  "shares": 8,
   "captured_at": "2026-11-30T23:40:03.593948+00:00",
   "type": "unplanned",
   "region": "Berbice",
@@ -39,8 +39,8 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/928562908_122214914408585308_425938602699037991_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sd3bpGOLMAgQ7kNvwFyjnUW&_nc_oc=AdpR3BEftd5-Mv7qxOPgnsLKesL8LF37bIUbjMSFOcNFdMF_NZJl4aVcrgbBD_Ne-UY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Rr3ZnYsK9i4bpsA4u759_Q&oh=00_AQW2Cw68VGgFbseTp0PkCbqEydNgXrBKrX51yhAM3EZR2w&oe=6B138D90",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/929466704_122214914498585308_5060132567519107504_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8YQYlB--HcUQ7kNvwEh8N-m&_nc_oc=AdrUv8q8UN2imPrqRWPAFDhi3rlXeG4nkh4qb13FYlXm-9sJZRHKp3odeqEZs8rBgEw&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Rr3ZnYsK9i4bpsA4u759_Q&oh=00_AQXWt9djKk92F8DNXbfa9OxQLilDgD17PouIvEZ7b2eiKA&oe=6B13A5D7"
   ],
-  "reactions": 21,
-  "comments": 19,
+  "reactions": 22,
+  "comments": 20,
   "shares": 1,
   "captured_at": "2026-11-30T19:40:03.538125+00:00",
   "type": "other",
@@ -76,7 +76,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T21:10:04.100221+00:00"
  },
@@ -90,9 +90,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/928562950_122214895880585308_1093174185742134156_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3XLi37Y6QocQ7kNvwGfwjav&_nc_oc=Ado2V954D-si-vVwtBIfQQXyvB5HqctF8TyiuGAvQaUSNVmHwdzQS4xGdELMMokY_xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=d71s7zNUVulATIbtDzTiqQ&oh=00_AQXidlViRhqhtw6uvo_CFAQ60X_insoqrWYdsNiXkNjAyg&oe=6B138185"
   ],
-  "reactions": 64,
+  "reactions": 66,
   "comments": 13,
-  "shares": 34,
+  "shares": 35,
   "captured_at": "2026-11-30T16:05:03.830088+00:00",
   "type": "other",
   "region": null,
@@ -128,7 +128,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 96,
+  "missing_runs": 97,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T16:15:03.333439+00:00"
  },
