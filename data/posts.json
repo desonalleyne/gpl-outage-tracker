@@ -7,7 +7,7 @@
   "published": "2026-12-01T15:31:05+00:00",
   "text": "UPDATE || EMERGENCY SERVICE INTERRUPTION- Essequibo Coast\n\nGuyana Power and Light Inc. (GPL) wishes to notify customers on the Essequibo Coast that incremental restoration has commenced.\n\nCureently, Anna Regina to Three Friends, Three Friends to La Union, La Union to Riverstown, Riverstown to Vilvoorden and Vilvoorden to Supenaam have been repowered as our teams continue works to restore power to all remaining affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 1,
   "shares": 2,
   "captured_at": "2026-12-01T15:35:03.631954+00:00",
@@ -92,7 +92,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
