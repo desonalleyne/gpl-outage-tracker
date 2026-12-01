@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936487794_122215001846585308_2216895078905797680_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-vxxeuYqV_QQ7kNvwG7ObTN&_nc_oc=AdpUX3UA1buxTJDE_cwN3PIeJyGhldaDPGdAjoy1glCSYkMoQ4eTPDx-7s05wGOOcL0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KDBrp1KVsOvpPYPSVgo0Lw&oh=00_AQW1TsAmDJRLSGqtOthsV-2PV4ypf0miLcp37Yq6AG7bHQ&oe=6B14A408"
   ],
-  "reactions": 4,
+  "reactions": 7,
   "comments": 1,
   "shares": 7,
   "captured_at": "2026-12-01T12:25:02.938037+00:00",
@@ -31,7 +31,7 @@
   "published": "2026-12-01T10:32:18+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Onverwagt to Canefield that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are currently on the ground working to restore electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 14,
+  "reactions": 17,
   "comments": 1,
   "shares": 4,
   "captured_at": "2026-12-01T10:35:03.479886+00:00",
@@ -79,7 +79,7 @@
   "published": "2026-12-01T09:54:41+00:00",
   "text": "ADVISORY — SERVICE RESTORATION UPDATE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that the service interruption being experienced is due to a trip of Transmission Line 21, which links Onverwagt to Canefield, West Coast Berbice.\n\nThe transmission line was returned to service at 5:38 hrs and incremental restoration has commenced. Several affected areas are being repowered, including sections of Georgetown, the East Bank and East Coast Demerara, West Coast Berbice and Berbice.\n\nOur technical teams are continuing restoration efforts until electricity is restored to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 12,
+  "reactions": 13,
   "comments": 3,
   "shares": 2,
   "captured_at": "2026-12-01T09:55:03.473169+00:00",
@@ -118,7 +118,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T12:35:03.639130+00:00"
  },
@@ -147,7 +147,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 99,
+  "missing_runs": 100,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
