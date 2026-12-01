@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936487794_122215001846585308_2216895078905797680_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-vxxeuYqV_QQ7kNvwG7ObTN&_nc_oc=AdpUX3UA1buxTJDE_cwN3PIeJyGhldaDPGdAjoy1glCSYkMoQ4eTPDx-7s05wGOOcL0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KDBrp1KVsOvpPYPSVgo0Lw&oh=00_AQW1TsAmDJRLSGqtOthsV-2PV4ypf0miLcp37Yq6AG7bHQ&oe=6B14A408"
   ],
-  "reactions": 16,
+  "reactions": 18,
   "comments": 7,
-  "shares": 10,
+  "shares": 11,
   "captured_at": "2026-12-01T12:25:02.938037+00:00",
   "type": "other",
   "region": "East Bank",
@@ -55,7 +55,7 @@
   "published": "2026-12-01T10:01:27+00:00",
   "text": "ADVISORY — SERVICE RESTORATION UPDATE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that all affected feeders have been repowered following the trip of Transmission Line 21, which links Onverwagt to Canefield, West Coast Berbice.\n\nThe transmission line was returned to service at 5:38 hrs, after which restoration commenced incrementally. Electricity has since been restored to all affected areas.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 40,
+  "reactions": 41,
   "comments": 4,
   "shares": 4,
   "captured_at": "2026-12-01T10:05:03.838603+00:00",
@@ -118,7 +118,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T12:35:03.639130+00:00"
  },
@@ -147,7 +147,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 108,
+  "missing_runs": 109,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
