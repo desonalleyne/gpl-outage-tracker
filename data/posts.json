@@ -7,7 +7,7 @@
   "published": "2026-12-01T13:56:09+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- Essequibo Coast \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers on the Essequibo Coast and Environs that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are working towards restoring electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 5,
+  "reactions": 8,
   "comments": 1,
   "shares": 3,
   "captured_at": "2026-12-01T14:00:03.696866+00:00",
@@ -44,7 +44,9 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796131915",
@@ -57,7 +59,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/930531827_122215010450585308_8035483990492629530_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oOr5JhqEZxsQ7kNvwGX7fDB&_nc_oc=Adoj1R08qj-oNJMyVq39CL1FDUAhWscIiFdAexuUwUbNpVykCZv-qy8CDYUQj6dZcys&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KXzZanNkZLcRtULw-b1Gxg&oh=00_AQU_lWIhRuKN-KDC7kEQzA4gj2pIhmoJVEM5q2imvYWKqA&oe=6B14B085"
   ],
   "reactions": 6,
-  "comments": 6,
+  "comments": 8,
   "shares": 6,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
@@ -80,7 +82,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936487794_122215001846585308_2216895078905797680_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-vxxeuYqV_QQ7kNvwG7ObTN&_nc_oc=AdpUX3UA1buxTJDE_cwN3PIeJyGhldaDPGdAjoy1glCSYkMoQ4eTPDx-7s05wGOOcL0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KDBrp1KVsOvpPYPSVgo0Lw&oh=00_AQW1TsAmDJRLSGqtOthsV-2PV4ypf0miLcp37Yq6AG7bHQ&oe=6B14A408"
   ],
-  "reactions": 26,
+  "reactions": 27,
   "comments": 9,
   "shares": 13,
   "captured_at": "2026-12-01T12:25:02.938037+00:00",
