@@ -7,9 +7,9 @@
   "published": "2026-12-01T14:40:32+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE\n\nGuyana Power and Light Inc. (GPL) wishes to notify customers between #64 and #66 villages are experiencing a sevice interruption due to the replacement of a broken pole.\n\nOur team is currently on the ground working to replace the broken pole and restore power by 12:00hrs.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 1,
+  "reactions": 2,
   "comments": 0,
-  "shares": 1,
+  "shares": 2,
   "captured_at": "2026-12-01T14:45:03.701651+00:00",
   "type": "unplanned",
   "region": "Berbice",
@@ -31,8 +31,8 @@
   "published": "2026-12-01T13:56:09+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- Essequibo Coast \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers on the Essequibo Coast and Environs that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are working towards restoring electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 14,
-  "comments": 5,
+  "reactions": 15,
+  "comments": 6,
   "shares": 3,
   "captured_at": "2026-12-01T14:00:03.696866+00:00",
   "type": "unplanned",
@@ -68,7 +68,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
@@ -82,9 +82,9 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/930531827_122215010450585308_8035483990492629530_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oOr5JhqEZxsQ7kNvwGX7fDB&_nc_oc=Adoj1R08qj-oNJMyVq39CL1FDUAhWscIiFdAexuUwUbNpVykCZv-qy8CDYUQj6dZcys&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KXzZanNkZLcRtULw-b1Gxg&oh=00_AQU_lWIhRuKN-KDC7kEQzA4gj2pIhmoJVEM5q2imvYWKqA&oe=6B14B085"
   ],
-  "reactions": 14,
+  "reactions": 15,
   "comments": 7,
-  "shares": 9,
+  "shares": 10,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
   "region": "East Coast",
