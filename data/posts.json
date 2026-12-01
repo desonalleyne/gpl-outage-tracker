@@ -46,7 +46,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -95,7 +95,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 43,
+  "missing_runs": 44,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
@@ -111,7 +111,7 @@
   ],
   "reactions": 20,
   "comments": 7,
-  "shares": 14,
+  "shares": 15,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
   "region": "East Coast",
