@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936487794_122215001846585308_2216895078905797680_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-vxxeuYqV_QQ7kNvwG7ObTN&_nc_oc=AdpUX3UA1buxTJDE_cwN3PIeJyGhldaDPGdAjoy1glCSYkMoQ4eTPDx-7s05wGOOcL0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KDBrp1KVsOvpPYPSVgo0Lw&oh=00_AQW1TsAmDJRLSGqtOthsV-2PV4ypf0miLcp37Yq6AG7bHQ&oe=6B14A408"
   ],
-  "reactions": 3,
-  "comments": 0,
-  "shares": 6,
+  "reactions": 4,
+  "comments": 1,
+  "shares": 7,
   "captured_at": "2026-12-01T12:25:02.938037+00:00",
   "type": "other",
   "region": "East Bank",
@@ -118,7 +118,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T12:35:03.639130+00:00"
  },
@@ -147,7 +147,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 98,
+  "missing_runs": 99,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
