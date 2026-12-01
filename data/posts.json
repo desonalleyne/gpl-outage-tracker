@@ -7,7 +7,7 @@
   "published": "2026-12-01T09:54:41+00:00",
   "text": "ADVISORY — SERVICE RESTORATION UPDATE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that the service interruption being experienced is due to a trip of Transmission Line 21, which links Onverwagt to Canefield, West Coast Berbice.\n\nThe transmission line was returned to service at 5:38 hrs and incremental restoration has commenced. Several affected areas are being repowered, including sections of Georgetown, the East Bank and East Coast Demerara, West Coast Berbice and Berbice.\n\nOur technical teams are continuing restoration efforts until electricity is restored to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-01T09:55:03.473169+00:00",
@@ -34,7 +34,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/904479079_2937813889952032_4064313055459834045_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2nUb0zu-D1IQ7kNvwF8Cr3d&_nc_oc=AdoRabTDS4Ddbx0sdXXV0pM0p2t5X3F_-LMOaluD8Q0UaQ-x2F6tv7rimL4uNlAbv5s&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=K37vEbTn97_4vpAandCVfw&oh=00_AQVXNqLM_jMIhuZSwn4q4lTrS78oPsAP2fbcHpmyuIOO_g&oe=6B1408D6"
   ],
   "reactions": 118,
-  "comments": 33,
+  "comments": 34,
   "shares": 28,
   "captured_at": "2026-12-01T01:40:03.589331+00:00",
   "type": "planned",
@@ -72,7 +72,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 67,
+  "missing_runs": 68,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
@@ -127,7 +127,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 155,
+  "missing_runs": 156,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T21:10:04.100221+00:00"
  },
@@ -141,9 +141,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/928562950_122214895880585308_1093174185742134156_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3XLi37Y6QocQ7kNvwGfwjav&_nc_oc=Ado2V954D-si-vVwtBIfQQXyvB5HqctF8TyiuGAvQaUSNVmHwdzQS4xGdELMMokY_xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=d71s7zNUVulATIbtDzTiqQ&oh=00_AQXidlViRhqhtw6uvo_CFAQ60X_insoqrWYdsNiXkNjAyg&oe=6B138185"
   ],
-  "reactions": 84,
+  "reactions": 85,
   "comments": 18,
-  "shares": 57,
+  "shares": 58,
   "captured_at": "2026-11-30T16:05:03.830088+00:00",
   "type": "other",
   "region": null,
