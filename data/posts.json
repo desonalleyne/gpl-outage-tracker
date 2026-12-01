@@ -83,7 +83,7 @@
   ],
   "reactions": 178,
   "comments": 41,
-  "shares": 50,
+  "shares": 51,
   "captured_at": "2026-12-01T01:40:03.589331+00:00",
   "type": "planned",
   "region": "East Coast",
@@ -120,7 +120,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 88,
+  "missing_runs": 89,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T04:30:03.175499+00:00"
  },
