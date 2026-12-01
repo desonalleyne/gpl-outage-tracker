@@ -7,9 +7,9 @@
   "published": "2026-12-01T19:41:43+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from the following areas that they are currently experiencing an interruption in electricity supply due to the distribution feeders going offline:\n\n– South & North Rumveldt, Tucville, Lamaha Park & Springs, Guyhoc Park & Gardens, Roxanne Burnam Gardens, Shirley Field Ridley Square\n– Alexander Village, River View, Rahaman Turn to Harold Street\n– Charlestown, Princess & Louisa to North Road & Cummings Street\n\nOur technical teams are working to identify the cause of this interruption and restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 2,
-  "comments": 1,
-  "shares": 1,
+  "reactions": 5,
+  "comments": 4,
+  "shares": 3,
   "captured_at": "2026-12-01T19:45:03.132563+00:00",
   "type": "unplanned",
   "region": "Georgetown",
@@ -35,7 +35,7 @@
   "published": "2026-12-01T18:03:39+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (DEMERARA & BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that they are currently experiencing a service interruption. \n\nOur technical teams are working to identify the cause of the interruption and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 33,
+  "reactions": 34,
   "comments": 30,
   "shares": 9,
   "captured_at": "2026-12-01T18:05:03.330814+00:00",
@@ -98,7 +98,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 46,
+  "missing_runs": 47,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -147,7 +147,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 69,
+  "missing_runs": 70,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
