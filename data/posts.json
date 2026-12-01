@@ -46,7 +46,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -58,7 +58,7 @@
   "published": "2026-12-01T13:56:09+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- Essequibo Coast \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers on the Essequibo Coast and Environs that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are working towards restoring electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 17,
+  "reactions": 18,
   "comments": 6,
   "shares": 3,
   "captured_at": "2026-12-01T14:00:03.696866+00:00",
@@ -95,7 +95,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 30,
+  "missing_runs": 31,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
@@ -111,7 +111,7 @@
   ],
   "reactions": 17,
   "comments": 7,
-  "shares": 12,
+  "shares": 13,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
   "region": "East Coast",
