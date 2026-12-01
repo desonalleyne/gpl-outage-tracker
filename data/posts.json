@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796163311",
+  "fb_time": 1796163311,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)",
+  "published": "2026-12-01T22:15:11+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Albert Street, Robb Street, Alberttown, Bourda, Cummingsburg and surrounding environs that they are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 1,
+  "comments": 3,
+  "shares": 1,
+  "captured_at": "2026-12-01T22:20:03.244108+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Alberttown"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796160525",
   "fb_time": 1796160525,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -9,8 +36,8 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/904319885_1791769082117767_6596985880396140735_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Y7JYkDKn3KYQ7kNvwHrBrVh&_nc_oc=Adq8MQhFt2AEFMXaByCKoQC85ormlkWyMI3j6tQ5A6CyaHqW3EklseFo3xRqcjRpYGc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=znzcFU0QDMs9Jr0IKt-KbQ&oh=00_AQUYTDJC4W4jkIxKBkamlRgAONuvyVjMSv-RuVTSLbVHjA&oe=6B1517EC"
   ],
-  "reactions": 16,
-  "comments": 13,
+  "reactions": 20,
+  "comments": 15,
   "shares": 6,
   "captured_at": "2026-12-01T21:30:03.393806+00:00",
   "type": "restored",
@@ -38,8 +65,8 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/935653023_122215056788585308_2469022276813414223_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fqXpKGzYV1cQ7kNvwESgVda&_nc_oc=AdqdSq80G_pLEdqf9JB7CrR9stRRLfgXAatcxBMJFDLPyov_VkrdsMk-G2U9TJVbD7g&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=zZMgDPEzyVCdde02thjo9g&oh=00_AQX7wA80sTkSSqzMzAo59J-40VYoriZh8kTUh_9LOWRw-Q&oe=6B15183C"
   ],
-  "reactions": 33,
-  "comments": 37,
+  "reactions": 34,
+  "comments": 38,
   "shares": 12,
   "captured_at": "2026-12-01T21:00:03.997752+00:00",
   "type": "update",
