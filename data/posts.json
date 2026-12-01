@@ -7,8 +7,8 @@
   "published": "2026-11-30T23:38:02+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION - BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Canje to Auchylne that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply as soon as possible to all affected areas.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 86,
-  "comments": 139,
+  "reactions": 87,
+  "comments": 141,
   "shares": 15,
   "captured_at": "2026-11-30T23:40:03.593948+00:00",
   "type": "unplanned",
@@ -76,7 +76,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 51,
+  "missing_runs": 52,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T21:10:04.100221+00:00"
  },
@@ -90,9 +90,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/928562950_122214895880585308_1093174185742134156_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3XLi37Y6QocQ7kNvwGfwjav&_nc_oc=Ado2V954D-si-vVwtBIfQQXyvB5HqctF8TyiuGAvQaUSNVmHwdzQS4xGdELMMokY_xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=d71s7zNUVulATIbtDzTiqQ&oh=00_AQXidlViRhqhtw6uvo_CFAQ60X_insoqrWYdsNiXkNjAyg&oe=6B138185"
   ],
-  "reactions": 69,
+  "reactions": 70,
   "comments": 13,
-  "shares": 43,
+  "shares": 44,
   "captured_at": "2026-11-30T16:05:03.830088+00:00",
   "type": "other",
   "region": null,
@@ -128,7 +128,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-11-30T16:15:03.333439+00:00"
  },
