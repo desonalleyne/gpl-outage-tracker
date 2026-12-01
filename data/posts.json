@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796133203",
+  "fb_time": 1796133203,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE",
+  "published": "2026-12-01T13:53:23+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers between #64 and #66 villages are experiencing a sevice interruption due to the replacement of a broken pole.\n\nOur team is currently on the ground working to replace the broken pole and restore power by 12:00hrs.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 2,
+  "captured_at": "2026-12-01T13:55:03.239589+00:00",
+  "type": "unplanned",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": "Equipment failure",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "12:00 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796131915",
   "fb_time": 1796131915,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -9,9 +33,9 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/930531827_122215010450585308_8035483990492629530_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oOr5JhqEZxsQ7kNvwGX7fDB&_nc_oc=Adoj1R08qj-oNJMyVq39CL1FDUAhWscIiFdAexuUwUbNpVykCZv-qy8CDYUQj6dZcys&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KXzZanNkZLcRtULw-b1Gxg&oh=00_AQU_lWIhRuKN-KDC7kEQzA4gj2pIhmoJVEM5q2imvYWKqA&oe=6B14B085"
   ],
-  "reactions": 3,
-  "comments": 3,
-  "shares": 5,
+  "reactions": 6,
+  "comments": 5,
+  "shares": 6,
   "captured_at": "2026-12-01T13:35:03.894634+00:00",
   "type": "other",
   "region": "East Coast",
@@ -33,7 +57,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936487794_122215001846585308_2216895078905797680_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-vxxeuYqV_QQ7kNvwG7ObTN&_nc_oc=AdpUX3UA1buxTJDE_cwN3PIeJyGhldaDPGdAjoy1glCSYkMoQ4eTPDx-7s05wGOOcL0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KDBrp1KVsOvpPYPSVgo0Lw&oh=00_AQW1TsAmDJRLSGqtOthsV-2PV4ypf0miLcp37Yq6AG7bHQ&oe=6B14A408"
   ],
-  "reactions": 25,
+  "reactions": 26,
   "comments": 9,
   "shares": 12,
   "captured_at": "2026-12-01T12:25:02.938037+00:00",
