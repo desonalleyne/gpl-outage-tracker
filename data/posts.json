@@ -13,9 +13,9 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/933502462_122215052150585308_4869579845830114220_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6S-dFJTRLJUQ7kNvwGtGqoB&_nc_oc=AdrHPYVhUExEEt7_BE3Jst3ik_paxyoiOZxhf2EddDBOMo13t8-n2YxzVrkxF2qZmno&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=LewhrkPTFi7DApHKUIXSmg&oh=00_AQVywXKqhvi84KsIZyJpuUX4aH8YvBecSjoUChp4rDBiUg&oe=6B14F0D8",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/931337159_122215052240585308_4115803659133536612_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Wj7L3ICbakAQ7kNvwHsIlgD&_nc_oc=Adqjbjjr529DAE_pGQt9Bk_2iQGdQoJEJIr4VvWhnFP8WQ-vwj-A9OEFrltz79IKlWM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=LewhrkPTFi7DApHKUIXSmg&oh=00_AQUMAhK6A1xwS_2mZmHorSyM5m2KwnI4YWljYDUvfm9Fiw&oe=6B14E64D"
   ],
-  "reactions": 3,
-  "comments": 0,
-  "shares": 1,
+  "reactions": 4,
+  "comments": 1,
+  "shares": 2,
   "captured_at": "2026-12-01T20:35:03.101236+00:00",
   "type": "other",
   "region": null,
@@ -64,8 +64,8 @@
   "published": "2026-12-01T19:41:43+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from the following areas that they are currently experiencing an interruption in electricity supply due to the distribution feeders going offline:\n\n– South & North Rumveldt, Tucville, Lamaha Park & Springs, Guyhoc Park & Gardens, Roxanne Burnam Gardens, Shirley Field Ridley Square\n– Alexander Village, River View, Rahaman Turn to Harold Street\n– Charlestown, Princess & Louisa to North Road & Cummings Street\n\nOur technical teams are working to identify the cause of this interruption and restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 17,
-  "comments": 17,
+  "reactions": 19,
+  "comments": 19,
   "shares": 6,
   "captured_at": "2026-12-01T19:45:03.132563+00:00",
   "type": "unplanned",
@@ -93,7 +93,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (DEMERARA & BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in sections of Demerara and Berbice that they are currently experiencing a service interruption. \n\nOur technical teams are working to identify the cause of the interruption and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 38,
-  "comments": 31,
+  "comments": 32,
   "shares": 9,
   "captured_at": "2026-12-01T18:05:03.330814+00:00",
   "type": "unplanned",
@@ -131,7 +131,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T20:20:02.974158+00:00"
  },
@@ -158,7 +158,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 56,
+  "missing_runs": 57,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T16:05:03.675378+00:00"
  },
@@ -183,7 +183,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T20:20:02.974158+00:00"
  },
@@ -210,7 +210,7 @@
    "12:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-01T14:10:03.119156+00:00"
  },
