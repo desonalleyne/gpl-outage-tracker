@@ -7,7 +7,7 @@
   "published": "2026-12-02T14:22:12+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in Lamaha Gardens and Section K, Campbellville that they are currently experiencing an interruption in electricity supply due to a system disturbance on the distribution feeder.\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 10,
+  "reactions": 11,
   "comments": 9,
   "shares": 4,
   "captured_at": "2026-12-02T14:25:03.908969+00:00",
@@ -35,7 +35,7 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/934640134_122215141514585308_5037926685338800915_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nkNJvqb226MQ7kNvwEKaOZo&_nc_oc=AdrrilybK2H-OyYdumpOxs8ES6dI25HuNhR-B4J1lF9rDgc6axTYKo9jYSvPiXMWYwc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=KIcEny1ddIjzA7NQIQKj3g&oh=00_AQX_xXzgBYUc9Fdo5eS_J6ilvs4MiU2gIRPTWVQvTIDHTA&oe=6B15E672"
   ],
-  "reactions": 6,
+  "reactions": 7,
   "comments": 0,
   "shares": 3,
   "captured_at": "2026-12-02T12:20:03.322007+00:00",
@@ -103,7 +103,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 150,
+  "missing_runs": 151,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -133,7 +133,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 150,
+  "missing_runs": 151,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -161,7 +161,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
