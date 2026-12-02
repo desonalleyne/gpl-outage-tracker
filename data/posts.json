@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796239117",
+  "fb_time": 1796239117,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "We’re excited to announce the search for results-oriented and motivated individuals to join our team. Click the link to view the job description and apply  https://gplinc.com/about-us/vacancies/",
+  "published": "2026-12-02T19:18:37+00:00",
+  "text": "We’re excited to announce the search for results-oriented and motivated individuals to join our team. Click the link to view the job description and apply  https://gplinc.com/about-us/vacancies/",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/933949701_122215185026585308_8771619953823373686_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jad8dnOfI3oQ7kNvwHxBnbD&_nc_oc=Adp_cpvhby4WuGTwnvrnt16QIgTsuPNjfqji7lZHC6nBoPmNOBYevDSORFz9bIwXqqI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C19uFs10CHF7E7JlMtmYyA&oh=00_AQWVF-1DV067I5zmSICstg0i1dUikqPN5yAvyL5azEl5eQ&oe=6B1635D1"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-02T19:20:04.052402+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796221332",
   "fb_time": 1796221332,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -24,7 +48,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T17:50:03.574947+00:00"
  },
@@ -106,7 +130,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 192,
+  "missing_runs": 193,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -136,7 +160,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 192,
+  "missing_runs": 193,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -164,7 +188,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 210,
+  "missing_runs": 211,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -193,7 +217,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796165445",
@@ -221,7 +246,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -249,7 +274,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -277,7 +302,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 178,
+  "missing_runs": 179,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T00:55:03.104968+00:00"
  },
@@ -305,7 +330,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 175,
+  "missing_runs": 176,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
@@ -335,7 +360,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 167,
+  "missing_runs": 168,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -365,7 +390,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 174,
+  "missing_runs": 175,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
