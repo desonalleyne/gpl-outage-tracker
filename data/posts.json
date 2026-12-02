@@ -53,7 +53,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -83,7 +83,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -111,7 +111,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 21,
+  "missing_runs": 22,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -123,8 +123,8 @@
   "published": "2026-12-02T00:47:27+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nDear Customers from Good Hope to Enmore, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nGPL apologizes for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 71,
-  "comments": 170,
+  "reactions": 72,
+  "comments": 171,
   "shares": 20,
   "captured_at": "2026-12-02T00:50:03.655825+00:00",
   "type": "unplanned",
@@ -168,7 +168,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -196,7 +196,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -224,7 +224,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 29,
+  "missing_runs": 30,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T00:55:03.104968+00:00"
  },
@@ -252,7 +252,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 26,
+  "missing_runs": 27,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
@@ -282,7 +282,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -312,7 +312,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 25,
+  "missing_runs": 26,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
@@ -326,7 +326,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/904319885_1791769082117767_6596985880396140735_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Y7JYkDKn3KYQ7kNvwHrBrVh&_nc_oc=Adq8MQhFt2AEFMXaByCKoQC85ormlkWyMI3j6tQ5A6CyaHqW3EklseFo3xRqcjRpYGc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=znzcFU0QDMs9Jr0IKt-KbQ&oh=00_AQUYTDJC4W4jkIxKBkamlRgAONuvyVjMSv-RuVTSLbVHjA&oe=6B1517EC"
   ],
-  "reactions": 50,
+  "reactions": 51,
   "comments": 18,
   "shares": 13,
   "captured_at": "2026-12-01T21:30:03.393806+00:00",
@@ -373,7 +373,7 @@
    "18:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
