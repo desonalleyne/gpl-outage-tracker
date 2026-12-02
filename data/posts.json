@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796248931",
+  "fb_time": 1796248931,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION - WEST DEMERARA",
+  "published": "2026-12-02T22:02:11+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION - WEST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers at Vreed-en-Hoop Stelling Road, Parfait, West Minister, Lust-En-Rust, Canal #1&2 and Free and Easy that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 4,
+  "comments": 4,
+  "shares": 2,
+  "captured_at": "2026-12-02T22:05:02.977503+00:00",
+  "type": "unplanned",
+  "region": "West Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Vreed-en-Hoop",
+   "Canal"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796239117",
   "fb_time": 1796239117,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -48,7 +75,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T17:50:03.574947+00:00"
  },
