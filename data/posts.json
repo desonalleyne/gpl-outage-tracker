@@ -8,7 +8,7 @@
   "text": "NOTICE — TEMPORARY UNAVAILABILITY OF WHATSAPP SERVICE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers that our WhatsApp service, 699-4882, is currently unavailable.\n\nIn the interim, customers can continue to contact GPL through the following channels:\n\n• Toll-free number: 0475  \n• Telephone: 226-2600  \n• Online Chat: www.gplinc.com  \n\nCustomers are particularly encouraged to utilise our Online Chat service by visiting www.gplinc.com for convenient assistance.\n\nGPL will provide an update once the WhatsApp service has been restored.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 11,
-  "comments": 10,
+  "comments": 11,
   "shares": 2,
   "captured_at": "2026-12-02T03:05:03.841005+00:00",
   "type": "restored",
@@ -53,7 +53,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 94,
+  "missing_runs": 95,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -83,7 +83,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 94,
+  "missing_runs": 95,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -111,7 +111,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -168,7 +168,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -196,7 +196,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 94,
+  "missing_runs": 95,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -224,7 +224,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 120,
+  "missing_runs": 121,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T00:55:03.104968+00:00"
  },
@@ -252,7 +252,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 117,
+  "missing_runs": 118,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
@@ -282,7 +282,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 109,
+  "missing_runs": 110,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -312,7 +312,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 116,
+  "missing_runs": 117,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:10:03.202585+00:00"
  },
@@ -373,7 +373,7 @@
    "18:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 94,
+  "missing_runs": 95,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
