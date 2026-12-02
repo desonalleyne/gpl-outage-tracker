@@ -103,7 +103,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 137,
+  "missing_runs": 138,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -133,7 +133,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 137,
+  "missing_runs": 138,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T03:25:03.195956+00:00"
  },
@@ -161,7 +161,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 155,
+  "missing_runs": 156,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -174,7 +174,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nDear Customers from Good Hope to Enmore, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nGPL apologizes for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 78,
-  "comments": 177,
+  "comments": 178,
   "shares": 20,
   "captured_at": "2026-12-02T00:50:03.655825+00:00",
   "type": "unplanned",
