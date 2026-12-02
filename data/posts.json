@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796252206",
+  "fb_time": 1796252206,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE",
+  "published": "2026-12-02T22:56:46+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from #53 Village to Auchylne that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working to restore power to all areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 8,
+  "comments": 6,
+  "shares": 2,
+  "captured_at": "2026-12-02T23:00:03.023175+00:00",
+  "type": "unplanned",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796248931",
   "fb_time": 1796248931,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,9 +32,9 @@
   "published": "2026-12-02T22:02:11+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION - WEST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers at Vreed-en-Hoop Stelling Road, Parfait, West Minister, Lust-En-Rust, Canal #1&2 and Free and Easy that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working towards restoring electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 50,
-  "comments": 52,
-  "shares": 14,
+  "reactions": 54,
+  "comments": 57,
+  "shares": 16,
   "captured_at": "2026-12-02T22:05:02.977503+00:00",
   "type": "unplanned",
   "region": "West Demerara",
@@ -23,7 +48,8 @@
   ],
   "times": [],
   "suspected_shedding": [
-   "peak hours"
+   "peak hours",
+   "rotation"
   ]
  },
  {
@@ -75,7 +101,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 63,
+  "missing_runs": 64,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T17:50:03.574947+00:00"
  },
