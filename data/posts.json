@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796180667",
+  "fb_time": 1796180667,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "NOTICE — TEMPORARY UNAVAILABILITY OF WHATSAPP SERVICE",
+  "published": "2026-12-02T03:04:27+00:00",
+  "text": "NOTICE — TEMPORARY UNAVAILABILITY OF WHATSAPP SERVICE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers that our WhatsApp service, 699-4882, is currently unavailable.\n\nIn the interim, customers can continue to contact GPL through the following channels:\n\n• Toll-free number: 0475  \n• Telephone: 226-2600  \n• Online Chat: www.gplinc.com  \n\nCustomers are particularly encouraged to utilise our Online Chat service by visiting www.gplinc.com for convenient assistance.\n\nGPL will provide an update once the WhatsApp service has been restored.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-02T03:05:03.841005+00:00",
+  "type": "restored",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Toll-free number: 0475",
+   "Telephone: 226-2600",
+   "Online Chat: www.gplinc.com"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796175845",
   "fb_time": 1796175845,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +34,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Industrial Site to Houston, Rahaman Turn to Eccles Public Road, Sections of Republic Park to Providence Public Road that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nGPL’s technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 14,
-  "comments": 17,
+  "comments": 20,
   "shares": 3,
   "captured_at": "2026-12-02T01:45:03.090832+00:00",
   "type": "unplanned",
@@ -79,7 +105,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
@@ -91,7 +117,7 @@
   "published": "2026-12-02T00:47:27+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nDear Customers from Good Hope to Enmore, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nGPL apologizes for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 70,
+  "reactions": 71,
   "comments": 170,
   "shares": 20,
   "captured_at": "2026-12-02T00:50:03.655825+00:00",
@@ -136,7 +162,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-02T01:55:03.539366+00:00"
  },
