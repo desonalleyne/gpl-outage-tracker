@@ -7,9 +7,9 @@
   "published": "2026-12-02T00:47:27+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nDear Customers from Good Hope to Enmore, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nGPL apologizes for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 4,
-  "comments": 6,
-  "shares": 2,
+  "reactions": 15,
+  "comments": 18,
+  "shares": 4,
   "captured_at": "2026-12-02T00:50:03.655825+00:00",
   "type": "unplanned",
   "region": "East Coast Demerara",
@@ -34,8 +34,8 @@
   "published": "2026-12-01T22:50:45+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden to Craig that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 21,
-  "comments": 24,
+  "reactions": 22,
+  "comments": 26,
   "shares": 5,
   "captured_at": "2026-12-01T22:55:03.106452+00:00",
   "type": "unplanned",
@@ -61,7 +61,7 @@
   "published": "2026-12-01T22:31:45+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Windsor Forest, Vreed en Hoop and surrounding environs that they are currently experiencing an interruption in electricity supply due to a section of the distribution feeder going offline. \n\nGPL’s technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 43,
+  "reactions": 44,
   "comments": 53,
   "shares": 7,
   "captured_at": "2026-12-01T22:35:03.609711+00:00",
@@ -102,7 +102,9 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-02T00:55:03.104968+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796164152",
