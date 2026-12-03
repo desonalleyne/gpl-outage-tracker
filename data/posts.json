@@ -8,7 +8,7 @@
   "text": "UPDATE — EAST COAST DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers between Good Hope and Enmore that incremental restoration is ongoing following an earlier service interruption due to a feeder trip.\n\nOur technical teams are sectionalising the affected network and progressively repowering customers as they move along. Thus far, power has been restored to areas between Lusignan and sections of Enmore.\n\nThis process will continue until all affected areas have been repowered.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 11,
-  "comments": 13,
+  "comments": 14,
   "shares": 5,
   "captured_at": "2026-12-03T16:05:02.915708+00:00",
   "type": "update",
@@ -79,7 +79,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 33,
+  "missing_runs": 34,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -91,7 +91,7 @@
   "published": "2026-12-03T13:25:13+00:00",
   "text": "UPDATE — EAST COAST DEMERARA \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers between Good Hope and Enmore that incremental restoration is ongoing following an earlier service interruption due to a feeder trip. \n\nThus far, our teams have restored power to areas between Lusignan and sections of Enmore.\n\nThis process will continue until all areas have been repowered. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 34,
+  "reactions": 35,
   "comments": 58,
   "shares": 7,
   "captured_at": "2026-12-03T13:30:03.860063+00:00",
@@ -134,7 +134,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -163,7 +163,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 33,
+  "missing_runs": 34,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -188,7 +188,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -219,7 +219,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 160,
+  "missing_runs": 161,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -249,7 +249,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
