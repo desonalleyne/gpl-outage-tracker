@@ -7,7 +7,7 @@
   "published": "2026-12-03T12:37:10+00:00",
   "text": "ADVISORY — WEST DEMERARA \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Edinburgh to Best that the service interruption being experienced is due to a feeder trip.\n\nOur technical teams are working restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 2,
+  "reactions": 3,
   "comments": 5,
   "shares": 2,
   "captured_at": "2026-12-03T12:40:03.950025+00:00",
@@ -33,8 +33,8 @@
   "published": "2026-12-03T12:36:38+00:00",
   "text": "ADVISORY — EAST COAST DEMERARA \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Good Hope to Enmore that the service interruption being experienced is due to a feeder trips.\n\nOur technical teams are working resolve the issue and restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 11,
-  "comments": 13,
+  "reactions": 12,
+  "comments": 17,
   "shares": 3,
   "captured_at": "2026-12-03T12:40:03.950025+00:00",
   "type": "unplanned",
@@ -72,7 +72,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 17,
+  "missing_runs": 18,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -103,7 +103,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 118,
+  "missing_runs": 119,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -133,7 +133,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 126,
+  "missing_runs": 127,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
