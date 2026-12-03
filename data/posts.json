@@ -7,7 +7,7 @@
   "published": "2026-12-03T00:43:34+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Better Hope to Success & Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore electricity supply to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 25,
+  "reactions": 27,
   "comments": 62,
   "shares": 5,
   "captured_at": "2026-12-03T00:45:02.902838+00:00",
@@ -53,7 +53,9 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796255480",
@@ -71,7 +73,7 @@
   ],
   "reactions": 16,
   "comments": 6,
-  "shares": 6,
+  "shares": 7,
   "captured_at": "2026-12-02T23:55:03.292371+00:00",
   "type": "other",
   "region": null,
@@ -110,7 +112,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
@@ -141,7 +143,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
