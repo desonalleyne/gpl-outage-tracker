@@ -52,7 +52,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796255480",
@@ -109,7 +110,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
@@ -140,7 +141,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
@@ -154,7 +155,7 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/933949701_122215185026585308_8771619953823373686_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jad8dnOfI3oQ7kNvwHxBnbD&_nc_oc=Adp_cpvhby4WuGTwnvrnt16QIgTsuPNjfqji7lZHC6nBoPmNOBYevDSORFz9bIwXqqI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C19uFs10CHF7E7JlMtmYyA&oh=00_AQWVF-1DV067I5zmSICstg0i1dUikqPN5yAvyL5azEl5eQ&oe=6B1635D1"
   ],
-  "reactions": 2,
+  "reactions": 3,
   "comments": 2,
   "shares": 5,
   "captured_at": "2026-12-02T19:20:04.052402+00:00",
