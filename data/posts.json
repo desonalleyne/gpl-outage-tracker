@@ -5,10 +5,10 @@
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
   "title": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)",
   "published": "2026-12-03T22:12:19+00:00",
-  "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in Kitty, Campbellville, Sophia and Subryanville that they are currently experiencing an interruption in electricity supply due to a distribution feeder going offline.\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in Kitty, Campbellville, Sophia, Subryanville and North Sophia to Better Hope that they are currently experiencing an interruption in electricity supply due to a distribution feeder going offline.\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 17,
-  "comments": 39,
+  "reactions": 20,
+  "comments": 43,
   "shares": 2,
   "captured_at": "2026-12-03T22:15:02.969977+00:00",
   "type": "unplanned",
@@ -21,7 +21,9 @@
    "Kitty",
    "Campbellville",
    "Sophia",
-   "Subryanville"
+   "Subryanville",
+   "North Sophia",
+   "Better Hope"
   ],
   "times": [],
   "suspected_shedding": [
@@ -99,7 +101,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -129,7 +131,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -158,7 +160,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -187,7 +189,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 71,
+  "missing_runs": 72,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -216,7 +218,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -248,7 +250,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -277,7 +279,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -306,7 +308,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 66,
+  "missing_runs": 67,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -335,7 +337,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -360,7 +362,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 88,
+  "missing_runs": 89,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -391,7 +393,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 189,
+  "missing_runs": 190,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -421,7 +423,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 197,
+  "missing_runs": 198,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
