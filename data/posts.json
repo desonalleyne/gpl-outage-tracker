@@ -27,7 +27,9 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796304313",
@@ -38,7 +40,7 @@
   "text": "UPDATE — EAST COAST DEMERARA \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers between Good Hope and Enmore that incremental restoration is ongoing following an earlier service interruption due to a feeder trip. \n\nThus far, our teams have restored power to areas between Lusignan and sections of Enmore.\n\nThis process will continue until all areas have been repowered. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 5,
-  "comments": 11,
+  "comments": 12,
   "shares": 2,
   "captured_at": "2026-12-03T13:30:03.860063+00:00",
   "type": "update",
@@ -80,7 +82,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -109,7 +111,9 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796297694",
@@ -132,7 +136,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -163,7 +167,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 128,
+  "missing_runs": 129,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -193,7 +197,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 136,
+  "missing_runs": 137,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
@@ -252,7 +256,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 124,
+  "missing_runs": 125,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
@@ -283,7 +287,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 124,
+  "missing_runs": 125,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
