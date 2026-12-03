@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796320536",
+  "fb_time": 1796320536,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE — EAST BANK DEMERARA",
+  "published": "2026-12-03T17:55:36+00:00",
+  "text": "UPDATE — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden to Grove that incremental restoration is ongoing following an earlier service interruption due to the feeder coming offline.\n\nOur technical teams are sectionalising the affected network and progressively repowering customers as they move along. Thus far, areas between Garden of Eden and the Diamond Housing Scheme entrance have been repowered.\n\nThis process will continue until all affected areas have been repowered.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 2,
+  "captured_at": "2026-12-03T18:00:03.625170+00:00",
+  "type": "update",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Garden of Eden to Grove",
+   "Garden of Eden",
+   "Diamond"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796320313",
   "fb_time": 1796320313,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,9 +33,9 @@
   "published": "2026-12-03T17:51:53+00:00",
   "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden to Timehri to Long Creek that the service interruption being experienced is due to the feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 3,
-  "comments": 0,
-  "shares": 1,
+  "reactions": 6,
+  "comments": 3,
+  "shares": 2,
   "captured_at": "2026-12-03T17:55:03.057956+00:00",
   "type": "unplanned",
   "region": "East Bank Demerara",
@@ -77,7 +103,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 13,
+  "missing_runs": 14,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
