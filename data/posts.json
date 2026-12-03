@@ -27,7 +27,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 23,
+  "missing_runs": 24,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -39,7 +39,7 @@
   "published": "2026-12-03T13:25:13+00:00",
   "text": "UPDATE — EAST COAST DEMERARA \n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers between Good Hope and Enmore that incremental restoration is ongoing following an earlier service interruption due to a feeder trip. \n\nThus far, our teams have restored power to areas between Lusignan and sections of Enmore.\n\nThis process will continue until all areas have been repowered. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 29,
+  "reactions": 30,
   "comments": 49,
   "shares": 7,
   "captured_at": "2026-12-03T13:30:03.860063+00:00",
@@ -82,7 +82,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -111,7 +111,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 23,
+  "missing_runs": 24,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -136,7 +136,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 49,
+  "missing_runs": 50,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -167,7 +167,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 150,
+  "missing_runs": 151,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -197,7 +197,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 158,
+  "missing_runs": 159,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
@@ -215,7 +215,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/933242084_122215203890585308_410987600428771091_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9Y6ES9ozo6YQ7kNvwEUdjIV&_nc_oc=Adqmdk5z2Fq0T2aA7PKFt_jBKgN_8qtvR57Ab-PzaEHeNGL7vu-AGndTK_fApC6_-6o&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=RqPQUVwTvyjjA7cKXPQGXQ&oh=00_AQUneREL2C_oqp3w2VUX1TYEytk3LniVLCCbOl4XwWlxXQ&oe=6B1698DE",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/931558067_122215203962585308_7687102568220729278_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9q0-GpNepPUQ7kNvwFzFTGb&_nc_oc=AdqD2uepy_dhp9zlHp1V4pewR6SRETKwylsb4mXaa8zW-Wty-mYGh0Ywh6tMdYBiThI&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=RqPQUVwTvyjjA7cKXPQGXQ&oh=00_AQWUNDjqqa0jqroJ4friWMhl_eZRjgXwjHhvr-RGjzO1pg&oe=6B167208"
   ],
-  "reactions": 23,
+  "reactions": 24,
   "comments": 10,
   "shares": 8,
   "captured_at": "2026-12-02T23:55:03.292371+00:00",
@@ -256,7 +256,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 146,
+  "missing_runs": 147,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
@@ -287,7 +287,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 146,
+  "missing_runs": 147,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T00:40:03.756608+00:00"
  },
