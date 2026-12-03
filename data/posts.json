@@ -8,7 +8,7 @@
   "text": "WATCH ||| Press Conference by President of the Co-operative Republic of Guyana, His Excellency Dr. Mohamed Irfaan Ali.",
   "images": [],
   "reactions": 0,
-  "comments": 0,
+  "comments": 1,
   "shares": 0,
   "captured_at": "2026-12-03T21:30:03.777684+00:00",
   "type": "other",
@@ -70,7 +70,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -100,7 +100,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -129,7 +129,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -158,7 +158,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -187,7 +187,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -219,7 +219,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 53,
+  "missing_runs": 54,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -248,7 +248,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -277,7 +277,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 57,
+  "missing_runs": 58,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -306,7 +306,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 53,
+  "missing_runs": 54,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -331,7 +331,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -362,7 +362,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 180,
+  "missing_runs": 181,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -392,7 +392,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 188,
+  "missing_runs": 189,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
