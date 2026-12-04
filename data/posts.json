@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/941252432_1535074008516460_2639679870162668177_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=lucEoH5oIIgQ7kNvwEiWBe9&_nc_oc=AdqI8hw2dxIoYLqZwVEvYTG_7kdSR4MAW3D05Pa5oSg0JEWAOfYVB5MIEErKdnKIsJk&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Kn2dNRqiZ5yeuKnJU8Ssgg&oh=00_AQWaBj4NzOdgGiLrNfFi3xAR1PgvElg9PCHxOlKWFs-y_Q&oe=6B17FE83"
   ],
-  "reactions": 23,
+  "reactions": 24,
   "comments": 31,
   "shares": 8,
   "captured_at": "2026-12-04T01:35:04.045386+00:00",
@@ -64,7 +64,7 @@
   "published": "2026-12-04T00:06:43+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that they are currently experiencing an interruption in electricity supply due to distribution feeders going offline:\n\n- Heroes Highway, Agricola to Nandy Park\n- Water Street, Lombard Street, Alexander Village and River View\n- Columbia to Central Mahaicony\n- A to E Field, Sophia\n- Sections of Leonora, Tuschen and    Meten-Meer-Zorg\n- Industry to Chateau Margot\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 112,
+  "reactions": 113,
   "comments": 233,
   "shares": 28,
   "captured_at": "2026-12-04T00:10:03.298119+00:00",
@@ -118,7 +118,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T00:15:03.681870+00:00"
  },
