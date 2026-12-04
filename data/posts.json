@@ -7,8 +7,8 @@
   "published": "2026-12-04T23:04:55+00:00",
   "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Heroes Highway, Agricola to Nandy Park that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 16,
-  "comments": 37,
+  "reactions": 19,
+  "comments": 41,
   "shares": 3,
   "captured_at": "2026-12-04T23:05:03.081139+00:00",
   "type": "unplanned",
@@ -35,8 +35,8 @@
   "published": "2026-12-04T22:41:54+00:00",
   "text": "ADVISORY\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that the service interruptions being experienced are due to feeder trips:\n\n• A to E Field, Sophia  \n• Industry to Chateau Margot  \n• Edinburgh to Best  \n• Lusignan to Enmore  \n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 32,
-  "comments": 54,
+  "reactions": 34,
+  "comments": 59,
   "shares": 3,
   "captured_at": "2026-12-04T22:45:03.232007+00:00",
   "type": "unplanned",
@@ -80,7 +80,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -93,7 +93,7 @@
   "text": "ADVISORY — EAST COAST DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Success that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 40,
-  "comments": 97,
+  "comments": 99,
   "shares": 7,
   "captured_at": "2026-12-04T22:10:04.013401+00:00",
   "type": "unplanned",
@@ -171,7 +171,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -205,7 +205,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -236,7 +236,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 14,
+  "missing_runs": 15,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
