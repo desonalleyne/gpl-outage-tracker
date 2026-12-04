@@ -13,9 +13,9 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/932594320_122215393160585308_4604435710518809813_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nl_9g07cingQ7kNvwEWk9Nd&_nc_oc=AdoqXXEfXl0WSIaFnTy35fk4wwRjkWGvfLtXT_Xr3VYcyamC4ICmhgiqGTA1XyOGUNo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=GSLsaTwZTEEz3UXOpjeH2Q&oh=00_AQVpK-09arkSYiMTbmBBn0vm72Fj176iYK81n0U3bnSHOQ&oe=6B1882C9",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/935564136_122215393148585308_1549488022609070505_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gOSQNzwsZPQQ7kNvwEV5FCE&_nc_oc=AdqjJ3OGGBZEiy2DilidHRm-vE3FLkNNS8fy1LOwJY2rbgwb2uykJG9OWArFB3d60sc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=GSLsaTwZTEEz3UXOpjeH2Q&oh=00_AQXyD8IvuNXkkmpnGAgIYoFkQBlLhwlLtR32k2IMfHmyMA&oe=6B1887F7"
   ],
-  "reactions": 1,
-  "comments": 1,
-  "shares": 1,
+  "reactions": 2,
+  "comments": 2,
+  "shares": 2,
   "captured_at": "2026-12-04T14:10:03.501979+00:00",
   "type": "update",
   "region": "East Coast Demerara",
@@ -65,7 +65,7 @@
   "published": "2026-12-04T13:59:56+00:00",
   "text": "UPDATE – PLANNED MAINTENANCE (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that planned maintenance works are currently in progress at Great Diamond, Farm and Little Diamond, East Bank Demerara.\n\nThese works include the transfer of Medium Voltage (MV) mains and line hardware to new poles, the removal of old structures and the replacement of crossarms and insulators.\n\nAs a result, customers from Great Diamond, Little Diamond, Farm and Herstelling will continue to experience an interruption in electricity supply until 16:00 hrs.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 4,
+  "reactions": 7,
   "comments": 1,
   "shares": 1,
   "captured_at": "2026-12-04T14:00:03.391204+00:00",
@@ -110,7 +110,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:15:02.879712+00:00"
  },
@@ -139,7 +139,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:05:03.021782+00:00"
  },
@@ -166,7 +166,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:05:03.021782+00:00"
  },
