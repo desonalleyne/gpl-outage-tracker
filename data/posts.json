@@ -7,9 +7,9 @@
   "published": "2026-12-04T00:06:43+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that they are currently experiencing an interruption in electricity supply due to distribution feeders going offline:\n\n- Heroes Highway, Agricola to Nandy Park\n- Water Street, Lombard Street, Alexander Village and River View\n- Columbia to Central Mahaicony\n- A to E Field, Sophia\n\nGPL’s technical teams are working to identify the cause and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 31,
-  "comments": 59,
-  "shares": 7,
+  "reactions": 39,
+  "comments": 65,
+  "shares": 8,
   "captured_at": "2026-12-04T00:10:03.298119+00:00",
   "type": "unplanned",
   "region": null,
@@ -59,7 +59,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T00:15:03.681870+00:00"
  },
@@ -134,7 +134,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -164,7 +164,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -193,7 +193,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -222,7 +222,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 92,
+  "missing_runs": 93,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -251,7 +251,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T21:40:04.018383+00:00"
  },
@@ -283,7 +283,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -312,7 +312,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 49,
+  "missing_runs": 50,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T17:00:03.556663+00:00"
  },
@@ -341,7 +341,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:35:03.500764+00:00"
  },
@@ -370,7 +370,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T13:55:03.239590+00:00"
  },
@@ -395,7 +395,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 109,
+  "missing_runs": 110,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T11:45:03.460690+00:00"
  },
@@ -426,7 +426,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 210,
+  "missing_runs": 211,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T03:20:03.755848+00:00"
  },
@@ -456,7 +456,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 218,
+  "missing_runs": 219,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-03T02:40:03.467887+00:00"
  },
