@@ -7,7 +7,7 @@
   "published": "2026-12-04T13:59:56+00:00",
   "text": "UPDATE – PLANNED MAINTENANCE (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that planned maintenance works are currently in progress at Great Diamond, Farm and Little Diamond, East Bank Demerara.\n\nThese works include the transfer of Medium Voltage (MV) mains and line hardware to new poles, the removal of old structures and the replacement of crossarms and insulators.\n\nAs a result, customers from Great Diamond, Little Diamond, Farm and Herstelling will continue to experience an interruption in electricity supply until 16:00 hrs.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-04T14:00:03.391204+00:00",
@@ -78,7 +78,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-04T14:05:03.021782+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796391300",
@@ -103,7 +105,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-04T14:05:03.021782+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796378692",
@@ -115,7 +119,7 @@
   "images": [],
   "reactions": 6,
   "comments": 0,
-  "shares": 0,
+  "shares": 1,
   "captured_at": "2026-12-04T10:05:03.351152+00:00",
   "type": "other",
   "region": null,
@@ -192,7 +196,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:00:03.391204+00:00"
  },
@@ -224,7 +228,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T13:40:03.853204+00:00"
  },
