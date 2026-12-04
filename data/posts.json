@@ -8,7 +8,7 @@
   "text": "ADVISORY\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that the service interruptions being experienced are due to feeders coming offline:\n\n• Good Hope to Enmore  \n• Craig to Providence  \n• MMA, Inverness to Ithaca  \n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 0,
-  "comments": 0,
+  "comments": 6,
   "shares": 1,
   "captured_at": "2026-12-04T23:35:03.500055+00:00",
   "type": "unplanned",
@@ -36,8 +36,8 @@
   "published": "2026-12-04T23:31:25+00:00",
   "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Industrial Site to Houston, Rahaman Turn to Eccles Public Road, and sections of Republic Park to Providence Public Road that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
-  "comments": 1,
+  "reactions": 4,
+  "comments": 2,
   "shares": 2,
   "captured_at": "2026-12-04T23:35:03.500055+00:00",
   "type": "unplanned",
@@ -83,7 +83,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796424114",
@@ -94,7 +95,7 @@
   "text": "ADVISORY\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that the service interruptions being experienced are due to feeder trips:\n\n• A to E Field, Sophia  \n• Industry to Chateau Margot  \n• Edinburgh to Best  \n• Lusignan to Enmore  \n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 44,
-  "comments": 74,
+  "comments": 78,
   "shares": 5,
   "captured_at": "2026-12-04T22:45:03.232007+00:00",
   "type": "unplanned",
@@ -138,7 +139,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -151,7 +152,7 @@
   "text": "ADVISORY — EAST COAST DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Success that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 42,
-  "comments": 104,
+  "comments": 105,
   "shares": 7,
   "captured_at": "2026-12-04T22:10:04.013401+00:00",
   "type": "unplanned",
