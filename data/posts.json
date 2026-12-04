@@ -12,9 +12,9 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/933306911_122215433666585308_1484333053608689838_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1briZkDrdssQ7kNvwHh4Q60&_nc_oc=AdrL1ti6PR_iIzlqTqM0HDjBbt9IpOApq6ahV8H36-mmdI8QO3LOhOpmWA59-8-Hbpc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQV5bbylkNLH7-HJaow8h5UesXzSCXaVxaWOg1e3mltw7A&oe=6B18E831",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936060050_122215433708585308_5990471078674357386_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3MRCpUYvY1wQ7kNvwHaCR5-&_nc_oc=AdoJFdMTS2AAIUfKgP_odGd4OlCBs4CWR4sK3GFnG21mFR-2YTKs6s29r0oJZXfqNmo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQWc_BYZz-sgnnGiQDeVE0iZ8HUlDr-y6JDo1ba56Mm3Rw&oe=6B18FCAF"
   ],
-  "reactions": 16,
+  "reactions": 17,
   "comments": 2,
-  "shares": 7,
+  "shares": 8,
   "captured_at": "2026-12-04T20:50:03.320830+00:00",
   "type": "other",
   "region": "Georgetown",
@@ -41,8 +41,8 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/934512111_122215427912585308_5370853163250884303_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=n_3h7k5TRTAQ7kNvwH5rf4h&_nc_oc=AdpmpvxkfhAkPtN16nBMeWTw_HLBMeRTtYs7xDS20dovXpKe3M9XgXSG0o0R7F4wg5E&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=AIoUzDFFBru87fkNQA7GJw&oh=00_AQWtCOxj6zb02Ups5jBBfqazDm9xlCLuj00KgY2-T_0vxw&oe=6B18EBB5",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/936786975_122215427990585308_2178230400448670793_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3w4KaiIRAU0Q7kNvwGH6RWZ&_nc_oc=AdpAqM53WFzD9TVZy11eUqYah64whMcBYb19tS4aze94QM6NIn1RWQR4buWvvqPyx68&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=AIoUzDFFBru87fkNQA7GJw&oh=00_AQUoysbUHg1aqqh7G0iapPrZO6ZuyJLe0sECQ5JYWwNKzA&oe=6B18E97D"
   ],
-  "reactions": 30,
-  "comments": 39,
+  "reactions": 33,
+  "comments": 40,
   "shares": 13,
   "captured_at": "2026-12-04T19:50:03.896525+00:00",
   "type": "update",
@@ -74,7 +74,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/934772204_122215425338585308_6218721246209180812_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NIzSqSgD60IQ7kNvwGUV9lM&_nc_oc=AdpZ6rgYCB8dMmG_oF39_sW6QzFW2nvY71j5615oFO2xcrcMkUUzzUCCznqcPf7AXPs&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=_mMfQHcb5vrVO81Sg6JnBA&oh=00_AQXQ6wMdKV46SCTpf474vQEdAf1BnEXx28qrkkiWzMvv1g&oe=6B18FDED"
   ],
   "reactions": 24,
-  "comments": 13,
+  "comments": 14,
   "shares": 7,
   "captured_at": "2026-12-04T19:10:03.737637+00:00",
   "type": "update",
@@ -118,7 +118,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
@@ -171,7 +171,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:40:03.468739+00:00"
  },
@@ -201,7 +201,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:40:03.468739+00:00"
  },
