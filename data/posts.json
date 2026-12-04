@@ -13,8 +13,8 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/934180100_122215397138585308_7696451346216007248_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5VjXfjIk0GMQ7kNvwEz3yCI&_nc_oc=AdqRwpiX8v3eE6lMyQBPEi5r100axb1Xl8uV4ODVp-aN1jJ2jwywoqLjko9lmiP-_FY&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=2rgLXRO18gixWxsDtPo0Kg&oh=00_AQVqbY62Hjj3Pycq17EFZsJKWPJHe01NyIzlK1ANYV7NYQ&oe=6B18A6DB",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/937445024_122215397216585308_8280734538657894903_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=77wh3Q70LqkQ7kNvwHEJ_sI&_nc_oc=Adrs-gASRblNJvsTtqrweHu4VTGq1-NyFJM4SSgBSWUhR-T20gWTS6eX8Vsoekw9KDA&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=2rgLXRO18gixWxsDtPo0Kg&oh=00_AQW4aC_DEe-r3wurZpIFo7tl3GE_BuaHjrLHVxJaWlx_hg&oe=6B18A77E"
   ],
-  "reactions": 6,
-  "comments": 0,
+  "reactions": 7,
+  "comments": 1,
   "shares": 2,
   "captured_at": "2026-12-04T14:45:03.524115+00:00",
   "type": "update",
@@ -45,7 +45,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/932594320_122215393160585308_4604435710518809813_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nl_9g07cingQ7kNvwEWk9Nd&_nc_oc=AdoqXXEfXl0WSIaFnTy35fk4wwRjkWGvfLtXT_Xr3VYcyamC4ICmhgiqGTA1XyOGUNo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=GSLsaTwZTEEz3UXOpjeH2Q&oh=00_AQVpK-09arkSYiMTbmBBn0vm72Fj176iYK81n0U3bnSHOQ&oe=6B1882C9",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/935564136_122215393148585308_1549488022609070505_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gOSQNzwsZPQQ7kNvwEV5FCE&_nc_oc=AdqjJ3OGGBZEiy2DilidHRm-vE3FLkNNS8fy1LOwJY2rbgwb2uykJG9OWArFB3d60sc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=GSLsaTwZTEEz3UXOpjeH2Q&oh=00_AQXyD8IvuNXkkmpnGAgIYoFkQBlLhwlLtR32k2IMfHmyMA&oe=6B1887F7"
   ],
-  "reactions": 4,
+  "reactions": 5,
   "comments": 2,
   "shares": 3,
   "captured_at": "2026-12-04T14:10:03.501979+00:00",
@@ -88,7 +88,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:50:03.089881+00:00"
  },
@@ -119,7 +119,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:45:03.524115+00:00"
  },
@@ -148,7 +148,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:15:02.879712+00:00"
  },
@@ -203,7 +203,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:05:03.021782+00:00"
  },
@@ -250,7 +250,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:50:03.089881+00:00"
  },
@@ -297,7 +297,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T14:00:03.391204+00:00"
  },
@@ -329,7 +329,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T13:40:03.853204+00:00"
  },
