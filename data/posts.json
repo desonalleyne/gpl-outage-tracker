@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796405246",
+  "fb_time": 1796405246,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)",
+  "published": "2026-12-04T17:27:26+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Mandela Avenue, Lodge, Bel Air Park, Home Stretch Avenue and surrounding environs that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-04T17:30:03.203215+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Lodge",
+   "Bel Air"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796403546",
   "fb_time": 1796403546,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -13,8 +40,8 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/932494747_122215412162585308_4737685256929324638_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_XWmRiIimOQQ7kNvwHpjovF&_nc_oc=AdoaM-RD7R3ABHFXT4d-f_wJue-8Lr7TfpHj7T5h6Cp019E9htpABKqz18evSDQIoZw&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KEXTwWEnxsyJpHjjFhEImQ&oh=00_AQWJ50YaO8LuexNKRYWa7usl7El7RMW70vp6ohtr8Cdj1g&oe=6B18C92F",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/932448989_122215412252585308_4905054530417128800_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nr5hQ2gz0UAQ7kNvwFVZWoJ&_nc_oc=AdoNtmbbXuZeeJZ7wN23q1h1r-EE-LCy1hW4e5pG8dLJV4bzPJiQMxElvQpvCFo9BwI&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=KEXTwWEnxsyJpHjjFhEImQ&oh=00_AQWbtARK8TE31f65XmcNZZjr9xSl8wetlZ2Oi8B5jZZ3RQ&oe=6B18CF2C"
   ],
-  "reactions": 4,
-  "comments": 1,
+  "reactions": 5,
+  "comments": 2,
   "shares": 1,
   "captured_at": "2026-12-04T17:00:03.600069+00:00",
   "type": "update",
@@ -101,7 +128,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/931634576_122215404692585308_6741326768388930114_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uOGlLKLWVDcQ7kNvwF8zD-C&_nc_oc=AdpacvR0ScDyQZa7IQ-HDpECQM4lFH1ky66mmx0ccWt_RjG5OVzLr9fkwfH9nz9h4tI&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=GYh_CPt6iIHTTLML-jyqiQ&oh=00_AQUdXQrHZbH7mUBraYiEIZYn8vfKfQYzjMvDAzPs7IyfYg&oe=6B18AD87",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/938308259_122215404770585308_8754522162294836036_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eOXQMaxl8aAQ7kNvwF1kn9s&_nc_oc=AdrqvpnseSnx4hQAoRKxpOygCuGWPYFGuzK-4Uioewk56aNCtwBffJ6hMsfqvYHYgoA&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=GYh_CPt6iIHTTLML-jyqiQ&oh=00_AQUd5AEGV6le-e8wNAd3xj38vu-E_UYnUTYwnT0s5YFcOQ&oe=6B18A83B"
   ],
-  "reactions": 14,
+  "reactions": 15,
   "comments": 2,
   "shares": 2,
   "captured_at": "2026-12-04T15:55:03.691259+00:00",
