@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796425495",
+  "fb_time": 1796425495,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — EAST BANK DEMERARA",
+  "published": "2026-12-04T23:04:55+00:00",
+  "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Heroes Highway, Agricola to Nandy Park that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-04T23:05:03.081139+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Agricola",
+   "Nandy Park"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796424114",
   "fb_time": 1796424114,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +35,8 @@
   "published": "2026-12-04T22:41:54+00:00",
   "text": "ADVISORY\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that the service interruptions being experienced are due to feeder trips:\n\n• A to E Field, Sophia  \n• Industry to Chateau Margot  \n• Edinburgh to Best  \n• Lusignan to Enmore  \n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 15,
-  "comments": 23,
+  "reactions": 17,
+  "comments": 28,
   "shares": 1,
   "captured_at": "2026-12-04T22:45:03.232007+00:00",
   "type": "unplanned",
@@ -51,7 +79,8 @@
    "Plantation Brahan to Ithaca"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796422003",
@@ -61,8 +90,8 @@
   "published": "2026-12-04T22:06:43+00:00",
   "text": "ADVISORY — EAST COAST DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Success that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 32,
-  "comments": 85,
+  "reactions": 34,
+  "comments": 87,
   "shares": 7,
   "captured_at": "2026-12-04T22:10:04.013401+00:00",
   "type": "unplanned",
@@ -93,7 +122,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/933306911_122215433666585308_1484333053608689838_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1briZkDrdssQ7kNvwHh4Q60&_nc_oc=AdrL1ti6PR_iIzlqTqM0HDjBbt9IpOApq6ahV8H36-mmdI8QO3LOhOpmWA59-8-Hbpc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQV5bbylkNLH7-HJaow8h5UesXzSCXaVxaWOg1e3mltw7A&oe=6B18E831",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936060050_122215433708585308_5990471078674357386_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3MRCpUYvY1wQ7kNvwHaCR5-&_nc_oc=AdoJFdMTS2AAIUfKgP_odGd4OlCBs4CWR4sK3GFnG21mFR-2YTKs6s29r0oJZXfqNmo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQWc_BYZz-sgnnGiQDeVE0iZ8HUlDr-y6JDo1ba56Mm3Rw&oe=6B18FCAF"
   ],
-  "reactions": 22,
+  "reactions": 23,
   "comments": 3,
   "shares": 11,
   "captured_at": "2026-12-04T20:50:03.320830+00:00",
@@ -139,7 +168,8 @@
    "18:00 hrs",
    "18:00 hrs"
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796411394",
@@ -170,7 +200,8 @@
   "times": [
    "17:00 hrs"
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796410323",
@@ -199,7 +230,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
