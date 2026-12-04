@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796391300",
+  "fb_time": 1796391300,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)",
+  "published": "2026-12-04T13:35:00+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Craig to Providence that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-04T13:35:03.301718+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Craig to Providence"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796378692",
   "fb_time": 1796378692,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -114,7 +138,8 @@
    "09:00 a.m.",
    "05:00 p.m."
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796347868",
