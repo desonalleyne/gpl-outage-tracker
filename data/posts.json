@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796410323",
+  "fb_time": 1796410323,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — GEORGETOWN",
+  "published": "2026-12-04T18:52:03+00:00",
+  "text": "ADVISORY — GEORGETOWN\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in Kingston and North and South Cummingsburg that the service interruption being experienced is due to a feeder coming offline. \n\nOur teams are working to restore power within the shortest possible time. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-04T18:55:04.056667+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Kingston",
+   "North",
+   "South Cummingsburg"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796407969",
   "fb_time": 1796407969,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -33,7 +61,7 @@
   "images": [],
   "reactions": 10,
   "comments": 19,
-  "shares": 1,
+  "shares": 2,
   "captured_at": "2026-12-04T17:40:03.949411+00:00",
   "type": "unplanned",
   "region": "East Coast Demerara",
@@ -58,7 +86,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Mandela Avenue, Lodge, Bel Air Park, Home Stretch Avenue and surrounding environs that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 9,
-  "comments": 5,
+  "comments": 6,
   "shares": 4,
   "captured_at": "2026-12-04T17:30:03.203215+00:00",
   "type": "unplanned",
