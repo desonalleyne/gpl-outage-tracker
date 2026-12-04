@@ -12,9 +12,9 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/933306911_122215433666585308_1484333053608689838_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1briZkDrdssQ7kNvwHh4Q60&_nc_oc=AdrL1ti6PR_iIzlqTqM0HDjBbt9IpOApq6ahV8H36-mmdI8QO3LOhOpmWA59-8-Hbpc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQV5bbylkNLH7-HJaow8h5UesXzSCXaVxaWOg1e3mltw7A&oe=6B18E831",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936060050_122215433708585308_5990471078674357386_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3MRCpUYvY1wQ7kNvwHaCR5-&_nc_oc=AdoJFdMTS2AAIUfKgP_odGd4OlCBs4CWR4sK3GFnG21mFR-2YTKs6s29r0oJZXfqNmo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQWc_BYZz-sgnnGiQDeVE0iZ8HUlDr-y6JDo1ba56Mm3Rw&oe=6B18FCAF"
   ],
-  "reactions": 13,
+  "reactions": 14,
   "comments": 2,
-  "shares": 5,
+  "shares": 6,
   "captured_at": "2026-12-04T20:50:03.320830+00:00",
   "type": "other",
   "region": "Georgetown",
@@ -41,8 +41,8 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/934512111_122215427912585308_5370853163250884303_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=n_3h7k5TRTAQ7kNvwH5rf4h&_nc_oc=AdpmpvxkfhAkPtN16nBMeWTw_HLBMeRTtYs7xDS20dovXpKe3M9XgXSG0o0R7F4wg5E&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=AIoUzDFFBru87fkNQA7GJw&oh=00_AQWtCOxj6zb02Ups5jBBfqazDm9xlCLuj00KgY2-T_0vxw&oe=6B18EBB5",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/936786975_122215427990585308_2178230400448670793_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3w4KaiIRAU0Q7kNvwGH6RWZ&_nc_oc=AdpAqM53WFzD9TVZy11eUqYah64whMcBYb19tS4aze94QM6NIn1RWQR4buWvvqPyx68&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=AIoUzDFFBru87fkNQA7GJw&oh=00_AQUoysbUHg1aqqh7G0iapPrZO6ZuyJLe0sECQ5JYWwNKzA&oe=6B18E97D"
   ],
-  "reactions": 30,
-  "comments": 37,
+  "reactions": 31,
+  "comments": 38,
   "shares": 12,
   "captured_at": "2026-12-04T19:50:03.896525+00:00",
   "type": "update",
@@ -118,7 +118,9 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796407969",
@@ -168,7 +170,8 @@
   "times": [],
   "suspected_shedding": [
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796405246",
@@ -195,7 +198,8 @@
   "times": [],
   "suspected_shedding": [
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796403546",
@@ -211,7 +215,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/932494747_122215412162585308_4737685256929324638_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_XWmRiIimOQQ7kNvwHpjovF&_nc_oc=AdoaM-RD7R3ABHFXT4d-f_wJue-8Lr7TfpHj7T5h6Cp019E9htpABKqz18evSDQIoZw&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=KEXTwWEnxsyJpHjjFhEImQ&oh=00_AQWJ50YaO8LuexNKRYWa7usl7El7RMW70vp6ohtr8Cdj1g&oe=6B18C92F",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/932448989_122215412252585308_4905054530417128800_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nr5hQ2gz0UAQ7kNvwFVZWoJ&_nc_oc=AdoNtmbbXuZeeJZ7wN23q1h1r-EE-LCy1hW4e5pG8dLJV4bzPJiQMxElvQpvCFo9BwI&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=KEXTwWEnxsyJpHjjFhEImQ&oh=00_AQWbtARK8TE31f65XmcNZZjr9xSl8wetlZ2Oi8B5jZZ3RQ&oe=6B18CF2C"
   ],
-  "reactions": 10,
+  "reactions": 12,
   "comments": 2,
   "shares": 3,
   "captured_at": "2026-12-04T17:00:03.600069+00:00",
