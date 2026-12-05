@@ -33,9 +33,9 @@
   "published": "2026-12-05T18:43:01+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nDear Customers from Lusignan to Enmore, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nOur technical teams are working to restore electricity supply to all affected customers.\n\nGPL apologizes for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 18,
-  "comments": 35,
-  "shares": 8,
+  "reactions": 19,
+  "comments": 38,
+  "shares": 9,
   "captured_at": "2026-12-05T18:45:03.196250+00:00",
   "type": "unplanned",
   "region": "East Coast Demerara",
@@ -77,7 +77,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T18:50:03.742355+00:00"
  },
@@ -115,8 +115,8 @@
   "published": "2026-12-05T17:39:27+00:00",
   "text": "UPDATE || BERBICE - EMERGENCY SERVICE INTERRUPTION - INCREMENTAL RESTORATION \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers in Berbice that incremental restoration has commenced.\n\n#54 Village to # 76 Village along with Republic Road and Strand New Amsterdam have been repowered as our technicians continue to work towards restoring power to areas between #53 Village to Auchylne.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 23,
-  "comments": 15,
+  "reactions": 24,
+  "comments": 16,
   "shares": 3,
   "captured_at": "2026-12-05T17:40:03.210363+00:00",
   "type": "restored",
