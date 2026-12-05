@@ -1,5 +1,61 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796435575",
+  "fb_time": 1796435575,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — WEST BANK DEMERARA",
+  "published": "2026-12-05T01:52:55+00:00",
+  "text": "ADVISORY — WEST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Best to Vriesland that the service interruption being experienced is due to the Vreed-en-Hoop F1 feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 1,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-05T01:55:03.152391+00:00",
+  "type": "unplanned",
+  "region": "West Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [
+   "Vreed-en-Hoop F1"
+  ],
+  "areas": [
+   "Best to Vriesland",
+   "Vreed-en-Hoop"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours",
+   "rotation"
+  ]
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1796435438",
+  "fb_time": 1796435438,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY - ESSEQUIBO COAST",
+  "published": "2026-12-05T01:50:38+00:00",
+  "text": "ADVISORY - ESSEQUIBO COAST\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Bounty Hall to Charity that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 2,
+  "comments": 0,
+  "shares": 3,
+  "captured_at": "2026-12-05T01:55:03.152391+00:00",
+  "type": "unplanned",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Bounty Hall to Charity"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796433039",
   "fb_time": 1796433039,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -28,7 +84,8 @@
   "suspected_shedding": [
    "peak hours",
    "rotation"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796432747",
@@ -39,7 +96,7 @@
   "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Grove to Nandy Park that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 18,
-  "comments": 21,
+  "comments": 23,
   "shares": 2,
   "captured_at": "2026-12-05T01:10:03.649045+00:00",
   "type": "unplanned",
@@ -85,7 +142,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -117,7 +174,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -148,7 +205,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:45:03.297469+00:00"
  },
@@ -181,7 +238,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -208,7 +265,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 34,
+  "missing_runs": 35,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -238,7 +295,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:10:03.649045+00:00"
  },
@@ -302,7 +359,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -336,7 +393,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -367,7 +424,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 25,
+  "missing_runs": 26,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
