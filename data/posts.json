@@ -7,9 +7,9 @@
   "published": "2026-12-05T23:24:20+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden to Grove that they are currently experiencing an interruption in electricity supply due to the distribution feeder going offline. \n\nGPL’s technical teams are working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 10,
-  "comments": 11,
-  "shares": 4,
+  "reactions": 11,
+  "comments": 12,
+  "shares": 5,
   "captured_at": "2026-12-05T23:25:03.331848+00:00",
   "type": "unplanned",
   "region": "East Bank Demerara",
@@ -34,7 +34,7 @@
   "published": "2026-12-05T22:17:50+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN/ EAST COAST DEMERARA)\n\nDear Customers from North Sophia to Better Hope, please be advised that you are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 33,
+  "reactions": 34,
   "comments": 33,
   "shares": 3,
   "captured_at": "2026-12-05T22:20:03.495602+00:00",
@@ -62,7 +62,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in Kitty, Campbellville, Subryanville and surrounding environs that they are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to all affected customers.\n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 28,
-  "comments": 52,
+  "comments": 53,
   "shares": 4,
   "captured_at": "2026-12-05T21:55:03.436837+00:00",
   "type": "unplanned",
@@ -92,9 +92,9 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/934257950_122215568060585308_6530766532225818243_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=UEhVvV1ECB4Q7kNvwFzN4Bj&_nc_oc=AdoTkskFtGk5xbu0sLYnUPhz-AMgFT3zQO3E0f7JzNXEgDfxtUTL9SfTy3E90VCiFMA&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=QxB8Hi6byTcu-aWgwx9HLQ&oh=00_AQUdSXU99VEKjmqaD8ZSYo_07aPwiJQ3CXubMxDLBFTRmg&oe=6B1A3676"
   ],
-  "reactions": 141,
-  "comments": 82,
-  "shares": 121,
+  "reactions": 142,
+  "comments": 85,
+  "shares": 123,
   "captured_at": "2026-12-05T20:40:03.566301+00:00",
   "type": "planned",
   "region": "Demerara",
@@ -134,7 +134,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 45,
+  "missing_runs": 46,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -163,7 +163,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 44,
+  "missing_runs": 45,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:10:03.622162+00:00"
  },
@@ -193,7 +193,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T18:50:03.742355+00:00"
  },
@@ -222,7 +222,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 44,
+  "missing_runs": 45,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:10:03.622162+00:00"
  },
