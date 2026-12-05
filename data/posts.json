@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796484672",
+  "fb_time": 1796484672,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA",
+  "published": "2026-12-05T15:31:12+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc.(GPL) wishes to notify customers from Better Hope to Success and Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore power as soon as possible to all affected areas. \n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 0,
+  "comments": 3,
+  "shares": 1,
+  "captured_at": "2026-12-05T15:35:03.384649+00:00",
+  "type": "unplanned",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Better Hope to Success",
+   "Ogle"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796483843",
   "fb_time": 1796483843,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +34,8 @@
   "published": "2026-12-05T15:17:23+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- GEORGETOWN \n\nGuyana Power and Light Inc.(GPL) wishes to notify customers in Lamaha Gardens and Section K Campbellville that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur team are working assiduously to restore electricity supply as soon as. \n\nGPL sincerely apologises for any inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 5,
-  "comments": 5,
+  "reactions": 6,
+  "comments": 6,
   "shares": 1,
   "captured_at": "2026-12-05T15:20:03.380334+00:00",
   "type": "unplanned",
@@ -22,7 +49,9 @@
    "Section K Campbellville"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [
+   "rotation"
+  ]
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796470170",
@@ -75,7 +104,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -107,7 +136,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 63,
+  "missing_runs": 64,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T10:25:03.003287+00:00"
  },
@@ -137,7 +166,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -162,7 +191,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -195,7 +224,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -224,7 +253,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -258,7 +287,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T02:00:03.489263+00:00"
  },
@@ -288,7 +317,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -320,7 +349,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 111,
+  "missing_runs": 112,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -352,7 +381,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 111,
+  "missing_runs": 112,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -383,7 +412,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 130,
+  "missing_runs": 131,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:45:03.297469+00:00"
  },
@@ -416,7 +445,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 111,
+  "missing_runs": 112,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -443,7 +472,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 137,
+  "missing_runs": 138,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -473,7 +502,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 113,
+  "missing_runs": 114,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:10:03.649045+00:00"
  },
@@ -537,7 +566,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -571,7 +600,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -602,7 +631,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 122,
+  "missing_runs": 123,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
