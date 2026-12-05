@@ -7,8 +7,8 @@
   "published": "2026-12-05T01:52:55+00:00",
   "text": "ADVISORY — WEST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Best to Vriesland that the service interruption being experienced is due to the Vreed-en-Hoop F1 feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 32,
-  "comments": 113,
+  "reactions": 34,
+  "comments": 121,
   "shares": 8,
   "captured_at": "2026-12-05T01:55:03.152391+00:00",
   "type": "unplanned",
@@ -85,7 +85,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 49,
+  "missing_runs": 50,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T02:00:03.489263+00:00"
  },
@@ -98,7 +98,7 @@
   "text": "ADVISORY — EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Grove to Nandy Park that the service interruption being experienced is due to a feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 26,
-  "comments": 41,
+  "comments": 43,
   "shares": 2,
   "captured_at": "2026-12-05T01:10:03.649045+00:00",
   "type": "unplanned",
@@ -144,7 +144,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 57,
+  "missing_runs": 58,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -176,7 +176,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 57,
+  "missing_runs": 58,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -207,7 +207,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 76,
+  "missing_runs": 77,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:45:03.297469+00:00"
  },
@@ -240,7 +240,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 57,
+  "missing_runs": 58,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -267,7 +267,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -297,7 +297,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:10:03.649045+00:00"
  },
@@ -314,7 +314,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/933306911_122215433666585308_1484333053608689838_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1briZkDrdssQ7kNvwHh4Q60&_nc_oc=AdrL1ti6PR_iIzlqTqM0HDjBbt9IpOApq6ahV8H36-mmdI8QO3LOhOpmWA59-8-Hbpc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQV5bbylkNLH7-HJaow8h5UesXzSCXaVxaWOg1e3mltw7A&oe=6B18E831",
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936060050_122215433708585308_5990471078674357386_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3MRCpUYvY1wQ7kNvwHaCR5-&_nc_oc=AdoJFdMTS2AAIUfKgP_odGd4OlCBs4CWR4sK3GFnG21mFR-2YTKs6s29r0oJZXfqNmo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=DpWX3jOY9LuF6eOxQNGBow&oh=00_AQWc_BYZz-sgnnGiQDeVE0iZ8HUlDr-y6JDo1ba56Mm3Rw&oe=6B18FCAF"
   ],
-  "reactions": 34,
+  "reactions": 35,
   "comments": 5,
   "shares": 11,
   "captured_at": "2026-12-04T20:50:03.320830+00:00",
@@ -361,7 +361,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -395,7 +395,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -426,7 +426,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T21:35:03.822250+00:00"
  },
