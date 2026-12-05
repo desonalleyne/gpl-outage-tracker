@@ -1,5 +1,34 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796452921",
+  "fb_time": 1796452921,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)",
+  "published": "2026-12-05T06:42:01+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Three Friends to Supenaam that they are currently experiencing an interruption in electricity supply due to a vehicular accident at Affiance.\n\nA vehicle bearing registration GVV 1807 came into contact with a utility pole, resulting in significant damage to GPL’s network infrastructure.\n\nGPL’s technical teams are assessing the extent of the damage and will undertake the necessary remedial works to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/933120158_122215487786585308_9108880613051270270_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=JCOXJ4kVXlYQ7kNvwFizAuL&_nc_oc=Adpx0HQuTHntT_phsZgB-1tI96DLBIc6rvGGY9TO2WLErHACMhO8iOs73QUSO6BfFDc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=HE0dVVCpFlrsW9u_KYRMyg&oh=00_AQWw5oYy4-cUawt-op2VUIO4VXH8nKWF_QHNtqKyiRWIGw&oe=6B199CC6",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/933120158_122215487786585308_9108880613051270270_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=JCOXJ4kVXlYQ7kNvwFizAuL&_nc_oc=Adpx0HQuTHntT_phsZgB-1tI96DLBIc6rvGGY9TO2WLErHACMhO8iOs73QUSO6BfFDc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=HE0dVVCpFlrsW9u_KYRMyg&oh=00_AQWw5oYy4-cUawt-op2VUIO4VXH8nKWF_QHNtqKyiRWIGw&oe=6B199CC6",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/933119428_122215487828585308_6541327661020874020_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=JItus_5FH6sQ7kNvwGo-HAs&_nc_oc=AdohMH_KdxJmq7p1NY99sd4B6vn9SSStfMUrd-OSfDoA_sV4WB8sT7MLzAIWPz-HXHc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=HE0dVVCpFlrsW9u_KYRMyg&oh=00_AQXsTbD1HnSbnBp1Y-z7qINH9f2oTuO7fjFPMgalmbpqRQ&oe=6B19803C",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/934798708_122215487870585308_9099281833916616112_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pGuIdZ6HC_EQ7kNvwHXzXKl&_nc_oc=AdqPFjVLlWZXAdrMeGJPPryZx6WkqJfFcfEx9ok2PYJt1xOAf9UyGkyFWgKiAv-W6E8&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=HE0dVVCpFlrsW9u_KYRMyg&oh=00_AQVJqLDOeISPsmPfyTTiSyqIWquso8Zl5kleSFkP8M2Rxg&oe=6B199028"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-05T06:45:03.057427+00:00",
+  "type": "unplanned",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": "Third-party contact",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Three Friends to Supenaam"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796452377",
   "fb_time": 1796452377,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +37,7 @@
   "text": "UPDATE – SERVICE RESTORATION\n\nGuyana Power and Light Inc. (GPL) wishes to advise that electricity supply has been restored to all affected customers, with the exception of customers in the following areas:\n\n- Moleson Creek to #76 Village\n- East and West Ruimveldt and La Penitence\n- North East La Penitence\n- Albouystown\n\nGPL’s technical teams continue to work to restore electricity supply to the remaining affected customers as quickly and safely as possible.\n\nGPL apologises for the continued inconvenience and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 0,
-  "comments": 11,
+  "comments": 12,
   "shares": 1,
   "captured_at": "2026-12-05T06:35:03.334971+00:00",
   "type": "restored",
@@ -57,7 +86,7 @@
   "text": "ADVISORY — WEST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from Best to Vriesland that the service interruption being experienced is due to the Vreed-en-Hoop F1 feeder coming offline.\n\nOur technical teams are working to restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 35,
-  "comments": 130,
+  "comments": 131,
   "shares": 9,
   "captured_at": "2026-12-05T01:55:03.152391+00:00",
   "type": "unplanned",
