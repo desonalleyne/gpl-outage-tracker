@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796488201",
+  "fb_time": 1796488201,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY- EMERGENCY SERVICE INTERRUPTION- GEORGETOWN",
+  "published": "2026-12-05T16:30:01+00:00",
+  "text": "ADVISORY- EMERGENCY SERVICE INTERRUPTION- GEORGETOWN \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers at East & West Ruimveldt, La Penitence, North East La Penitence and Albouystown that you are currently experiencing a service interruption due to a feeder going offline\n\nOur teams are working to restore power as soon as possible to all affected areas.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-05T16:30:03.475118+00:00",
+  "type": "unplanned",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Ruimveldt",
+   "Albouystown"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796485622",
   "fb_time": 1796485622,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +34,8 @@
   "published": "2026-12-05T15:47:02+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST BANK DEMERARA\n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Garden of Eden to Craig that you are currently experiencing a service interruption due to a feeder going offline.  \n\nOur teams are working assiduously to restore electricity supply to all areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 5,
-  "comments": 22,
+  "reactions": 6,
+  "comments": 24,
   "shares": 2,
   "captured_at": "2026-12-05T15:50:03.304048+00:00",
   "type": "unplanned",
@@ -33,7 +60,7 @@
   "published": "2026-12-05T15:31:12+00:00",
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- EAST COAST DEMERARA \n\nGuyana Power and Light Inc.(GPL) wishes to notify customers from Better Hope to Success and Ogle that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur teams are working assiduously to restore power as soon as possible to all affected areas. \n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
   "images": [],
-  "reactions": 12,
+  "reactions": 13,
   "comments": 21,
   "shares": 4,
   "captured_at": "2026-12-05T15:35:03.384649+00:00",
@@ -61,7 +88,7 @@
   "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- GEORGETOWN \n\nGuyana Power and Light Inc.(GPL) wishes to notify customers in Lamaha Gardens and Section K Campbellville that you are currently experiencing a service interruption due to a feeder going offline.\n\nOur team are working assiduously to restore electricity supply as soon as. \n\nGPL sincerely apologises for any inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 11,
-  "comments": 10,
+  "comments": 11,
   "shares": 2,
   "captured_at": "2026-12-05T15:20:03.380334+00:00",
   "type": "unplanned",
