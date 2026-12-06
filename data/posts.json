@@ -7,9 +7,9 @@
   "published": "2026-12-06T13:33:37+00:00",
   "text": "UPDATE – SERVICE RESTORATION IN PROGRESS (DEMERARA AND BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise that power restoration efforts have commenced following the earlier system disturbance on the L21 Transmission Line, which interconnects the Onverwagt and Canefield Substations.\n\nGPL’s technical teams are working to progressively restore electricity supply to all affected customers in sections of Demerara and Berbice as quickly and safely as possible.\n\nGPL apologises for the continued inconvenience and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
-  "comments": 2,
-  "shares": 1,
+  "reactions": 5,
+  "comments": 10,
+  "shares": 2,
   "captured_at": "2026-12-06T13:35:03.750633+00:00",
   "type": "restored",
   "region": "Demerara",
@@ -29,9 +29,9 @@
   "published": "2026-12-06T13:22:16+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (DEMERARA AND BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that the L21 Transmission Line, which interconnects the Onverwagt and Canefield Substations, experienced a system disturbance, resulting in a service interruption to customers in sections of Demerara and Berbice.\n\nGPL’s technical teams are working to identify the cause of the disturbance and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 41,
-  "comments": 60,
-  "shares": 11,
+  "reactions": 48,
+  "comments": 66,
+  "shares": 13,
   "captured_at": "2026-12-06T13:25:03.376853+00:00",
   "type": "unplanned",
   "region": "Demerara",
@@ -115,7 +115,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 126,
+  "missing_runs": 127,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T03:15:03.488179+00:00"
  },
@@ -145,7 +145,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 126,
+  "missing_runs": 127,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T03:15:03.488179+00:00"
  },
@@ -175,7 +175,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 107,
+  "missing_runs": 108,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T04:50:03.360472+00:00"
  },
@@ -205,7 +205,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 141,
+  "missing_runs": 142,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T02:00:03.820033+00:00"
  },
@@ -235,7 +235,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 147,
+  "missing_runs": 148,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T01:30:02.903613+00:00"
  },
@@ -267,7 +267,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 153,
+  "missing_runs": 154,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T01:00:03.427677+00:00"
  },
@@ -283,7 +283,7 @@
   ],
   "reactions": 197,
   "comments": 136,
-  "shares": 156,
+  "shares": 157,
   "captured_at": "2026-12-05T20:40:03.566301+00:00",
   "type": "planned",
   "region": "Demerara",
