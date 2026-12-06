@@ -8,7 +8,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN) \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Water Street, Lombard Street, Alexander Village, Riverview and surrounding areas that they are currently experiencing a service interruption due to the distribution feeder going offline. \n\nOur technical teams are actively working to restore electricity supply to all affected customers. \n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
   "reactions": 7,
-  "comments": 5,
+  "comments": 6,
   "shares": 2,
   "captured_at": "2026-12-06T01:55:03.013846+00:00",
   "type": "unplanned",
@@ -33,8 +33,8 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from A to E Field Sophia that they are currently experiencing a service interruption due to the distribution feeder going offline. \n\nTechnical teams are working to restore electricity supply to affected customers. \n\nGPL apologizes for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 30,
-  "comments": 58,
-  "shares": 5,
+  "comments": 60,
+  "shares": 6,
   "captured_at": "2026-12-06T01:05:03.498693+00:00",
   "type": "unplanned",
   "region": "Georgetown",
@@ -104,7 +104,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T02:00:03.820033+00:00"
  },
@@ -134,7 +134,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 14,
+  "missing_runs": 15,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T01:30:02.903613+00:00"
  },
@@ -166,7 +166,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T01:00:03.427677+00:00"
  },
@@ -180,7 +180,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/934257950_122215568060585308_6530766532225818243_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=UEhVvV1ECB4Q7kNvwFzN4Bj&_nc_oc=AdoTkskFtGk5xbu0sLYnUPhz-AMgFT3zQO3E0f7JzNXEgDfxtUTL9SfTy3E90VCiFMA&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=QxB8Hi6byTcu-aWgwx9HLQ&oh=00_AQUdSXU99VEKjmqaD8ZSYo_07aPwiJQ3CXubMxDLBFTRmg&oe=6B1A3676"
   ],
-  "reactions": 173,
+  "reactions": 175,
   "comments": 120,
   "shares": 150,
   "captured_at": "2026-12-05T20:40:03.566301+00:00",
@@ -222,7 +222,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 75,
+  "missing_runs": 76,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -251,7 +251,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:10:03.622162+00:00"
  },
@@ -281,7 +281,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 90,
+  "missing_runs": 91,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T18:50:03.742355+00:00"
  },
@@ -310,7 +310,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:10:03.622162+00:00"
  },
@@ -337,7 +337,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T00:05:04.261244+00:00"
  },
@@ -367,7 +367,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 68,
+  "missing_runs": 69,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -399,7 +399,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 68,
+  "missing_runs": 69,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -428,7 +428,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 67,
+  "missing_runs": 68,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:10:03.622162+00:00"
  },
@@ -458,7 +458,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 68,
+  "missing_runs": 69,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -487,7 +487,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 68,
+  "missing_runs": 69,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -517,7 +517,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 68,
+  "missing_runs": 69,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T20:05:03.076424+00:00"
  },
@@ -547,7 +547,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T17:10:02.935711+00:00"
  },
@@ -578,7 +578,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 76,
+  "missing_runs": 77,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T16:40:04.123966+00:00"
  },
@@ -605,7 +605,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -637,7 +637,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 150,
+  "missing_runs": 151,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T10:25:03.003287+00:00"
  },
@@ -667,7 +667,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -692,7 +692,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -725,7 +725,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -754,7 +754,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -788,7 +788,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 192,
+  "missing_runs": 193,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T02:00:03.489263+00:00"
  },
@@ -818,7 +818,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T11:45:03.706223+00:00"
  },
@@ -850,7 +850,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 198,
+  "missing_runs": 199,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -882,7 +882,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 198,
+  "missing_runs": 199,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -913,7 +913,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 217,
+  "missing_runs": 218,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:45:03.297469+00:00"
  },
@@ -946,7 +946,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 198,
+  "missing_runs": 199,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:20:03.582760+00:00"
  },
@@ -973,7 +973,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 224,
+  "missing_runs": 225,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-04T23:10:03.457163+00:00"
  },
@@ -1003,7 +1003,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 200,
+  "missing_runs": 201,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-05T01:10:03.649045+00:00"
  },
