@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796687513",
+  "fb_time": 1796687513,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "We’re excited to announce the search for results-oriented and motivated individuals to join our team. Click the link to view the job description and apply  https://gplinc.com/about-us/vacancies/",
+  "published": "2026-12-07T23:51:53+00:00",
+  "text": "We’re excited to announce the search for results-oriented and motivated individuals to join our team. Click the link to view the job description and apply  https://gplinc.com/about-us/vacancies/",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/932592953_122215838678585308_291754667118873511_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M7utDWH5dsAQ7kNvwHutese&_nc_oc=Adog7tAuy5opVewVd-f-ZK0tAArhXLpCICNECqUuZSbZr8oyX9y_9M1YMzxly1gp0IQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=thG1SB5oKh05ww9egd9keg&oh=00_AQUKOVHIh-KT_ikkgbR8rLshyISji73xyblnVZAskFLM1g&oe=6B1D082D"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-07T23:55:02.979411+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796680766",
   "fb_time": 1796680766,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -23,7 +47,8 @@
   "times": [],
   "suspected_shedding": [
    "peak hours"
-  ]
+  ],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796662583",
