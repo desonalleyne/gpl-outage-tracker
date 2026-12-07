@@ -9,7 +9,7 @@
   "images": [],
   "reactions": 8,
   "comments": 18,
-  "shares": 3,
+  "shares": 4,
   "captured_at": "2026-12-07T14:35:03.815978+00:00",
   "type": "unplanned",
   "region": "Georgetown",
@@ -80,7 +80,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 174,
+  "missing_runs": 175,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-07T00:45:03.443141+00:00"
  },
@@ -105,7 +105,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 291,
+  "missing_runs": 292,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T15:00:03.087283+00:00"
  },
@@ -130,7 +130,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 291,
+  "missing_runs": 292,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T15:00:03.087283+00:00"
  },
