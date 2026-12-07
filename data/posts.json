@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/937399701_122215797074585308_794720775986623673_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BeHwFoXsQ3YQ7kNvwHejry2&_nc_oc=AdqSSOCV-Kmrc3IFvteqeY6xmPUBai2Kdw9F7QjvkdfdFnMPlIJMQuVMZFQkTjEbcno&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=kevfC4U41bSTzbD5mFgikw&oh=00_AQWvxUCQj1qFaR2LqG3zWAeRNaXXwkAeRnsal-XgPbgYFQ&oe=6B1CA3FB"
   ],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-07T15:55:02.947697+00:00",
@@ -52,7 +52,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-07T15:45:03.393036+00:00"
  },
@@ -64,8 +64,8 @@
   "published": "2026-12-07T14:30:29+00:00",
   "text": "ADVISORY — GEORGETOWN\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in South and North Ruimveldt, Tucville, Lamaha Park and Springs, Guyhoc Park and Gardens, Roxanne Burnham Gardens, Shirley Field Ridley Square that the service interruption being experienced is due to a feeder trip.\n\nOur technical teams are working to identify and resolve the issue and restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 18,
-  "comments": 22,
+  "reactions": 19,
+  "comments": 23,
   "shares": 5,
   "captured_at": "2026-12-07T14:35:03.815978+00:00",
   "type": "unplanned",
