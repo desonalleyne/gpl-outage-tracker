@@ -80,7 +80,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 176,
+  "missing_runs": 177,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-07T00:45:03.443141+00:00"
  },
@@ -105,7 +105,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 293,
+  "missing_runs": 294,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T15:00:03.087283+00:00"
  },
@@ -130,7 +130,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 293,
+  "missing_runs": 294,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-06T15:00:03.087283+00:00"
  },
