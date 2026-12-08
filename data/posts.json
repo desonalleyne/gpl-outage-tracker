@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796751159",
+  "fb_time": 1796751159,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – ROAD PROJECT (EAST COAST DEMERARA)",
+  "published": "2026-12-08T17:32:39+00:00",
+  "text": "UPDATE – ROAD PROJECT (EAST COAST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that road project works along the East Coast of Demerara commenced later than scheduled, at approximately 11:00 hrs, but are currently progressing.\n\nThese works form part of the Government of Guyana's ongoing nationwide infrastructural programme and include the shifting of the Medium Voltage (MV) network from old to new poles and the removal of old structures.\n\nAs a result, customers at Coldingen, south of the Railway Embankment, continue to experience an interruption in electricity supply while these works are being carried out.\n\nGPL apologises for any inconvenience caused and thanks customers for their understanding as these works progress in the national interest.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-08T17:35:03.700368+00:00",
+  "type": "update",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "11:00 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796747418",
   "fb_time": 1796747418,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -66,8 +90,8 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/939670838_122215927406585308_7030488002080673648_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uH70D_NdKzIQ7kNvwE0Jb_d&_nc_oc=Adq9-u9HeCq9YyBTAUocPIDgsJCYXLlot9YaUtH2b5KYd0xBrziq5bucGchlMRtq008&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=NzbXGSSmBHf479ApLoBKiw&oh=00_AQW7jEE4-sVrI7Uj8VJVlktqfypxiodn6C5JM5maxL-9eg&oe=6B1DDDB4"
   ],
   "reactions": 142,
-  "comments": 132,
-  "shares": 43,
+  "comments": 133,
+  "shares": 44,
   "captured_at": "2026-12-08T14:55:03.445834+00:00",
   "type": "other",
   "region": "Georgetown",
