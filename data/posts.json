@@ -11,7 +11,7 @@
   ],
   "reactions": 0,
   "comments": 0,
-  "shares": 1,
+  "shares": 3,
   "captured_at": "2026-12-08T13:05:03.103704+00:00",
   "type": "other",
   "region": "East Coast Demerara",
@@ -43,7 +43,8 @@
   "feeders": [],
   "areas": [],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796724251",
@@ -51,7 +52,7 @@
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
   "title": "REMINDER",
   "published": "2026-12-08T10:04:11+00:00",
-  "text": "REMINDER",
+  "text": "REMINDER\n\nUPDATE: Please be advised that the start time of these works has been moved to 11:00 hrs due to the current inclement weather. We apologise for any inconvenience caused.",
   "images": [],
   "reactions": 0,
   "comments": 0,
@@ -64,7 +65,9 @@
   "feeder_offline": false,
   "feeders": [],
   "areas": [],
-  "times": [],
+  "times": [
+   "11:00 hrs"
+  ],
   "suspected_shedding": []
  },
  {
@@ -131,8 +134,7 @@
   "feeders": [],
   "areas": [],
   "times": [],
-  "suspected_shedding": [],
-  "missing_runs": 1
+  "suspected_shedding": []
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796687513",
@@ -157,7 +159,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-08T10:10:03.945769+00:00"
  },
@@ -186,7 +188,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 159,
+  "missing_runs": 160,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-08T00:00:04.111942+00:00"
  },
@@ -217,7 +219,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-08T10:10:03.945769+00:00"
  },
