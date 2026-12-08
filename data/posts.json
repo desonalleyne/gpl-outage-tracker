@@ -1,5 +1,37 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796743363",
+  "fb_time": 1796743363,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – ROAD EXPANSION WORKS (GEORGETOWN)",
+  "published": "2026-12-08T15:22:43+00:00",
+  "text": "UPDATE – ROAD EXPANSION WORKS (GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that road expansion works at Louisa Row and Princess Street commenced later than scheduled due to inclement weather but are currently underway.\n\nThese works include the relocation of the GAB pole as part of the Government of Guyana's ongoing nationwide infrastructural programme.\n\nAs a result, customers in Charlestown, Sussex Street, Durban Street, Wortmanville, Cummings Street south of North Road and surrounding environs are experiencing an interruption in electricity supply while these works are being carried out.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding as these works progress in the national interest.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938667700_122215932338585308_8267082768384474172_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=slPB1UHYSyEQ7kNvwFgRZP9&_nc_oc=Adoax-y7pJjHJ1Y7MKDt_U24Ro6tQNojaTFehgJZ0QG5Tzy9CLO1fNcqcbZQejx3vtQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=JIWp2NJlTiD0yn6v73-mbg&oh=00_AQW6SyMlbOvNWuPnXTU20rndPVS7v9eXjUuuNt1ODv6R4A&oe=6B1DFD4F",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938667700_122215932338585308_8267082768384474172_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=slPB1UHYSyEQ7kNvwFgRZP9&_nc_oc=Adoax-y7pJjHJ1Y7MKDt_U24Ro6tQNojaTFehgJZ0QG5Tzy9CLO1fNcqcbZQejx3vtQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=JIWp2NJlTiD0yn6v73-mbg&oh=00_AQW6SyMlbOvNWuPnXTU20rndPVS7v9eXjUuuNt1ODv6R4A&oe=6B1DFD4F",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938056418_122215932350585308_7041389145988392674_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ngC4r9yoiXIQ7kNvwG-p0ef&_nc_oc=AdpG1Vgy6HDCIssKonIC4ZYWGgSZWNyzDznM1q4cyK-kkKbgkSHrMJQEqbvKl9ZWir8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=JIWp2NJlTiD0yn6v73-mbg&oh=00_AQWe3fJy_oMva3598hP9a3pPDxaYXf5PsY2JaMVfFa-2VA&oe=6B1E02AE"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-08T15:25:03.062439+00:00",
+  "type": "update",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Charlestown",
+   "Sussex Street",
+   "Durban Street",
+   "Wortmanville",
+   "Cummings Street"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796741571",
   "fb_time": 1796741571,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -9,9 +41,9 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/939670838_122215927406585308_7030488002080673648_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uH70D_NdKzIQ7kNvwE0Jb_d&_nc_oc=Adq9-u9HeCq9YyBTAUocPIDgsJCYXLlot9YaUtH2b5KYd0xBrziq5bucGchlMRtq008&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=NzbXGSSmBHf479ApLoBKiw&oh=00_AQW7jEE4-sVrI7Uj8VJVlktqfypxiodn6C5JM5maxL-9eg&oe=6B1DDDB4"
   ],
-  "reactions": 51,
-  "comments": 61,
-  "shares": 22,
+  "reactions": 58,
+  "comments": 69,
+  "shares": 26,
   "captured_at": "2026-12-08T14:55:03.445834+00:00",
   "type": "other",
   "region": "Georgetown",
