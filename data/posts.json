@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/932592953_122215838678585308_291754667118873511_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M7utDWH5dsAQ7kNvwHutese&_nc_oc=Adog7tAuy5opVewVd-f-ZK0tAArhXLpCICNECqUuZSbZr8oyX9y_9M1YMzxly1gp0IQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=thG1SB5oKh05ww9egd9keg&oh=00_AQUKOVHIh-KT_ikkgbR8rLshyISji73xyblnVZAskFLM1g&oe=6B1D082D"
   ],
-  "reactions": 3,
+  "reactions": 4,
   "comments": 5,
   "shares": 1,
   "captured_at": "2026-12-07T23:55:02.979411+00:00",
@@ -48,7 +48,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-08T00:00:04.111942+00:00"
  },
