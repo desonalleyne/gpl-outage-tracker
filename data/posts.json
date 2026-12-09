@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796830647",
+  "fb_time": 1796830647,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE",
+  "published": "2026-12-09T15:37:27+00:00",
+  "text": "ADVISORY || EMERGENCY SERVICE INTERRUPTION- BERBICE \n\nGuyana Power and Light Inc. (GPL) wishes to notify customers from Columbia to Central Mahaicony that you are currently experiencing a service interruption due to a feeder trip.\n\nOur teams are currently working towards restoring power to all affected areas as soon as possible.\n\nGPL sincerely apologises for any inconvenience caused and thank customers for their understanding and patience.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-09T15:40:03.710719+00:00",
+  "type": "unplanned",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Columbia to Central Mahaicony"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796826925",
   "fb_time": 1796826925,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -81,7 +105,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -110,7 +134,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00",
-  "missing_runs": 83
+  "missing_runs": 84
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796786756",
@@ -140,7 +164,7 @@
    "01:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -171,7 +195,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -198,7 +222,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
