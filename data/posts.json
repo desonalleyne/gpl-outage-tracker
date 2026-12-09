@@ -26,7 +26,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -55,7 +55,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00",
-  "missing_runs": 4
+  "missing_runs": 5
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796786756",
@@ -85,7 +85,7 @@
    "01:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -116,7 +116,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -143,7 +143,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -214,7 +214,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/939670838_122215927406585308_7030488002080673648_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uH70D_NdKzIQ7kNvwE0Jb_d&_nc_oc=Adq9-u9HeCq9YyBTAUocPIDgsJCYXLlot9YaUtH2b5KYd0xBrziq5bucGchlMRtq008&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=NzbXGSSmBHf479ApLoBKiw&oh=00_AQW7jEE4-sVrI7Uj8VJVlktqfypxiodn6C5JM5maxL-9eg&oe=6B1DDDB4"
   ],
   "reactions": 174,
-  "comments": 162,
+  "comments": 163,
   "shares": 51,
   "captured_at": "2026-12-08T14:55:03.445834+00:00",
   "type": "other",
