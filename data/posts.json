@@ -26,7 +26,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -55,7 +55,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00",
-  "missing_runs": 47
+  "missing_runs": 48
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796786756",
@@ -85,7 +85,7 @@
    "01:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -116,7 +116,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -143,7 +143,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
@@ -201,7 +201,8 @@
    "Cummings Street"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796741571",
@@ -261,7 +262,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/936355280_122215925096585308_420066218309224306_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6YOPk9Vaj7gQ7kNvwHAz8ms&_nc_oc=Adp_38fd7fBoBUO-aCvK5S1YKk0wIVEzhMnFhNOhdkiSc95KBQDllvDq4-cq0oV4ON0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=s-KtoSMihglOQT1VxPTwyg&oh=00_AQUndBrdlDSjxQ-qfjAe7ISt_K_VLkDhP3p9RDDPR0dFSA&oe=6B1DDE24"
   ],
-  "reactions": 1,
+  "reactions": 2,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-08T14:35:03.438138+00:00",
