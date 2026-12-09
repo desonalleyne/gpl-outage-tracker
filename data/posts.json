@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796840491",
+  "fb_time": 1796840491,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – PLANNED MAINTENANCE (EAST BANK DEMERARA)",
+  "published": "2026-12-09T18:21:31+00:00",
+  "text": "UPDATE – PLANNED MAINTENANCE (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that planned maintenance works at Diamond, Farm and Little Diamond are still in progress.\n\nThese works include the transfer of Medium Voltage (MV) mains to new poles, replacement of defective switches, crossarms and insulators, and removal of old poles.\n\nAs a result, customers in Diamond, Little Diamond, Farm and Herstelling will continue to experience an interruption in electricity supply until approximately 16:00 hrs to facilitate the completion of these works.\n\nGPL apologises for any inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/936689738_122216082050585308_7178988154865840254_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=UHyby8h2op8Q7kNvwG1xbBb&_nc_oc=Adpj-qZPMSphAdCiOTlJ2D_ule2kg7atdi_VEF0VO7OXgiN4Cvsm7RtsT5FRmHDjWJA&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Jr_wVAbV8bjKaRVUS0riAg&oh=00_AQXUi6-_2T-voERIzpGIWyhfKCUIb2iU98caZPyVyk11ZQ&oe=6B1F7433"
+  ],
+  "reactions": 2,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-09T18:25:03.880741+00:00",
+  "type": "update",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Diamond",
+   "Little Diamond",
+   "Farm",
+   "Herstelling"
+  ],
+  "times": [
+   "16:00 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796836480",
   "fb_time": 1796836480,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
