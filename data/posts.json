@@ -26,7 +26,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796788396",
@@ -51,9 +53,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "deleted_from_source": false,
-  "deleted_seen_at": "2026-12-09T04:30:03.790680+00:00",
-  "missing_runs": 1
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00",
+  "missing_runs": 2
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796786756",
@@ -83,7 +85,9 @@
    "01:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796779223",
@@ -112,7 +116,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796751159",
@@ -137,7 +143,9 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-09T08:50:03.192720+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796747418",
