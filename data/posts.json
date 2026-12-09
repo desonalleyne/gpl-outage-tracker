@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796790858",
+  "fb_time": 1796790858,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – SERVICE INTERRUPTION (FIFTH FIELD, CUMMINGS LODGE)",
+  "published": "2026-12-09T04:34:18+00:00",
+  "text": "UPDATE – SERVICE INTERRUPTION (FIFTH FIELD, CUMMINGS LODGE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in sections of Fifth Field, Cummings Lodge, and the immediate surrounding areas that remedial works are still ongoing to rectify a burst wire on GPL’s electricity network.\n\nOur technical teams continue to work diligently to complete the necessary repairs and restore electricity supply to all affected customers as quickly and safely as possible.\n\nFurther information, including an estimated restoration time, will be provided in a subsequent update.\n\nGPL apologises for the continued inconvenience and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/939636896_122215999286585308_4074546351856543519_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VEzkg3VArhgQ7kNvwFjj27w&_nc_oc=AdoAiYCf5Z9iQLpTUv-MrSkdkBiOSd21cCDj_FedBUThYkYWRroPZk2_9Cush0r1ilA&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=IV8sp8tWvZt-yx7IMeneEA&oh=00_AQWokHg0HUNENX2h799OLdob0gCecLSx67O4Iiy2K7qQ6Q&oe=6B1EB3DA",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/939636896_122215999286585308_4074546351856543519_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VEzkg3VArhgQ7kNvwFjj27w&_nc_oc=AdoAiYCf5Z9iQLpTUv-MrSkdkBiOSd21cCDj_FedBUThYkYWRroPZk2_9Cush0r1ilA&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=IV8sp8tWvZt-yx7IMeneEA&oh=00_AQWokHg0HUNENX2h799OLdob0gCecLSx67O4Iiy2K7qQ6Q&oe=6B1EB3DA",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/939708317_122215999334585308_3078034556816727962_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=twaxfqQLDVYQ7kNvwFC7Q-7&_nc_oc=Adq9-lo9kUhZhlib8-cC89Iwjc8QpJ-dhFldtxn9gLwX7rRxseAEYiO-JIyubsDs0LE&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=IV8sp8tWvZt-yx7IMeneEA&oh=00_AQUvmgdOHH35pj0MnDQVC9A-4DV-sqQeoFkuJC8M2QxRHA&oe=6B1EA6C3"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-09T04:35:03.509202+00:00",
+  "type": "update",
+  "region": "Fifth Field, Cummings Lodge",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Cummings Lodge"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796788396",
   "fb_time": 1796788396,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +36,7 @@
   "text": "UPDATE – SERVICE RESTORATION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in sections from Garden of Eden to Grove that emergency works to replace a broken crossarm on GPL’s electricity network have been successfully completed.\n\nElectricity supply has been restored to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 4,
-  "comments": 6,
+  "comments": 8,
   "shares": 1,
   "captured_at": "2026-12-09T03:55:03.440530+00:00",
   "type": "restored",
@@ -22,8 +50,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
-  "deleted_from_source": true,
+  "deleted_from_source": false,
   "deleted_seen_at": "2026-12-09T04:30:03.790680+00:00"
  },
  {
@@ -36,9 +63,9 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/932396871_122215993244585308_4897866772426665622_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=K8eKODQ4pdkQ7kNvwHnpvGL&_nc_oc=AdoXpMTMcRe2SsifEbZCjFSJV0MYM9dih7rDECfWSfkPmnRYQxFtXZRDH0XF-SMaEeI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=I5xcqDIO3qtY7Du9UV9sVQ&oh=00_AQXuDbtT_PwgWROIJpWEFbOPGVLc9dMRTD9mIlQUVM27AQ&oe=6B1EB654"
   ],
-  "reactions": 11,
+  "reactions": 12,
   "comments": 19,
-  "shares": 1,
+  "shares": 3,
   "captured_at": "2026-12-09T03:30:03.342244+00:00",
   "type": "unplanned",
   "region": "East Bank Demerara",
@@ -67,7 +94,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/935672263_122215979288585308_2870939116250100275_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GDVVGGJH3pYQ7kNvwEYpVZn&_nc_oc=Adpisga_q6LrE1HR1IyTChRxxRCSlKXeGnCxtxczKncaakLqXtWuKhWR6x4Y4wTfM5k&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=wughhWT0otNpIyT0K0sr6Q&oh=00_AQWSrkaOSGwRcKXgAFlmfPM-XWjxq0irN1lre-oeqqInYA&oe=6B1E9BAB",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/937204707_122215979360585308_729743277566602305_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=L7Mq3JKN3y0Q7kNvwGw6iZ-&_nc_oc=AdqSo18W2Qx_X7S-r-_ZryHJezFKuEkttjjL7zeMCd_C1gNPbHsMZOZydp10rps82Lw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=wughhWT0otNpIyT0K0sr6Q&oh=00_AQXJd1NZsGY7XYJ2wnmn5seQZ5ZFcPx45j3wBpV0UwUbyA&oe=6B1E95ED"
   ],
-  "reactions": 11,
+  "reactions": 12,
   "comments": 14,
   "shares": 6,
   "captured_at": "2026-12-09T01:25:03.378891+00:00",
