@@ -13,7 +13,7 @@
   ],
   "reactions": 8,
   "comments": 0,
-  "shares": 2,
+  "shares": 3,
   "captured_at": "2026-12-10T15:50:03.630364+00:00",
   "type": "update",
   "region": "East Bank Demerara",
@@ -114,7 +114,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
