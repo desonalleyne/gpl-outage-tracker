@@ -27,7 +27,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -63,7 +63,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -88,7 +88,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -152,7 +152,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 316,
+  "missing_runs": 317,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -203,7 +203,7 @@
   ],
   "reactions": 29,
   "comments": 1,
-  "shares": 18,
+  "shares": 19,
   "captured_at": "2026-12-09T16:45:03.080652+00:00",
   "type": "other",
   "region": "Berbice",
@@ -249,7 +249,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 184,
+  "missing_runs": 185,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -283,7 +283,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 188,
+  "missing_runs": 189,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T17:00:03.171620+00:00"
  },
@@ -310,7 +310,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 184,
+  "missing_runs": 185,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
