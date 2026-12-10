@@ -7,7 +7,7 @@
   "published": "2026-12-10T19:14:26+00:00",
   "text": "UPDATE – SCHEDULED SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Rahaman's Turn, Ruimveldt to Providence Public Road that scheduled maintenance will require an additional 30 minutes due to the complex nature of the works.\n\nGPL’s technical teams are undertaking the transfer of Medium Voltage (MV) mains to new poles, replacement of crossarms and insulators, and removal of old poles at Bagotstown, Nandy Park and Agricola Public Road.\n\nThe works were scheduled to be completed at 15:30hrs but will now be expected to conclude at 16,:00hrs, following which electricity supply will be restored to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
   "images": [],
-  "reactions": 8,
+  "reactions": 9,
   "comments": 3,
   "shares": 1,
   "captured_at": "2026-12-10T19:15:03.409593+00:00",
@@ -97,8 +97,8 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/929318616_122216151152585308_7616451343825025891_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=U1Iih2aLjPsQ7kNvwF_ZpAe&_nc_oc=AdoxT0pWaFSnl7WQjThNzaqv07A97FsqLam3UVvVuRHCaJyqf0KluD-F4tSvFFXwY-o&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=z9NPQ9c2pon1epWkP6_xFg&oh=00_AQX3wjzuZlbJqTrpeLB0zmhK5YniOZ6pqxUFP29wi_EZ9A&oe=6B206A4F",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/928475289_122216151200585308_1231905965045911657_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MjLWNdOT8hMQ7kNvwGpZUXh&_nc_oc=AdpmDDqrXwVWrm40QZjRYMbWozpn0jshwrVFQAAzZGYaXTGmBEw3OqmMAGCswgW-BZg&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=z9NPQ9c2pon1epWkP6_xFg&oh=00_AQWPt87zBmjLbZmZuuYmp63wAMjWbVWOxJkSKhRgGy8Mdg&oe=6B2068FE"
   ],
-  "reactions": 38,
-  "comments": 13,
+  "reactions": 39,
+  "comments": 14,
   "shares": 4,
   "captured_at": "2026-12-10T10:25:03.774936+00:00",
   "type": "other",
@@ -143,7 +143,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 283,
+  "missing_runs": 284,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
