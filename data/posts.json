@@ -7,7 +7,7 @@
   "published": "2026-12-11T22:11:26+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nDear Customers on the Essequibo Coast, please be advised that you are currently experiencing a service interruption due to a trip at the Anna Regina Power station. \n\nTechnical teams are working to identify the cause and restore electricity supply to all affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 17,
+  "reactions": 18,
   "comments": 19,
   "shares": 5,
   "captured_at": "2026-12-11T22:15:03.607116+00:00",
@@ -39,7 +39,7 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938434093_122216318810585308_8772822934276729686_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rrsCN2v0Kx8Q7kNvwHPlM5t&_nc_oc=Adqr3TS7ZM-lsu-Xafk1_Mtr3ueYmeBK-eX7pPebgSJjU9AWwAd8PWi7Vs2955sx6xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=2E5nfAGYiQ7M-RzwVfiHCw&oh=00_AQUpgrCW082AxmU08qIuzpzLs8PdOiDvjylmSzG8wBj4iQ&oe=6B222DB7",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/936712884_122216318924585308_3099889219040783407_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap7yQslUV7wQ7kNvwGrm55S&_nc_oc=Adr1dmG5CsgfTuwwxb2fVkRygx3jB_pJASE8ztYjFnQwIq0Vf-XlF9OmmUX8IBU65QU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=2E5nfAGYiQ7M-RzwVfiHCw&oh=00_AQULKy8HzGPktC9oAK-MlOX4bpTHl20-OlwSwc_46DyAKA&oe=6B221A9F"
   ],
-  "reactions": 14,
+  "reactions": 15,
   "comments": 4,
   "shares": 6,
   "captured_at": "2026-12-11T19:35:03.500783+00:00",
@@ -88,7 +88,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
@@ -185,7 +185,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 101,
+  "missing_runs": 102,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -216,7 +216,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -248,7 +248,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 313,
+  "missing_runs": 314,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -284,7 +284,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 313,
+  "missing_runs": 314,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -309,7 +309,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 313,
+  "missing_runs": 314,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -342,7 +342,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 136,
+  "missing_runs": 137,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -376,7 +376,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 601,
+  "missing_runs": 602,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -410,7 +410,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 136,
+  "missing_runs": 137,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
