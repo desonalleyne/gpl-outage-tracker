@@ -46,7 +46,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/929522354_122216298962585308_3062623457178545347_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HgDmH21uLtgQ7kNvwFdEG2f&_nc_oc=AdpU4EhxVdOabSerByc3dVZ36UtZrNRiL-2m5f--pbiNd5WzOh5kQ7GIRBaBKqZAuw4&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=WRnGVjJGMYrKJE7y-YatQw&oh=00_AQUf3orIZvtaz0gSJ_OVDVadeRZAIuMolZefdgcpCuWL9Q&oe=6B21F5F3"
   ],
   "reactions": 28,
-  "comments": 6,
+  "comments": 7,
   "shares": 6,
   "captured_at": "2026-12-11T15:05:03.147540+00:00",
   "type": "update",
@@ -154,7 +154,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -185,7 +185,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -217,7 +217,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 284,
+  "missing_runs": 285,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -253,7 +253,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 284,
+  "missing_runs": 285,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -278,7 +278,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 284,
+  "missing_runs": 285,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -311,7 +311,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 107,
+  "missing_runs": 108,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -345,7 +345,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 572,
+  "missing_runs": 573,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -379,7 +379,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 107,
+  "missing_runs": 108,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
