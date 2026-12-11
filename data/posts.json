@@ -39,7 +39,7 @@
   ],
   "reactions": 68,
   "comments": 60,
-  "shares": 34,
+  "shares": 35,
   "captured_at": "2026-12-10T23:55:02.945448+00:00",
   "type": "other",
   "region": null,
@@ -79,7 +79,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 157,
+  "missing_runs": 158,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -115,7 +115,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 157,
+  "missing_runs": 158,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -140,7 +140,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 157,
+  "missing_runs": 158,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -204,7 +204,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 445,
+  "missing_runs": 446,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
