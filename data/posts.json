@@ -7,7 +7,7 @@
   "published": "2026-12-11T12:05:13+00:00",
   "text": "REMINDER!",
   "images": [],
-  "reactions": 7,
+  "reactions": 8,
   "comments": 7,
   "shares": 0,
   "captured_at": "2026-12-11T12:10:03.612259+00:00",
@@ -60,7 +60,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/927823977_122216221700585308_7661991745440166467_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CxfyluJohCkQ7kNvwGsHNDB&_nc_oc=AdpGIXEahS4NUsTJIacqSte_ka7FzBrZeAjRQxZQfYtiU0MRQt9mKq7QNTChsDuOcik&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=gQ_Cp-hZh4n9H8qYRL4whw&oh=00_AQXNaMycop4mxZ-TLcnerzCbpcJLvrFweBVpUM7zADP5rw&oe=6B210FBA"
   ],
   "reactions": 76,
-  "comments": 70,
+  "comments": 72,
   "shares": 39,
   "captured_at": "2026-12-10T23:55:02.945448+00:00",
   "type": "other",
@@ -101,7 +101,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 191,
+  "missing_runs": 192,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -137,7 +137,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 191,
+  "missing_runs": 192,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -162,7 +162,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 191,
+  "missing_runs": 192,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -195,7 +195,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 14,
+  "missing_runs": 15,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -229,7 +229,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 479,
+  "missing_runs": 480,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -263,7 +263,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 14,
+  "missing_runs": 15,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
