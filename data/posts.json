@@ -1,5 +1,51 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796997917",
+  "fb_time": 1796997917,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "WATCH ||| Press Conference by His Excellency Dr. Mohamed Irfaan Ali, President of the Co-operative Republic of Guyana.",
+  "published": "2026-12-11T14:05:17+00:00",
+  "text": "WATCH ||| Press Conference by His Excellency Dr. Mohamed Irfaan Ali, President of the Co-operative Republic of Guyana.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-11T14:10:04.137821+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1796995705",
+  "fb_time": 1796995705,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "WATCH ||| Press Conference by His Excellency Dr. Mohamed Irfaan Ali, President of the Co-operative Republic of Guyana.",
+  "published": "2026-12-11T13:28:25+00:00",
+  "text": "WATCH ||| Press Conference by His Excellency Dr. Mohamed Irfaan Ali, President of the Co-operative Republic of Guyana.",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/957698340_1707707704218394_2378423415409185881_n.jpg?stp=dst-jpg_s526x296_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=df2c94&_nc_ohc=MyQAmSRxnlAQ7kNvwHtdZrI&_nc_oc=AdrUQVQe6r77UnG3RuoxuG0NozFUjaHMwuNLYBrTXF7nUYKJz8kXJF2w9uZalqTcUrM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=EXZGYsgBe1p0iagJHO9npg&oh=00_AQXju47gfYBXyN2ypImmeoOICmVIAT-Pu5gn6nCXHGKX0w&oe=6B21C690"
+  ],
+  "reactions": null,
+  "comments": null,
+  "shares": null,
+  "captured_at": "2026-12-11T14:10:04.137821+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796990713",
   "fb_time": 1796990713,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -71,7 +117,8 @@
   "feeders": [],
   "areas": [],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796930066",
@@ -101,7 +148,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 201,
+  "missing_runs": 202,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -137,7 +184,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 201,
+  "missing_runs": 202,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -162,7 +209,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 201,
+  "missing_runs": 202,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -195,7 +242,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -229,7 +276,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 489,
+  "missing_runs": 490,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -263,7 +310,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
