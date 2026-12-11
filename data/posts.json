@@ -37,7 +37,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/927871544_122216221658585308_8662524364581181598_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=AQEczm7pl6AQ7kNvwHqsa3O&_nc_oc=Adr3pii_wy_U7kpIbeaIyoXGE-2k1lz55U-N5Y93cWjY-HGajO4zNrPhlcmt0ht2OH8&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=gQ_Cp-hZh4n9H8qYRL4whw&oh=00_AQVZYOndsaC2GuMqZhEUbgKefk4ZZbhbv0mUoPR1Nw9wNQ&oe=6B210AA6",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/927823977_122216221700585308_7661991745440166467_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CxfyluJohCkQ7kNvwGsHNDB&_nc_oc=AdpGIXEahS4NUsTJIacqSte_ka7FzBrZeAjRQxZQfYtiU0MRQt9mKq7QNTChsDuOcik&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=gQ_Cp-hZh4n9H8qYRL4whw&oh=00_AQXNaMycop4mxZ-TLcnerzCbpcJLvrFweBVpUM7zADP5rw&oe=6B210FBA"
   ],
-  "reactions": 70,
+  "reactions": 71,
   "comments": 65,
   "shares": 36,
   "captured_at": "2026-12-10T23:55:02.945448+00:00",
@@ -79,7 +79,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -115,7 +115,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -140,7 +140,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -204,7 +204,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 456,
+  "missing_runs": 457,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
