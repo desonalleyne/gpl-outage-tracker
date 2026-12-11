@@ -1,5 +1,27 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1796990713",
+  "fb_time": 1796990713,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "REMINDER!",
+  "published": "2026-12-11T12:05:13+00:00",
+  "text": "REMINDER!",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-11T12:10:03.612259+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1796960399",
   "fb_time": 1796960399,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -79,7 +101,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 177,
+  "missing_runs": 178,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -115,7 +137,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 177,
+  "missing_runs": 178,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -140,7 +162,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 177,
+  "missing_runs": 178,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -172,7 +194,8 @@
    "Kingston"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796840491",
@@ -204,7 +227,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 465,
+  "missing_runs": 466,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -237,7 +260,8 @@
    "Kingston"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796834655",
