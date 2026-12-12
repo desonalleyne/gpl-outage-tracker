@@ -8,7 +8,7 @@
   "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that following a trip at the Anna Regina Power Station, restoration efforts are currently underway. \n\nTechnical teams are actively working to restore electricity to the remaining affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
   "images": [],
   "reactions": 12,
-  "comments": 7,
+  "comments": 8,
   "shares": 1,
   "captured_at": "2026-12-11T23:55:03.279501+00:00",
   "type": "update",
@@ -91,8 +91,8 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938434093_122216318810585308_8772822934276729686_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rrsCN2v0Kx8Q7kNvwHPlM5t&_nc_oc=Adqr3TS7ZM-lsu-Xafk1_Mtr3ueYmeBK-eX7pPebgSJjU9AWwAd8PWi7Vs2955sx6xQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=2E5nfAGYiQ7M-RzwVfiHCw&oh=00_AQUpgrCW082AxmU08qIuzpzLs8PdOiDvjylmSzG8wBj4iQ&oe=6B222DB7",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/936712884_122216318924585308_3099889219040783407_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap7yQslUV7wQ7kNvwGrm55S&_nc_oc=Adr1dmG5CsgfTuwwxb2fVkRygx3jB_pJASE8ztYjFnQwIq0Vf-XlF9OmmUX8IBU65QU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=2E5nfAGYiQ7M-RzwVfiHCw&oh=00_AQULKy8HzGPktC9oAK-MlOX4bpTHl20-OlwSwc_46DyAKA&oe=6B221A9F"
   ],
-  "reactions": 17,
-  "comments": 4,
+  "reactions": 18,
+  "comments": 5,
   "shares": 6,
   "captured_at": "2026-12-11T19:35:03.500783+00:00",
   "type": "planned",
@@ -140,7 +140,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
