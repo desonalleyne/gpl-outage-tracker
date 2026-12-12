@@ -8,7 +8,7 @@
   "text": "REMINDER!",
   "images": [],
   "reactions": 0,
-  "comments": 0,
+  "comments": 1,
   "shares": 0,
   "captured_at": "2026-12-12T11:50:03.825890+00:00",
   "type": "other",
@@ -30,7 +30,7 @@
   "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that technical teams continue to work towards repowering the remaining affected customers.\n\nGPL sincerely apologises for the extended interruption and recognises the inconvenience this has caused. Our teams remain focused on restoring electricity supply to all outstanding areas.",
   "images": [],
   "reactions": 9,
-  "comments": 6,
+  "comments": 7,
   "shares": 1,
   "captured_at": "2026-12-12T10:30:03.015054+00:00",
   "type": "update",
@@ -146,7 +146,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -182,7 +182,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -216,7 +216,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 51,
+  "missing_runs": 52,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
@@ -241,7 +241,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -268,7 +268,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -295,7 +295,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:50:03.825890+00:00",
-  "missing_runs": 5
+  "missing_runs": 6
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796960399",
@@ -320,7 +320,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -351,7 +351,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 121,
+  "missing_runs": 122,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -383,7 +383,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 322,
+  "missing_runs": 323,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -419,7 +419,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 322,
+  "missing_runs": 323,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -444,7 +444,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 322,
+  "missing_runs": 323,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -477,7 +477,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -511,7 +511,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 610,
+  "missing_runs": 611,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -545,7 +545,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
