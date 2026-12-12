@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797093368",
+  "fb_time": 1797093368,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "PRESS RELEASE",
+  "published": "2026-12-12T16:36:08+00:00",
+  "text": "PRESS RELEASE \n\nGPL PROVIDES UPDATE ON ELECTRICITY SUPPLY TO ESSEQUIBO COAST\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that electricity supply has been affected following a trip on Unit #2 (Caterpillar), along with a loss of communication with the Charity Solar Farm. These issues have contributed to generation challenges, resulting in interruptions across sections of the Essequibo Coast.\n\nTechnical teams will undertake remedial works on Units #2 and #8 (Caterpillar) and address the communication issue with the Charity Solar Farm to stabilise generation and facilitate the restoration of electricity supply to all affected customers.\n\nGPL is working towards restoring electricity supply to customers from Somerset to Charity, with full restoration expected by approximately 15:00 hrs today, Saturday, December 12, 2026.\n\nGPL sincerely apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-12T16:40:03.780757+00:00",
+  "type": "unplanned",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Somerset to Charity",
+   "Charity",
+   "Farm"
+  ],
+  "times": [
+   "15:00 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797092324",
   "fb_time": 1797092324,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -32,7 +60,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T16:30:03.457710+00:00"
  },
@@ -114,7 +142,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 31,
+  "missing_runs": 32,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T14:10:03.634282+00:00"
  },
