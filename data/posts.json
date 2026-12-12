@@ -1,5 +1,27 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797071101",
+  "fb_time": 1797071101,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)",
+  "published": "2026-12-12T10:25:01+00:00",
+  "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that technical teams continue to work towards repowering the remaining affected customers.\n\nGPL sincerely apologises for the extended interruption and recognises the inconvenience this has caused. Our teams remain focused on restoring electricity supply to all outstanding areas.",
+  "images": [],
+  "reactions": 1,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-12T10:30:03.015054+00:00",
+  "type": "update",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797044770",
   "fb_time": 1797044770,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
