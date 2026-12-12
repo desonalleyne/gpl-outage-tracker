@@ -55,7 +55,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
@@ -82,7 +82,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
@@ -137,7 +137,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
@@ -184,7 +184,7 @@
   "published": "2026-12-12T16:36:08+00:00",
   "text": "PRESS RELEASE \n\nGPL PROVIDES UPDATE ON ELECTRICITY SUPPLY TO ESSEQUIBO COAST\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that electricity supply has been affected following a trip on Unit #2 (Caterpillar), along with a loss of communication with the Charity Solar Farm. These issues have contributed to generation challenges, resulting in interruptions across sections of the Essequibo Coast.\n\nTechnical teams will undertake remedial works on Units #2 and #8 (Caterpillar) and address the communication issue with the Charity Solar Farm to stabilise generation and facilitate the restoration of electricity supply to all affected customers.\n\nGPL is working towards restoring electricity supply to customers from Somerset to Charity, with full restoration expected by approximately 15:00 hrs today, Saturday, December 12, 2026.\n\nGPL sincerely apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
   "images": [],
-  "reactions": 17,
+  "reactions": 19,
   "comments": 5,
   "shares": 6,
   "captured_at": "2026-12-12T16:40:03.780757+00:00",
@@ -237,7 +237,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 49,
+  "missing_runs": 50,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T16:30:03.457710+00:00"
  },
@@ -271,7 +271,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T17:35:03.777971+00:00"
  },
@@ -296,7 +296,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 42,
+  "missing_runs": 43,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T17:05:03.853918+00:00"
  },
@@ -325,7 +325,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 77,
+  "missing_runs": 78,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T14:10:03.634282+00:00"
  },
@@ -356,7 +356,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 42,
+  "missing_runs": 43,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T17:05:03.853918+00:00"
  },
@@ -384,7 +384,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 29,
+  "missing_runs": 30,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T18:10:03.469717+00:00"
  },
@@ -411,7 +411,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 42,
+  "missing_runs": 43,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T17:05:03.853918+00:00"
  },
@@ -460,7 +460,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T17:45:02.980512+00:00",
-  "missing_runs": 34
+  "missing_runs": 35
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797044770",
@@ -487,7 +487,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 73,
+  "missing_runs": 74,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T13:25:04.280271+00:00"
  },
@@ -514,7 +514,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 75,
+  "missing_runs": 76,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T13:15:03.511518+00:00"
  },
@@ -547,7 +547,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T18:40:03.065731+00:00",
-  "missing_runs": 23
+  "missing_runs": 24
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797027086",
@@ -574,7 +574,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 91,
+  "missing_runs": 92,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -610,7 +610,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 91,
+  "missing_runs": 92,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -644,7 +644,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 138,
+  "missing_runs": 139,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
@@ -669,7 +669,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 91,
+  "missing_runs": 92,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -696,7 +696,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 91,
+  "missing_runs": 92,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -723,7 +723,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:50:03.825890+00:00",
-  "missing_runs": 92
+  "missing_runs": 93
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796960399",
@@ -748,7 +748,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 197,
+  "missing_runs": 198,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -779,7 +779,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 208,
+  "missing_runs": 209,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -811,7 +811,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 409,
+  "missing_runs": 410,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -847,7 +847,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 409,
+  "missing_runs": 410,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -872,7 +872,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 409,
+  "missing_runs": 410,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -905,7 +905,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 232,
+  "missing_runs": 233,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -939,7 +939,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 697,
+  "missing_runs": 698,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -973,7 +973,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 232,
+  "missing_runs": 233,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
