@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797044770",
+  "fb_time": 1797044770,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)",
+  "published": "2026-12-12T03:06:10+00:00",
+  "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that following a trip at the Anna Regina Power Station, electricity has been restored to the majority of affected customers.\n\nHowever, customers from Riverstown to Supenaam and Devonshire Castle to Charity remain without electricity as remedial works are ongoing.\n\nTechnical teams continue to work towards restoring electricity to the remaining affected customers.\n\nGPL apologises for the continued inconvenience and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-12T03:10:03.976562+00:00",
+  "type": "update",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Riverstown to Supenaam",
+   "Anna Regina",
+   "Charity"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797033013",
   "fb_time": 1797033013,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +34,7 @@
   "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that following a trip at the Anna Regina Power Station, restoration efforts are currently underway. \n\nTechnical teams are actively working to restore electricity to the remaining affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
   "images": [],
   "reactions": 20,
-  "comments": 20,
+  "comments": 21,
   "shares": 1,
   "captured_at": "2026-12-11T23:55:03.279501+00:00",
   "type": "update",
