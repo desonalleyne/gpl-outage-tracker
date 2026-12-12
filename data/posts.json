@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797103599",
+  "fb_time": 1797103599,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)",
+  "published": "2026-12-12T19:26:39+00:00",
+  "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that following a trip at the Anna Regina Power Station, restoration of electricity supply has commenced.\n\nOur technical teams are actively working to restore electricity to all remaining affected customers as quickly and safely as possible.\n\nGPL apologises for the continued inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-12T19:30:03.800938+00:00",
+  "type": "update",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Anna Regina"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797101802",
   "fb_time": 1797101802,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +31,8 @@
   "published": "2026-12-12T18:56:42+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that the Anna Regina Power Station experienced a trip, resulting in a service interruption.\n\nOur technical teams are currently investigating the cause of the trip and working to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 8,
-  "comments": 9,
+  "reactions": 9,
+  "comments": 10,
   "shares": 2,
   "captured_at": "2026-12-12T19:00:03.128193+00:00",
   "type": "unplanned",
@@ -89,7 +113,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/928408087_122216421434585308_6254386183876736865_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=foOBUKpAp_oQ7kNvwFHTmjA&_nc_oc=AdpSYE8jvvXUnBpnWkYX9z_n3POfiDhhFdko4K6dOO278JymQwUU_n29SFAKYudgnL4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=x2D9SeqH7gVRb98oJVgQYQ&oh=00_AQVg2cFUNkPj25L7254vYb5FkU-vtg3i9dkcWc6RzAMFzQ&oe=6B2368E1",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/935413992_122216421506585308_6388070318385065377_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=V-Jzie55WiAQ7kNvwGsYQhd&_nc_oc=Adpropl2Vbh2SlCTKc9GEAY2KlVTgEzXfWhkI5WIpEKKOpxQaCFSSQuowe2Sa1QUGog&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=x2D9SeqH7gVRb98oJVgQYQ&oh=00_AQU90RJuKlm6G_EajKCsIXNxugfimHCbz6c_sUDxiK4k7Q&oe=6B23624D"
   ],
-  "reactions": 7,
+  "reactions": 8,
   "comments": 1,
   "shares": 7,
   "captured_at": "2026-12-12T17:05:03.853918+00:00",
