@@ -46,7 +46,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T14:10:03.634282+00:00"
  },
@@ -172,7 +172,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T14:55:02.952557+00:00",
-  "missing_runs": 2
+  "missing_runs": 3
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797044770",
@@ -199,7 +199,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T13:25:04.280271+00:00"
  },
@@ -226,7 +226,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 22,
+  "missing_runs": 23,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T13:15:03.511518+00:00"
  },
@@ -257,7 +257,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T12:50:03.369668+00:00"
  },
@@ -286,7 +286,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 38,
+  "missing_runs": 39,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -322,7 +322,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 38,
+  "missing_runs": 39,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -356,7 +356,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 85,
+  "missing_runs": 86,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
@@ -381,7 +381,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 38,
+  "missing_runs": 39,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -408,7 +408,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 38,
+  "missing_runs": 39,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -435,7 +435,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:50:03.825890+00:00",
-  "missing_runs": 39
+  "missing_runs": 40
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796960399",
@@ -460,7 +460,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 144,
+  "missing_runs": 145,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -491,7 +491,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 155,
+  "missing_runs": 156,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -523,7 +523,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 356,
+  "missing_runs": 357,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -559,7 +559,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 356,
+  "missing_runs": 357,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -584,7 +584,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 356,
+  "missing_runs": 357,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -617,7 +617,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 179,
+  "missing_runs": 180,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -651,7 +651,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 644,
+  "missing_runs": 645,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -685,7 +685,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 179,
+  "missing_runs": 180,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
