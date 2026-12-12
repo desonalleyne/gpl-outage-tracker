@@ -7,9 +7,9 @@
   "published": "2026-12-12T12:44:03+00:00",
   "text": "ADVISORY — SERVICE INTERRUPTION (EAST BERBICE & DEMERARA)\n\nDear Customers in East Berbice and sections of Demerara, please be advised that you are currently experiencing a service interruption due to a trip on the L21 Transmission Line, which interconnects the Onverwagt and Canefield Substations. This has resulted in service interruptions affecting several areas. \n\nOur teams are actively working to determine the cause and restore electricity supply to all affected customers. \n\nWe sincerely apologise for the inconvenience caused and thank you for your patience and understanding.",
   "images": [],
-  "reactions": 27,
-  "comments": 38,
-  "shares": 8,
+  "reactions": 32,
+  "comments": 48,
+  "shares": 10,
   "captured_at": "2026-12-12T12:45:03.796131+00:00",
   "type": "unplanned",
   "region": "Berbice",
@@ -142,7 +142,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T12:50:03.369668+00:00"
  },
@@ -171,7 +171,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -207,7 +207,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -241,7 +241,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
@@ -266,7 +266,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -293,7 +293,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:55:03.306808+00:00"
  },
@@ -320,7 +320,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T11:50:03.825890+00:00",
-  "missing_runs": 16
+  "missing_runs": 17
  },
  {
   "id": "fb:GuyanaPowerAndLight:1796960399",
@@ -345,7 +345,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 121,
+  "missing_runs": 122,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T15:10:03.309722+00:00"
  },
@@ -376,7 +376,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 132,
+  "missing_runs": 133,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T14:15:04.041547+00:00"
  },
@@ -408,7 +408,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 333,
+  "missing_runs": 334,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -444,7 +444,7 @@
    "15:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 333,
+  "missing_runs": 334,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -469,7 +469,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 333,
+  "missing_runs": 334,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-10T21:30:03.020959+00:00"
  },
@@ -502,7 +502,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 156,
+  "missing_runs": 157,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
@@ -536,7 +536,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 621,
+  "missing_runs": 622,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-09T21:30:03.177291+00:00"
  },
@@ -570,7 +570,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 156,
+  "missing_runs": 157,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T12:15:03.403751+00:00"
  },
