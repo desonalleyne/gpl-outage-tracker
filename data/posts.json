@@ -59,7 +59,7 @@
   "published": "2026-12-11T22:11:26+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nDear Customers on the Essequibo Coast, please be advised that you are currently experiencing a service interruption due to a trip at the Anna Regina Power station. \n\nTechnical teams are working to identify the cause and restore electricity supply to all affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 37,
+  "reactions": 39,
   "comments": 32,
   "shares": 7,
   "captured_at": "2026-12-11T22:15:03.607116+00:00",
@@ -140,7 +140,7 @@
    "17:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-11T23:20:03.583998+00:00"
  },
