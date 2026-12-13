@@ -7,7 +7,7 @@
   "published": "2026-12-13T21:20:59+00:00",
   "text": "ADVISORY - BERBICE\n\nDear Customers, please be advised that a structure at Eversham is currently on fire. The Guyana Fire Service has been notified, and teams have been mobilised to carry out corrective works.\n\nCustomers from No. 53 to Williamsburg are currently affected. \n\nAn assessment is being conducted, upon conclusion, information on restoration and remedial works will be shared.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
-  "reactions": 4,
+  "reactions": 6,
   "comments": 4,
   "shares": 3,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
@@ -46,7 +46,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -71,7 +71,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 99,
+  "missing_runs": 100,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -129,7 +129,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -162,7 +162,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -191,7 +191,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -219,7 +219,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -248,7 +248,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 64,
+  "missing_runs": 65,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
