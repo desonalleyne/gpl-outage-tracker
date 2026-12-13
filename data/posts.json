@@ -8,7 +8,7 @@
   "text": "UPDATE - BERBICE\n\nDear Customers, following a fire on a structure at Eversham, power has been restored to customers from No. 53 Village to a section of Dingwall. The Guyana Fire Service has successfully extinguished the fire, and assessments are currently ongoing.\n\nCustomers from a section of Dingwall to Williamsburg remain without service.\n\nAdditional updates will be provided as information becomes available.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
   "reactions": 6,
-  "comments": 1,
+  "comments": 2,
   "shares": 2,
   "captured_at": "2026-12-13T22:35:03.143263+00:00",
   "type": "restored",
@@ -30,7 +30,7 @@
   "text": "ADVISORY - BERBICE\n\nDear Customers, please be advised that a structure at Eversham is currently on fire. The Guyana Fire Service has been notified, and teams have been mobilised to carry out corrective works.\n\nCustomers from No. 53 to Williamsburg are currently affected. \n\nAn assessment is being conducted, upon conclusion, information on restoration and remedial works will be shared.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
   "reactions": 20,
-  "comments": 14,
+  "comments": 15,
   "shares": 8,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
   "type": "other",
@@ -68,7 +68,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 17,
+  "missing_runs": 18,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -93,7 +93,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 113,
+  "missing_runs": 114,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -151,7 +151,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 78,
+  "missing_runs": 79,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -184,7 +184,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 78,
+  "missing_runs": 79,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -213,7 +213,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 78,
+  "missing_runs": 79,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -241,7 +241,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 78,
+  "missing_runs": 79,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -270,7 +270,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 78,
+  "missing_runs": 79,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
