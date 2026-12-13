@@ -20,7 +20,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -78,7 +78,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797133946",
@@ -109,7 +111,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797131380",
@@ -136,7 +140,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797131264",
@@ -162,7 +168,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797129691",
@@ -189,7 +197,9 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797118453",
@@ -271,7 +281,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
@@ -298,7 +308,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
@@ -353,7 +363,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 74,
+  "missing_runs": 75,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-12T21:10:03.176336+00:00"
  },
