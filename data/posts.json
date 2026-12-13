@@ -8,7 +8,7 @@
   "text": "ADVISORY - EAST BANK DEMERARA\n\nDear Customers between Craig and Providence, please be advised that the service interruption currently being experienced is due to a feeder trip. \n\nOur teams are working to restore power as quickly and safely as possible.\n\nAdditional information will be provided in a subsequent update.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
   "reactions": 3,
-  "comments": 8,
+  "comments": 11,
   "shares": 1,
   "captured_at": "2026-12-13T21:05:03.769494+00:00",
   "type": "unplanned",
@@ -46,7 +46,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 94,
+  "missing_runs": 95,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -104,7 +104,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -137,7 +137,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -166,7 +166,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -194,7 +194,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -223,7 +223,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
