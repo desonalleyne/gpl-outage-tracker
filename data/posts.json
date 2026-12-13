@@ -8,7 +8,7 @@
   "text": "UPDATE - BERBICE\n\nDear Customers, following a fire on a structure at Eversham, power has been restored to customers from No. 53 Village to a section of Dingwall. The Guyana Fire Service has successfully extinguished the fire, and assessments are currently ongoing.\n\nCustomers from a section of Dingwall to Williamsburg remain without service.\n\nAdditional updates will be provided as information becomes available.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
   "reactions": 6,
-  "comments": 2,
+  "comments": 4,
   "shares": 2,
   "captured_at": "2026-12-13T22:35:03.143263+00:00",
   "type": "restored",
@@ -31,7 +31,7 @@
   "images": [],
   "reactions": 20,
   "comments": 15,
-  "shares": 8,
+  "shares": 10,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
   "type": "other",
   "region": "Berbice",
@@ -68,7 +68,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -93,7 +93,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 114,
+  "missing_runs": 115,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -151,7 +151,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -184,7 +184,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -213,7 +213,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -241,7 +241,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -270,7 +270,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
