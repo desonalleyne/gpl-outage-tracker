@@ -7,7 +7,7 @@
   "published": "2026-12-13T21:20:59+00:00",
   "text": "ADVISORY - BERBICE\n\nDear Customers, please be advised that a structure at Eversham is currently on fire. The Guyana Fire Service has been notified, and teams have been mobilised to carry out corrective works.\n\nCustomers from No. 53 to Williamsburg are currently affected. \n\nAn assessment is being conducted, upon conclusion, information on restoration and remedial works will be shared.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
-  "reactions": 11,
+  "reactions": 13,
   "comments": 8,
   "shares": 5,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
@@ -46,7 +46,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -71,7 +71,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -85,7 +85,7 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t39.30808-6/935921471_122216504612585308_8201096706644288518_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3xQB906y2T4Q7kNvwFNjZFU&_nc_oc=Adoi8YmpdjP_-MHrMWFS6CJZ0WMHf8undnwhvzaUgnIO5-yMDqMmcVng6N1M1BTlecw&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=fRnqkNx8HKPjrqAsKN7VTw&oh=00_AQWTInG9JkQol586KNiYDT1FxRT6uLHNJyJGAVOsjv7SEQ&oe=6B24456D"
   ],
-  "reactions": 6,
+  "reactions": 7,
   "comments": 3,
   "shares": 2,
   "captured_at": "2026-12-13T10:10:03.544768+00:00",
@@ -129,7 +129,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -162,7 +162,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -191,7 +191,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -219,7 +219,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -248,7 +248,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
