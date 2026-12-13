@@ -7,9 +7,9 @@
   "published": "2026-12-13T21:20:59+00:00",
   "text": "ADVISORY - BERBICE\n\nDear Customers, please be advised that a structure at Eversham is currently on fire. The Guyana Fire Service has been notified, and teams have been mobilised to carry out corrective works.\n\nCustomers from No. 53 to Williamsburg are currently affected. \n\nAn assessment is being conducted, upon conclusion, information on restoration and remedial works will be shared.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
-  "reactions": 13,
-  "comments": 8,
-  "shares": 5,
+  "reactions": 14,
+  "comments": 11,
+  "shares": 7,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
   "type": "other",
   "region": "Berbice",
@@ -46,7 +46,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -71,7 +71,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 107,
+  "missing_runs": 108,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -129,7 +129,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -162,7 +162,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -191,7 +191,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -219,7 +219,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -248,7 +248,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
