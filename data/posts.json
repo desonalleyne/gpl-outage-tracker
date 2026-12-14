@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797220438",
+  "fb_time": 1797220438,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE #3 – BERBICE",
+  "published": "2026-12-14T03:53:58+00:00",
+  "text": "UPDATE #3 – BERBICE\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from a section of Dingwall to Williamsburg that, in addition to the extensive nature of the corrective works at Eversham, the fire has not been completely extinguished.\n\nTechnical teams are once again attempting to extinguish the remaining fire to facilitate the safe continuation of the necessary repairs.\n\nAs a result, the completion time of the works and restoration of electricity supply will extend beyond the previously estimated time. The works are now expected to be completed by approximately 3:00 a.m.\n\nGPL apologises for the extended interruption and the inconvenience caused.",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/937648962_122216586788585308_8656609105574541621_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yPrvc82JwNYQ7kNvwGt5zr0&_nc_oc=AdrWOS_V_vVp-MLQ72WBlp2Ochf7HKZRusy2Dvd2A3wHLJemx9OlHj6Of2Q9iKGN6Q0&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=GbZ8f70AEs4BgaUfmjQUbQ&oh=00_AQUnDx-wqK1LJUBF-sXT1POyWU9VGm3lZhWvCEvkY6RHMA&oe=6B253447"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-14T03:55:03.838763+00:00",
+  "type": "update",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "03:00 a.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797211283",
   "fb_time": 1797211283,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
