@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/962316621_122216564702585308_2462475350596637369_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8Njfeosc7dkQ7kNvwHPtSrH&_nc_oc=AdoayIlPpJo_zrldHlorPqegSWxyAyws2OmMWneceNM0hmzObm-zcgEFCDdcWHG5tyk&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=ObB9mKESu5xJj7kqA0xIJA&oh=00_AQWffsoqRx7UJzKpjI5ecem3H0XelBImVNjg2M549TCThw&oe=6B24E90D"
   ],
-  "reactions": 16,
+  "reactions": 18,
   "comments": 15,
   "shares": 13,
   "captured_at": "2026-12-13T23:30:03.742518+00:00",
@@ -53,7 +53,7 @@
   "published": "2026-12-13T21:20:59+00:00",
   "text": "ADVISORY - BERBICE\n\nDear Customers, please be advised that a structure at Eversham is currently on fire. The Guyana Fire Service has been notified, and teams have been mobilised to carry out corrective works.\n\nCustomers from No. 53 to Williamsburg are currently affected. \n\nAn assessment is being conducted, upon conclusion, information on restoration and remedial works will be shared.\n\nWe apologise for the inconvenience and thank you for your patience.",
   "images": [],
-  "reactions": 30,
+  "reactions": 31,
   "comments": 16,
   "shares": 11,
   "captured_at": "2026-12-13T21:25:03.141927+00:00",
@@ -92,7 +92,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 34,
+  "missing_runs": 35,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -117,7 +117,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 130,
+  "missing_runs": 131,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
