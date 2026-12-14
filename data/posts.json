@@ -1,5 +1,27 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797250631",
+  "fb_time": 1797250631,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "Reminder!",
+  "published": "2026-12-14T12:17:11+00:00",
+  "text": "Reminder!",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-14T12:20:04.095980+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797248115",
   "fb_time": 1797248115,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -52,7 +74,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -81,7 +103,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -110,7 +132,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -139,7 +161,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -166,7 +188,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -191,7 +213,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -216,7 +238,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -245,7 +267,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 55,
+  "missing_runs": 56,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -270,7 +292,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 151,
+  "missing_runs": 152,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -297,7 +319,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -331,7 +353,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -364,7 +386,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -393,7 +415,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -421,7 +443,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -450,7 +472,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -477,7 +499,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 8,
+  "missing_runs": 9,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
