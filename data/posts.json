@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797262733",
+  "fb_time": 1797262733,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE — GEORGETOWN",
+  "published": "2026-12-14T15:38:53+00:00",
+  "text": "UPDATE — GEORGETOWN \n\nWorks are currently ongoing at Sheriff Street, Georgetown, where GPL crews are relocating a section of the network as part of efforts to expand and strengthen the electricity system to support growing development.\n\nThe works include the erection of poles, extension of Medium Voltage (MV) mains, and the installation of line hardware and switches to enhance the reliability and capacity of the network.\n\nThe project commenced at 10:30 hrs instead of the scheduled 09:00 hrs and is now expected to be completed by 13:00 hrs instead of 11:30 hrs.\n\nWe thank customers for their patience and understanding as these important upgrades are carried out.",
+  "images": [
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/929420834_122216644826585308_5222719106841237948_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qVOullz14tAQ7kNvwFrixFD&_nc_oc=Adr65QqKt9O3g3-WaE28WesZY_jY7P3EqDmhjpv5SYbMGVMI6BmtKCuAltGHUD4grYQ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Wg6g9bGJ-D-hi-4vY_xjIw&oh=00_AQUnVOI6OrfekhJO4lhPvkT2_4D8olIbCu-D05qK4ogcaA&oe=6B25D497",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/929420834_122216644826585308_5222719106841237948_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qVOullz14tAQ7kNvwFrixFD&_nc_oc=Adr65QqKt9O3g3-WaE28WesZY_jY7P3EqDmhjpv5SYbMGVMI6BmtKCuAltGHUD4grYQ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=Wg6g9bGJ-D-hi-4vY_xjIw&oh=00_AQUnVOI6OrfekhJO4lhPvkT2_4D8olIbCu-D05qK4ogcaA&oe=6B25D497",
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/963062161_122216644928585308_632240854580249986_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0AcrteSXfh0Q7kNvwGmdD6-&_nc_oc=Ado4fTUsxgqU551IsH16WDGS5WjGbcd_A1VXPXPojPWj29jEMITuTxoz5ztRb0QoIqQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=Wg6g9bGJ-D-hi-4vY_xjIw&oh=00_AQXT9p3awbBpdI9vw1GtR70XMxYUIpurHLLSu-SnhLngCQ&oe=6B25CA32"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-14T15:40:04.040032+00:00",
+  "type": "update",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "10:30 hrs",
+   "09:00 hrs",
+   "13:00 hrs",
+   "11:30 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797250631",
   "fb_time": 1797250631,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -51,7 +82,8 @@
    "Berbice High School, New Amsterdam"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797241538",
@@ -74,7 +106,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -103,7 +135,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -132,7 +164,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -161,7 +193,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -188,7 +220,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -213,7 +245,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -238,7 +270,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -267,7 +299,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 95,
+  "missing_runs": 96,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -292,7 +324,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 191,
+  "missing_runs": 192,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -319,7 +351,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -353,7 +385,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 133,
+  "missing_runs": 134,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -386,7 +418,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 133,
+  "missing_runs": 134,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -415,7 +447,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 133,
+  "missing_runs": 134,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -443,7 +475,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 133,
+  "missing_runs": 134,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -472,7 +504,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 133,
+  "missing_runs": 134,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -499,7 +531,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
