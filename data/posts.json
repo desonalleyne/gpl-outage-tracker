@@ -7,9 +7,9 @@
   "published": "2026-12-14T23:36:09+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nDear Customers on the Essequibo Coast, please be advised that you are currently experiencing a service interruption due to a trip at the Anna Regina Power station. \n\nTechnical teams are working to identify the cause and restore electricity supply to all affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 1,
-  "comments": 2,
-  "shares": 2,
+  "reactions": 4,
+  "comments": 6,
+  "shares": 4,
   "captured_at": "2026-12-14T23:40:03.819306+00:00",
   "type": "unplanned",
   "region": "Essequibo Coast",
@@ -55,7 +55,7 @@
    "11:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 67,
+  "missing_runs": 68,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T18:15:03.180166+00:00"
  },
@@ -112,9 +112,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "deleted_from_source": false,
-  "deleted_seen_at": "2026-12-14T15:45:03.889314+00:00",
-  "missing_runs": 1
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-14T23:45:03.690706+00:00",
+  "missing_runs": 2
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797241538",
@@ -137,7 +137,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -166,7 +166,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -195,7 +195,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -224,7 +224,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -251,7 +251,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -276,7 +276,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -301,7 +301,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -330,7 +330,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 192,
+  "missing_runs": 193,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -355,7 +355,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 288,
+  "missing_runs": 289,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -382,7 +382,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -416,7 +416,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -449,7 +449,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -478,7 +478,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -506,7 +506,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -535,7 +535,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 230,
+  "missing_runs": 231,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -562,7 +562,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 145,
+  "missing_runs": 146,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
