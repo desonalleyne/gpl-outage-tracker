@@ -12,7 +12,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/963062161_122216644928585308_632240854580249986_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0AcrteSXfh0Q7kNvwGmdD6-&_nc_oc=Ado4fTUsxgqU551IsH16WDGS5WjGbcd_A1VXPXPojPWj29jEMITuTxoz5ztRb0QoIqQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=Wg6g9bGJ-D-hi-4vY_xjIw&oh=00_AQXT9p3awbBpdI9vw1GtR70XMxYUIpurHLLSu-SnhLngCQ&oe=6B25CA32"
   ],
   "reactions": 4,
-  "comments": 0,
+  "comments": 1,
   "shares": 1,
   "captured_at": "2026-12-14T15:40:04.040032+00:00",
   "type": "update",
@@ -83,7 +83,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T15:45:03.889314+00:00"
  },
@@ -108,7 +108,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -137,7 +137,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -166,7 +166,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -195,7 +195,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -222,7 +222,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -247,7 +247,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -272,7 +272,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -301,7 +301,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -326,7 +326,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 201,
+  "missing_runs": 202,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -353,7 +353,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -387,7 +387,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 143,
+  "missing_runs": 144,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -420,7 +420,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 143,
+  "missing_runs": 144,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -449,7 +449,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 143,
+  "missing_runs": 144,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -477,7 +477,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 143,
+  "missing_runs": 144,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -506,7 +506,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 143,
+  "missing_runs": 144,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -533,7 +533,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
