@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/962316621_122216564702585308_2462475350596637369_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8Njfeosc7dkQ7kNvwHPtSrH&_nc_oc=AdoayIlPpJo_zrldHlorPqegSWxyAyws2OmMWneceNM0hmzObm-zcgEFCDdcWHG5tyk&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=ObB9mKESu5xJj7kqA0xIJA&oh=00_AQWffsoqRx7UJzKpjI5ecem3H0XelBImVNjg2M549TCThw&oe=6B24E90D"
   ],
-  "reactions": 28,
-  "comments": 22,
-  "shares": 15,
+  "reactions": 30,
+  "comments": 23,
+  "shares": 19,
   "captured_at": "2026-12-13T23:30:03.742518+00:00",
   "type": "restored",
   "region": "Berbice",
@@ -92,7 +92,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 44,
+  "missing_runs": 45,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -117,7 +117,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 140,
+  "missing_runs": 141,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
