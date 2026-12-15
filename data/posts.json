@@ -32,7 +32,7 @@
   "published": "2026-12-15T00:17:51+00:00",
   "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that restoration efforts have commenced following the trip at the Anna Regina Power Station.\n\nTechnical teams are currently working to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 7,
+  "reactions": 8,
   "comments": 9,
   "shares": 1,
   "captured_at": "2026-12-15T00:20:02.942358+00:00",
@@ -142,7 +142,7 @@
    "11:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T18:15:03.180166+00:00"
  },
@@ -166,7 +166,8 @@
   "feeders": [],
   "areas": [],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797248115",
@@ -201,7 +202,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T23:45:03.690706+00:00",
-  "missing_runs": 8
+  "missing_runs": 9
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797241538",
@@ -224,7 +225,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -253,7 +254,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -282,7 +283,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -311,7 +312,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -338,7 +339,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -363,7 +364,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -388,7 +389,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -417,7 +418,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 199,
+  "missing_runs": 200,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -442,7 +443,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 295,
+  "missing_runs": 296,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -469,7 +470,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -503,7 +504,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -536,7 +537,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -565,7 +566,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -593,7 +594,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -622,7 +623,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 237,
+  "missing_runs": 238,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -649,7 +650,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -674,6 +675,33 @@
   "feeder_offline": false,
   "feeders": [],
   "areas": [],
+  "times": [],
+  "suspected_shedding": [],
+  "missing_runs": 1
+ },
+ {
+  "id": "fb:GuyanaPowerAndLight:1797109234",
+  "fb_time": 1797109234,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "A quick tour of the Hampshire 3-megawatt Solar Farm in Berbice",
+  "published": "2026-12-12T21:00:34+00:00",
+  "text": "A quick tour of the Hampshire 3-megawatt Solar Farm in Berbice",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/958129246_2106468204089460_7017381694228164246_n.jpg?stp=dst-jpg_s394x394_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5HPC90owV4wQ7kNvwFUqmIb&_nc_oc=AdqfAJytYB7Fvb2ZeUTFtusEMLyayTHK_fYlcOk7IfBYbkN4pwln50HwRGydW3-c6HM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=jxzH21q98_0APB-ujL5muw&oh=00_AQWkjTopwDL39ShxK7kMGU_oWuRdFNx_hSdZayUclMihPA&oe=6B26BDC4"
+  ],
+  "reactions": null,
+  "comments": null,
+  "shares": null,
+  "captured_at": "2026-12-15T08:10:04.156866+00:00",
+  "type": "other",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Farm"
+  ],
   "times": [],
   "suspected_shedding": []
  },
