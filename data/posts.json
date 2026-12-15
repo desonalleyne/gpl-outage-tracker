@@ -9,8 +9,8 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/961467504_122216754230585308_6658812397374731802_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Tu1i39ilH-8Q7kNvwGsrjmN&_nc_oc=AdrRan2v7_e0b-ve7IAIIbKtnlT36rAI1dq66wYEh9ro7H9J1dRYdajpV_0z_0fOSJQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=-cTrAdgPZ3DU6OLKBJwsKA&oh=00_AQUP45RZIqbdsWHeRCL9lN-tE44xRp1C-ZwUtMPDcwR8WA&oe=6B274FEC"
   ],
-  "reactions": 5,
-  "comments": 2,
+  "reactions": 6,
+  "comments": 3,
   "shares": 2,
   "captured_at": "2026-12-15T16:00:03.721368+00:00",
   "type": "update",
@@ -99,7 +99,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 56,
+  "missing_runs": 57,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T12:30:04.044070+00:00"
  },
@@ -126,7 +126,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T12:50:03.885659+00:00"
  },
@@ -154,7 +154,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T12:50:03.885659+00:00"
  },
@@ -181,7 +181,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 84,
+  "missing_runs": 85,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T10:10:04.259819+00:00"
  },
@@ -250,7 +250,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T09:25:03.839118+00:00"
  },
@@ -284,7 +284,7 @@
    "11:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 200,
+  "missing_runs": 201,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T18:15:03.180166+00:00"
  },
@@ -309,7 +309,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 107,
+  "missing_runs": 108,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T08:15:03.097502+00:00"
  },
@@ -346,7 +346,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T09:55:03.306412+00:00",
-  "missing_runs": 87
+  "missing_runs": 88
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797241538",
@@ -369,7 +369,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -398,7 +398,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -427,7 +427,7 @@
    "03:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -456,7 +456,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -483,7 +483,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -508,7 +508,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -533,7 +533,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -562,7 +562,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 306,
+  "missing_runs": 307,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T21:35:03.698203+00:00"
  },
@@ -587,7 +587,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 402,
+  "missing_runs": 403,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T13:35:03.520192+00:00"
  },
@@ -614,7 +614,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -648,7 +648,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 344,
+  "missing_runs": 345,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -681,7 +681,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 344,
+  "missing_runs": 345,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -710,7 +710,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 344,
+  "missing_runs": 345,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -738,7 +738,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 344,
+  "missing_runs": 345,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -767,7 +767,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 344,
+  "missing_runs": 345,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-13T16:30:03.340924+00:00"
  },
@@ -794,7 +794,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 259,
+  "missing_runs": 260,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-14T11:45:03.926616+00:00"
  },
@@ -823,7 +823,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-15T16:05:03.706695+00:00",
-  "missing_runs": 13
+  "missing_runs": 14
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797109234",
