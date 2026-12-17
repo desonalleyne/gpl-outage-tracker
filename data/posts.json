@@ -7,7 +7,7 @@
   "published": "2026-12-17T19:56:11+00:00",
   "text": "UPDATE – PLANNED MAINTENANCE COMPLETED (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that the planned maintenance works at Supply, Land of Canaan, Coverden and Soesdyke have been completed.\n\nElectricity supply has been restored to customers from Garden of Eden to Timehri and Long Creek.",
   "images": [],
-  "reactions": 7,
+  "reactions": 8,
   "comments": 1,
   "shares": 3,
   "captured_at": "2026-12-17T20:00:03.164219+00:00",
@@ -91,7 +91,8 @@
   "times": [
    "04:00 p.m."
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797527080",
