@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797519196",
+  "fb_time": 1797519196,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "PLANNED MAINTENANCE WORKS ONGOING | EAST BANK DEMERARA",
+  "published": "2026-12-17T14:53:16+00:00",
+  "text": "PLANNED MAINTENANCE WORKS ONGOING | EAST BANK DEMERARA\n\nThe Guyana Power and Light Inc. (GPL) wishes to inform customers that planned maintenance works are currently ongoing at Supply, Land of Canaan, Coverden and Soesdyke, East Bank Demerara.\n\nThese works include the transfer of Medium Voltage (MV) mains and line hardware to new poles, removal of old poles, replacement of crossarms, plumbing of poles and vegetation trimming.\n\nAs a result, customers from Garden of Eden to Timehri to Long Creek are experiencing an interruption in electricity supply. Works are scheduled to conclude at 4:00 p.m. today, Thursday, December 17, 2026.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/972103317_122216989196585308_5230010314045660602_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1K8IxKExXoAQ7kNvwEZqFkA&_nc_oc=Ado1kFBTaXOO4yb7gtntNFss-pdjUCSBlsbXfeDpzhT-wwZkOKZuli8vZJ79YpKbU5M&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=IqVhevVxFcmkznRz56El3A&oh=00_AQVtQKU3hWvMZOH1ES8QyYrSblwJYEO_GDVh36vm3VMJFw&oe=6B29C3AD"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-17T14:55:03.407120+00:00",
+  "type": "planned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Planned works",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Garden of Eden to Timehri",
+   "Coverden",
+   "Soesdyke",
+   "Long Creek"
+  ],
+  "times": [
+   "04:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797517941",
   "fb_time": 1797517941,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -9,7 +40,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/972153607_122216987408585308_6922500036279823552_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vKywy8Lm1J0Q7kNvwHx4fOa&_nc_oc=AdrMvKSuWx9OKXG-ZLSd9eH1tOxDvwVDjwi8YEaJasTvfY3hoOI4aRZu9IY9db4D3-8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=yU2VxvJJG1KBemz1L6KH-A&oh=00_AQWokeEe8Ke9omtYqf7nl52nbQKuca7exJmeTv4BmtbyXg&oe=6B29CAE5"
   ],
-  "reactions": 2,
+  "reactions": 3,
   "comments": 2,
   "shares": 3,
   "captured_at": "2026-12-17T14:35:03.736105+00:00",
