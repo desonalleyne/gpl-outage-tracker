@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797517941",
+  "fb_time": 1797517941,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "WORKS COMMENCE AT ONVERWAGT SUBSTATION",
+  "published": "2026-12-17T14:32:21+00:00",
+  "text": "WORKS COMMENCE AT ONVERWAGT SUBSTATION\n\nThe Guyana Power and Light Inc. (GPL) has commenced works at the Onverwagt Substation today, Thursday, December 17, 2026, to facilitate the integration of a 20-megawatt power plant. \n\nTo facilitate the safe execution of these works, customers from Central Mahaicony to Ithaca will experience an interruption in electricity supply until 5:00 p.m.\n\nThese works form part of GPL’s ongoing efforts to strengthen the electricity network and improve the reliability and quality of service to customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/972153607_122216987408585308_6922500036279823552_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vKywy8Lm1J0Q7kNvwHx4fOa&_nc_oc=AdrMvKSuWx9OKXG-ZLSd9eH1tOxDvwVDjwi8YEaJasTvfY3hoOI4aRZu9IY9db4D3-8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=yU2VxvJJG1KBemz1L6KH-A&oh=00_AQWokeEe8Ke9omtYqf7nl52nbQKuca7exJmeTv4BmtbyXg&oe=6B29CAE5"
+  ],
+  "reactions": 0,
+  "comments": 2,
+  "shares": 2,
+  "captured_at": "2026-12-17T14:35:03.736105+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Central Mahaicony to Ithaca"
+  ],
+  "times": [
+   "05:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797507780",
   "fb_time": 1797507780,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -66,7 +94,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 92,
+  "missing_runs": 93,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T07:00:03.066361+00:00"
  },
