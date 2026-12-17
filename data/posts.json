@@ -7,9 +7,9 @@
   "published": "2026-12-17T21:20:20+00:00",
   "text": "UPDATE – WORKS COMPLETED AT ONVERWAGT SUBSTATION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that the works at the Onverwagt Substation to facilitate the integration of a 20-megawatt power plant have been completed.\n\nTechnical teams are now in the switching phase to restore electricity supply to all affected customers from Central Mahaicony to Ithaca.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
-  "comments": 6,
-  "shares": 3,
+  "reactions": 3,
+  "comments": 9,
+  "shares": 4,
   "captured_at": "2026-12-17T21:25:03.444292+00:00",
   "type": "update",
   "region": null,
@@ -49,7 +49,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -67,9 +67,9 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/937601379_122217013388585308_1418176009414979380_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9t7BIvD6v1gQ7kNvwE2z0Lf&_nc_oc=AdqfV9xQe8u2v2Disynke0-MK4kKjCGh3b0iP76cWcsSN8f5QlJ6WmXI0c3qpO_NYoY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=gleVml4lU14FVcANo88tIg&oh=00_AQW7Y1APjgT978BqpgMMCrczcFcClP1inubIWGjAAx-IKA&oe=6B2A220F",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/964705592_122217013430585308_7682830963300755760_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HFHriyAUE_0Q7kNvwGs_AeC&_nc_oc=AdrT3Xrjcf1yGeS0YNCdy3rM2YIF5pdz0LOA6UO3auAxtgB42OGIEPVnKyVMHpEpOPU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=gleVml4lU14FVcANo88tIg&oh=00_AQVnX19cLphDYwjEPp6hnO4FQn3SoDl0xRfne2OstWW19Q&oe=6B29FF40"
   ],
-  "reactions": 24,
+  "reactions": 25,
   "comments": 11,
-  "shares": 10,
+  "shares": 11,
   "captured_at": "2026-12-17T19:10:03.123605+00:00",
   "type": "update",
   "region": null,
@@ -119,7 +119,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T20:50:03.572054+00:00"
  },
