@@ -8,8 +8,8 @@
   "text": "UPDATE – PLANNED MAINTENANCE COMPLETED (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that the planned maintenance works at Supply, Land of Canaan, Coverden and Soesdyke have been completed.\n\nElectricity supply has been restored to customers from Garden of Eden to Timehri and Long Creek.",
   "images": [],
   "reactions": 8,
-  "comments": 2,
-  "shares": 3,
+  "comments": 3,
+  "shares": 4,
   "captured_at": "2026-12-17T20:00:03.164219+00:00",
   "type": "update",
   "region": "East Bank Demerara",
@@ -40,7 +40,7 @@
    "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/937601379_122217013388585308_1418176009414979380_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9t7BIvD6v1gQ7kNvwE2z0Lf&_nc_oc=AdqfV9xQe8u2v2Disynke0-MK4kKjCGh3b0iP76cWcsSN8f5QlJ6WmXI0c3qpO_NYoY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=gleVml4lU14FVcANo88tIg&oh=00_AQW7Y1APjgT978BqpgMMCrczcFcClP1inubIWGjAAx-IKA&oe=6B2A220F",
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/964705592_122217013430585308_7682830963300755760_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HFHriyAUE_0Q7kNvwGs_AeC&_nc_oc=AdrT3Xrjcf1yGeS0YNCdy3rM2YIF5pdz0LOA6UO3auAxtgB42OGIEPVnKyVMHpEpOPU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=gleVml4lU14FVcANo88tIg&oh=00_AQVnX19cLphDYwjEPp6hnO4FQn3SoDl0xRfne2OstWW19Q&oe=6B29FF40"
   ],
-  "reactions": 15,
+  "reactions": 16,
   "comments": 0,
   "shares": 10,
   "captured_at": "2026-12-17T19:10:03.123605+00:00",
@@ -92,7 +92,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T20:50:03.572054+00:00"
  },
