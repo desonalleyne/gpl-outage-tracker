@@ -7,7 +7,7 @@
   "published": "2026-12-17T22:54:42+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that they are currently experiencing a service interruption due to the distribution feeder tripping on an earth fault.\n\nOur technical teams are working to identify the cause of the fault and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 16,
+  "reactions": 17,
   "comments": 9,
   "shares": 2,
   "captured_at": "2026-12-17T22:55:03.661078+00:00",
@@ -79,7 +79,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -106,7 +106,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -136,7 +136,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 29,
+  "missing_runs": 30,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -171,7 +171,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -209,7 +209,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T20:50:03.572054+00:00"
  },
@@ -239,7 +239,8 @@
   "times": [
    "05:00 p.m."
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797525249",
@@ -271,7 +272,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -305,7 +306,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -339,7 +340,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 6,
+  "missing_runs": 7,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -370,7 +371,7 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -395,7 +396,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -420,7 +421,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 2,
+  "missing_runs": 3,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
@@ -447,7 +448,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 98,
+  "missing_runs": 99,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T07:00:03.066361+00:00"
  },
@@ -475,7 +476,8 @@
    "Central Mahaicony to Ithaca"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797449906",
@@ -486,7 +488,7 @@
   "text": "FOR IMMEDIATE RELEASE\n\nGPL UNDERTAKES REMEDIAL WORKS ON TWO GENERATING UNITS AT ANNA REGINA POWER STATION\n\nGeorgetown, Guyana – December 16, 2026 – Guyana Power and Light Inc. wishes to advise customers on the Essequibo Coast that Units #2 and #8 (Caterpillar) at the Anna Regina Power Station have experienced mechanical and electrical defects and are currently off bars while undergoing necessary repairs.\n\nThe two generating units have a combined generation capacity of 1.8 megawatts (MW). As a result of this significant reduction in available generation capacity, customers across the Essequibo Coast may experience intermittent interruptions in electricity supply.\n\nGPL's technical teams are actively undertaking remedial works to address the defects and return both units to service as quickly and safely as possible. These works are expected to be completed by Friday, December 18, 2026.\n\nAdditionally, supplementary generation capacity is expected to arrive on the Essequibo Coast over the weekend to further strengthen the available generation capacity and improve the reliability of electricity supply to customers.\n\nThe company continues to monitor the generation situation and will provide further updates as repair works progress.\n\nGPL sincerely apologises for the inconvenience caused and thanks customers for their continued patience and understanding.\n\nENDS",
   "images": [],
   "reactions": 10,
-  "comments": 4,
+  "comments": 6,
   "shares": 3,
   "captured_at": "2026-12-16T19:40:03.156895+00:00",
   "type": "other",
@@ -515,7 +517,7 @@
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/933671374_122216894720585308_4489159496726105242_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9gWtlx7dmpQQ7kNvwFX4PrX&_nc_oc=Adr--HPra1Brv74oZHwHRze9bebmHEOq4cVyVJOPNtFlYd-sjBNDBX6GkLBdka_GeAo&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=eZhxYCqLeWLUZ9EeUc1l0g&oh=00_AQWG3uov_oA0Voxl7fF_h_LAvI2H2i3IHxKleGXIqng88w&oe=6B28C240",
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/963173547_122216894768585308_2772684138513202976_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=AsfuWU_NJHUQ7kNvwF7midD&_nc_oc=Adpa5CJCF3PBqcjD43BDdH8P3fRsZ_2NnUo_49frljPmi9sMQoxfxkGyo0KDbXbEl0E&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=eZhxYCqLeWLUZ9EeUc1l0g&oh=00_AQUYJXdLaWVPxrN8hDA9A1E9BDAR-6hxeUkKsMYhrDY5Eg&oe=6B28AF52"
   ],
-  "reactions": 8,
+  "reactions": 9,
   "comments": 0,
   "shares": 2,
   "captured_at": "2026-12-16T19:15:03.426008+00:00",
