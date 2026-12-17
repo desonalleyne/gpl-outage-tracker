@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797547401",
+  "fb_time": 1797547401,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "GPL METER READING SCHEDULE – DECEMBER 18, 2026",
+  "published": "2026-12-17T22:43:21+00:00",
+  "text": "GPL METER READING SCHEDULE – DECEMBER 18, 2026\n\nGuyana Power and Light Inc. (GPL) wishes to inform customers that our meter-reading teams will be visiting several communities on Friday, December 18, 2026, to record electricity consumption and facilitate accurate billing.\n\n📍 Areas scheduled for meter reading include:\n\n- Georgetown\n- East Coast Demerara\n- West Bank Demerara\n- East Bank Essequibo\n\nCustomers are encouraged to review the attached schedules to determine whether their communities are listed.\n\nYour cooperation helps us provide accurate electricity bills and improve customer service. Kindly ensure that your electricity meter is accessible to our meter-reading personnel.\n\nGPL – Committed to Accurate Billing and Improved Customer Service.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/935276061_122217027290585308_7836255492758816093_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5Gq9zNOpWY4Q7kNvwHkz7Oj&_nc_oc=Adp3wEa0GHXIs4Iv4LbQY85LWfphUAsFHw8xFTFBjp3l5MjXhrzqv7Q_YRgpO9oBF3s&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=fD44dOrdHS7wQNpOLRJR_w&oh=00_AQWp6jCsGermHuXNPmPjChRHBlN4rg4hpkkyu9shbxbXoA&oe=6B2A3F10",
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/935276061_122217027290585308_7836255492758816093_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5Gq9zNOpWY4Q7kNvwHkz7Oj&_nc_oc=Adp3wEa0GHXIs4Iv4LbQY85LWfphUAsFHw8xFTFBjp3l5MjXhrzqv7Q_YRgpO9oBF3s&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=fD44dOrdHS7wQNpOLRJR_w&oh=00_AQWp6jCsGermHuXNPmPjChRHBlN4rg4hpkkyu9shbxbXoA&oe=6B2A3F10",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/938172928_122217027332585308_3825268282076649175_n.jpg?stp=dst-jpg_s851x315_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H7F89pLlkC8Q7kNvwFLGA_t&_nc_oc=AdquUQXo8wqRx9uzqN-ydu05JU-UW6LslJA8XsfLcOTIqSYiKNGSGyH9mycN5Ge5G5I&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=fD44dOrdHS7wQNpOLRJR_w&oh=00_AQUCqFeDIgZ7T6-ZjwVperEaEZN0wrk1evQbql11rUqSPQ&oe=6B2A2D76"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-17T22:45:03.130326+00:00",
+  "type": "other",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Georgetown",
+   "East Coast Demerara",
+   "West Bank Demerara",
+   "East Bank Essequibo"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797545524",
   "fb_time": 1797545524,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +38,8 @@
   "published": "2026-12-17T22:12:04+00:00",
   "text": "UPDATE \n\nThe Guyana Power and Light Inc. wishes to advise customers that incremental restoration is ongoing following the completion of works at Onverwagt Substation geared at integrating a 20 MW power plant. \n\nCustomers between Central Mahaicony to Onverwagt have been repowered. \n\nThis process will continue until all areas have been repowered. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 6,
-  "comments": 12,
+  "reactions": 7,
+  "comments": 15,
   "shares": 2,
   "captured_at": "2026-12-17T22:15:03.819276+00:00",
   "type": "restored",
@@ -32,7 +63,7 @@
   "text": "UPDATE – WORKS COMPLETED AT ONVERWAGT SUBSTATION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that the works at the Onverwagt Substation to facilitate the integration of a 20-megawatt power plant have been completed.\n\nTechnical teams are now in the switching phase to restore electricity supply to all affected customers from Central Mahaicony to Ithaca.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 16,
-  "comments": 61,
+  "comments": 60,
   "shares": 6,
   "captured_at": "2026-12-17T21:25:03.444292+00:00",
   "type": "update",
@@ -73,7 +104,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -143,7 +174,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T20:50:03.572054+00:00"
  },
