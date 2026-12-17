@@ -7,7 +7,7 @@
   "published": "2026-12-17T22:54:42+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that they are currently experiencing a service interruption due to the distribution feeder tripping on an earth fault.\n\nOur technical teams are working to identify the cause of the fault and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 14,
+  "reactions": 16,
   "comments": 9,
   "shares": 2,
   "captured_at": "2026-12-17T22:55:03.661078+00:00",
@@ -79,7 +79,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797542420",
@@ -104,7 +106,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797537371",
@@ -132,7 +136,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -167,7 +171,9 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797530396",
@@ -203,7 +209,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T20:50:03.572054+00:00"
  },
@@ -265,7 +271,9 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797520655",
@@ -297,7 +305,9 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797519196",
@@ -329,7 +339,7 @@
    "04:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T21:10:03.095042+00:00"
  },
@@ -360,7 +370,9 @@
    "05:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797507780",
@@ -383,7 +395,9 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797507762",
@@ -406,7 +420,9 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-17T23:25:03.089361+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797476389",
@@ -431,7 +447,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 97,
+  "missing_runs": 98,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T07:00:03.066361+00:00"
  },
