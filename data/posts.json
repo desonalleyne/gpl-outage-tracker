@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797527080",
+  "fb_time": 1797527080,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "WATCH| WORKS ONGOING AT ONVERWAGT",
+  "published": "2026-12-17T17:04:40+00:00",
+  "text": "WATCH| WORKS ONGOING AT ONVERWAGT \n\nWorks are progressing well at the Onverwagt Substation to facilitate the integration of a 20-megawatt power plant. \n\nTo facilitate the safe execution of these works, customers from Central Mahaicony to Ithaca will experience an interruption in electricity supply until 5:00 p.m.",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/964761533_1694229722443618_7140737058150728730_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=9yxr6pT4CScQ7kNvwEZt2hO&_nc_oc=Adqn2o4A_5T5wsudKYzXxpyd6t5awNXComhYEwF6EvkqyvVZVZJSRpPNkchqxNM7x1w&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=uIXoNVE-jjwkQUQ3NbcH_A&oh=00_AQVLVl4t1Qn8mZJxRKPlmGnWDUIEyWlbsXKw8un5UHkirA&oe=6B29E2D4"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-17T17:05:03.144004+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Central Mahaicony to Ithaca"
+  ],
+  "times": [
+   "05:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797525249",
   "fb_time": 1797525249,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -103,7 +131,7 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/972153607_122216987408585308_6922500036279823552_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vKywy8Lm1J0Q7kNvwHx4fOa&_nc_oc=AdrMvKSuWx9OKXG-ZLSd9eH1tOxDvwVDjwi8YEaJasTvfY3hoOI4aRZu9IY9db4D3-8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=yU2VxvJJG1KBemz1L6KH-A&oh=00_AQWokeEe8Ke9omtYqf7nl52nbQKuca7exJmeTv4BmtbyXg&oe=6B29CAE5"
   ],
   "reactions": 17,
-  "comments": 4,
+  "comments": 5,
   "shares": 6,
   "captured_at": "2026-12-17T14:35:03.736105+00:00",
   "type": "unplanned",
