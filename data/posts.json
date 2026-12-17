@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797525249",
+  "fb_time": 1797525249,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "WORKS PROGRESSING WELL AT ONVERWAGT SUBSTATION",
+  "published": "2026-12-17T16:34:09+00:00",
+  "text": "WORKS PROGRESSING WELL AT ONVERWAGT SUBSTATION\n\nWorks are progressing well at the Onverwagt Substation to facilitate the integration of a 20-megawatt power plant. \n\nTo facilitate the safe execution of these works, customers from Central Mahaicony to Ithaca will experience an interruption in electricity supply until 5:00 p.m.\n\nThese works form part of GPL’s ongoing efforts to strengthen the electricity network and improve the reliability and quality of service to customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/972103601_122216999888585308_4234050079405196191_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3fhyIIqEMhoQ7kNvwE5gmuM&_nc_oc=AdqNPpHPZzJuak1Jmur7LlzSzfyq73DQVsURR6DD0bmE9fJ3HWk58XHCQt6ewOT966A&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=fwfD9g1Hwo71u0THKHL3cw&oh=00_AQVgy16rfl__hoiW3PBF3m9la6a0RMxuF5oIqcy_DtmWZg&oe=6B29F575",
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/972103601_122216999888585308_4234050079405196191_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3fhyIIqEMhoQ7kNvwE5gmuM&_nc_oc=AdqNPpHPZzJuak1Jmur7LlzSzfyq73DQVsURR6DD0bmE9fJ3HWk58XHCQt6ewOT966A&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=fwfD9g1Hwo71u0THKHL3cw&oh=00_AQVgy16rfl__hoiW3PBF3m9la6a0RMxuF5oIqcy_DtmWZg&oe=6B29F575",
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/972153798_122216999930585308_7997577594626522290_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qYnQkG8-rhoQ7kNvwHWbLSg&_nc_oc=AdopCajAGt0yEjEz4wuP-847GvplnWNwzNEjC0AXKXDrPcj13P0eA9_Fsy7di7f1BIc&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=fwfD9g1Hwo71u0THKHL3cw&oh=00_AQUh_0MxXOekwfp2fUWXezL6bnDmXbWNJdOhxLHcbLnb-g&oe=6B29E3E1",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/972154628_122217000008585308_5949892014729976302_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LLzuLwxBiRsQ7kNvwGXZobY&_nc_oc=AdrapQscZT1OBGgkTmj6_GAJFjxVBSOjFCzcmc-E01vPoEIGuvcB0VdakiU9qo2UsEc&_nc_zt=23&se=-1&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=fwfD9g1Hwo71u0THKHL3cw&oh=00_AQWaqnnX1HUwBVx9ko2J-lxE2leYZ5mzfW1EkRM8QLMfDQ&oe=6B29EFA6"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-17T16:35:03.332280+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Central Mahaicony to Ithaca"
+  ],
+  "times": [
+   "05:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797520655",
   "fb_time": 1797520655,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -12,7 +43,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/972153827_122216991542585308_7683808999002910401_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WQASHCi3znEQ7kNvwG_V0bU&_nc_oc=Adr02BKIjAeQIhyWZYa0S9_-VzWfjVMQ5kFKZpcXuh1Mf_9FLIxrkjdhYNPcAsZYZ1k&_nc_zt=23&se=-1&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=qEW1pckkb9Uw4f5s8UDOsA&oh=00_AQULWraOouQgdT0Vn0LbpgtbkTV_K6jQNuttBUf3AP_2nQ&oe=6B29DDFF",
    "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/972103778_122216991626585308_3451084000058991617_n.jpg?stp=cp6_dst-jpegr_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=QM1kzASeCNMQ7kNvwF1rP37&_nc_oc=AdoOL1RdCFoWUH1Zvzx9ixVaB9psP8gOtcVUItgSCcTbeUNuiaUaNenHdiRFxhbhGXo&_nc_zt=23&se=-1&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=qEW1pckkb9Uw4f5s8UDOsA&oh=00_AQU9r6imrZe7N3VRaJrUsgohp5SGpxqtWSCKkCeooKWQaQ&oe=6B29C645"
   ],
-  "reactions": 2,
+  "reactions": 3,
   "comments": 0,
   "shares": 3,
   "captured_at": "2026-12-17T15:20:03.816079+00:00",
@@ -71,7 +102,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/972153607_122216987408585308_6922500036279823552_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vKywy8Lm1J0Q7kNvwHx4fOa&_nc_oc=AdrMvKSuWx9OKXG-ZLSd9eH1tOxDvwVDjwi8YEaJasTvfY3hoOI4aRZu9IY9db4D3-8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=yU2VxvJJG1KBemz1L6KH-A&oh=00_AQWokeEe8Ke9omtYqf7nl52nbQKuca7exJmeTv4BmtbyXg&oe=6B29CAE5"
   ],
-  "reactions": 13,
+  "reactions": 14,
   "comments": 4,
   "shares": 6,
   "captured_at": "2026-12-17T14:35:03.736105+00:00",
