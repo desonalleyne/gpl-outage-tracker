@@ -48,7 +48,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 45,
+  "missing_runs": 46,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -60,7 +60,7 @@
   "published": "2026-12-18T15:56:04+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION - BERBICE\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Onverwagt Substation to replace a defective control cable for one of the switches. \n\nAs a result, customers from Onverwagt to Inverness will experience an interruption in electricity supply between approximately 12:00 hrs to 13:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
   "images": [],
-  "reactions": 27,
+  "reactions": 28,
   "comments": 24,
   "shares": 3,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
@@ -133,7 +133,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 45,
+  "missing_runs": 46,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -186,7 +186,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 61,
+  "missing_runs": 62,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -214,7 +214,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 36,
+  "missing_runs": 37,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:50:02.891026+00:00"
  },
@@ -249,7 +249,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 34,
+  "missing_runs": 35,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -282,7 +282,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 34,
+  "missing_runs": 35,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -314,7 +314,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 34,
+  "missing_runs": 35,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
