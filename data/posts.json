@@ -8,7 +8,7 @@
   "text": "UPDATE – EMERGENCY SERVICE INTERRUPTION (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that, due to the nature of the ongoing works at the Onverwagt Substation, additional time is required to safely complete the replacement of the defective control cable.\n\nAs a result, electricity supply to the affected areas is now expected to be restored by approximately 14:15 hrs.\n\nGPL apologises for the extended interruption and thanks customers for their continued patience and understanding.",
   "images": [],
   "reactions": 10,
-  "comments": 15,
+  "comments": 16,
   "shares": 3,
   "captured_at": "2026-12-18T17:50:02.891026+00:00",
   "type": "restored",
@@ -48,7 +48,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 21,
+  "missing_runs": 22,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -60,7 +60,7 @@
   "published": "2026-12-18T15:56:04+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION - BERBICE\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Onverwagt Substation to replace a defective control cable for one of the switches. \n\nAs a result, customers from Onverwagt to Inverness will experience an interruption in electricity supply between approximately 12:00 hrs to 13:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
   "images": [],
-  "reactions": 24,
+  "reactions": 25,
   "comments": 22,
   "shares": 3,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
@@ -133,7 +133,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 21,
+  "missing_runs": 22,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -186,7 +186,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 37,
+  "missing_runs": 38,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -214,7 +214,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:50:02.891026+00:00"
  },
@@ -249,7 +249,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -282,7 +282,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -314,7 +314,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
