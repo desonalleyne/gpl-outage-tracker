@@ -1,5 +1,36 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797635582",
+  "fb_time": 1797635582,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "FOR IMMEDIATE RELEASE| GPL adds 20 megawatts to the national grid",
+  "published": "2026-12-18T23:13:02+00:00",
+  "text": "FOR IMMEDIATE RELEASE| GPL adds 20 megawatts to the national grid\n\nNew generation at Onverwagt connects directly into the national grid at 13.8 kV and strengthens supply for the holidays\n\n(Georgetown, Guyana. December 18, 2026) The Guyana Power and Light Inc. (GPL) is adding 20 megawatts (MW) of generating capacity to the national grid, the Demerara Berbice Interconnected System (DBIS), from the Onverwagt substation site in West Coast Berbice. The plant connects directly into the grid at 13.8 kilovolts (kV) through two dedicated feeders, so its power flows straight onto the network that serves homes and businesses. The plant will be connected to the grid for tonight's peak.\n\nThis addition comes at the right moment. Electricity demand this year has grown faster than at any time in GPL history. Demand on the DBIS set a record of 270.4 MW on November 11, and peaks in November ran about 20 percent above the same period last year. With cooler temperatures, demand has eased and now averages about 245 MW at peak.\n\nThis addition is expected to cushion supply to the grid through the Christmas season and into the new year. Another 4 MW will be added at Parika before Christmas to support the western side of the grid, and another 5 MW on the Soesdyke-Linden Highway early in 2027 to support the southern side of the grid. GPL is working to have this additional generation available on schedule.\n\nThe plant is a rented solution, supplied by SolarCentury Americas LLC. GPL has contracted it for an initial six months, with the flexibility to extend only if it is still needed. Renting means immediate availability, and the country pays only for the period the capacity is required, while the Government of Guyana completes the permanent new generation, including the 300 MW gas to energy plant at Wales.\n\nThe rental price is 7.4 US cents per kilowatt hour (kWh). It covers the plant, its operation, its maintenance and its spare parts, and excludes fuel and oil, which GPL supplies. GPL pays for the energy delivered to the grid.\n\nThis addition changes no tariff. Electricity rates remain exactly as they are.",
+  "images": [
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/972103258_122217138800585308_2122439501744815618_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vblmyPbIwGEQ7kNvwHiUC5f&_nc_oc=AdphH_oT6RyIyUc6LOz1gtRJ0Qdn2skZOdiN0lZoOKV_O04dvJ4Das0bPY5JOL3KnxY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C6qEC3DEcNoN12pRahA8Gg&oh=00_AQU-i0Pjcc4GmL6iwpkSPVrWvxyhuMXWBgp-OS7CWnerhw&oe=6B2B896C",
+   "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/972103258_122217138800585308_2122439501744815618_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vblmyPbIwGEQ7kNvwHiUC5f&_nc_oc=AdphH_oT6RyIyUc6LOz1gtRJ0Qdn2skZOdiN0lZoOKV_O04dvJ4Das0bPY5JOL3KnxY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C6qEC3DEcNoN12pRahA8Gg&oh=00_AQU-i0Pjcc4GmL6iwpkSPVrWvxyhuMXWBgp-OS7CWnerhw&oe=6B2B896C",
+   "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/972103535_122217138842585308_1468838225510121423_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yilnPK4KzDcQ7kNvwGRjuEH&_nc_oc=AdoG_MKQ9aupvdqYKApypIpFB4j2We6EOitEKiIr85_zr_RsAZx4jftMIC-W7i-5m8E&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C6qEC3DEcNoN12pRahA8Gg&oh=00_AQVmKrzwrTU6y_SBf1sWUI36xtCPnm1bhsCZvSe0saC_lw&oe=6B2B888D"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-18T23:15:03.074441+00:00",
+  "type": "other",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Parika",
+   "Soesdyke",
+   "Linden",
+   "Wales"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797631352",
   "fb_time": 1797631352,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -72,7 +103,7 @@
    "14:15 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -99,7 +130,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 75,
+  "missing_runs": 76,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -129,7 +160,7 @@
    "13:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -156,7 +187,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -190,7 +221,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 75,
+  "missing_runs": 76,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -219,7 +250,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 14,
+  "missing_runs": 15,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:10:03.238975+00:00"
  },
@@ -246,7 +277,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 79,
+  "missing_runs": 80,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -274,7 +305,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 54,
+  "missing_runs": 55,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:50:02.891026+00:00"
  },
@@ -309,7 +340,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -342,7 +373,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -374,7 +405,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -423,7 +454,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -448,7 +479,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 15,
+  "missing_runs": 16,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -475,7 +506,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -503,7 +534,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -530,7 +561,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -559,7 +590,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -586,7 +617,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -615,7 +646,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 182,
+  "missing_runs": 183,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:40:03.597129+00:00"
  },
