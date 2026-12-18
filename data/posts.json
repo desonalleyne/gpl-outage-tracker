@@ -22,7 +22,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -34,8 +34,8 @@
   "published": "2026-12-18T15:56:04+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION - BERBICE\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Onverwagt Substation to replace a defective control cable for one of the switches. \n\nAs a result, customers from Onverwagt to Inverness will experience an interruption in electricity supply between approximately 12:00 hrs to 13:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
   "images": [],
-  "reactions": 20,
-  "comments": 14,
+  "reactions": 21,
+  "comments": 16,
   "shares": 3,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
   "type": "planned",
@@ -107,7 +107,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 9,
+  "missing_runs": 10,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -160,7 +160,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 25,
+  "missing_runs": 26,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -187,7 +187,8 @@
    "Parika"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797604434",
@@ -233,7 +234,7 @@
    "https://scontent-gru1-3.xx.fbcdn.net/v/t39.30808-6/964459335_122217095768585308_7824817720338472837_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Pv6fwc9b_-kQ7kNvwFjZHFP&_nc_oc=Ados3rVPP3gRZp7fWDZliotFzbYkP-vYi7hGWzQ26ja9tT-D7dishBIeiLZrnGCMnVM&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=AyqeaZSaBavkw8QCMlJIvw&oh=00_AQWapUhgbObu6caeSPbmqkukMa8nrmHExtPaVFSXUg7ppQ&oe=6B2B0EC8",
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/954883722_122217095780585308_7637624176224780078_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZA3iuCDxB-EQ7kNvwGxYTXy&_nc_oc=Ado0afMMy0aVOAvDzZMcCERs6eoQfjU6wWYqkPTA1j_AkoeeTjUTSpRdVW1z371RNSw&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=AyqeaZSaBavkw8QCMlJIvw&oh=00_AQXlALYDlBoalEE99P4tfxXQFC4gsGFZLg0pqkrQj1ng9g&oe=6B2AFB87"
   ],
-  "reactions": 6,
+  "reactions": 8,
   "comments": 0,
   "shares": 2,
   "captured_at": "2026-12-18T14:35:03.248957+00:00",
