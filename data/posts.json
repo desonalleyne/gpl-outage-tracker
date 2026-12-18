@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797616061",
+  "fb_time": 1797616061,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – EMERGENCY SERVICE INTERRUPTION (BERBICE)",
+  "published": "2026-12-18T17:47:41+00:00",
+  "text": "UPDATE – EMERGENCY SERVICE INTERRUPTION (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that, due to the nature of the ongoing works at the Onverwagt Substation, additional time is required to safely complete the replacement of the defective control cable.\n\nAs a result, electricity supply to the affected areas is now expected to be restored by approximately 14:15 hrs.\n\nGPL apologises for the extended interruption and thanks customers for their continued patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-18T17:50:02.891026+00:00",
+  "type": "restored",
+  "region": "Berbice",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Onverwagt to Inverness"
+  ],
+  "times": [
+   "14:15 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797611657",
   "fb_time": 1797611657,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -22,7 +48,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -107,7 +133,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -160,7 +186,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 26,
+  "missing_runs": 27,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -188,7 +214,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-18T17:50:02.891026+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797604434",
