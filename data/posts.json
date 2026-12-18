@@ -22,7 +22,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -34,8 +34,8 @@
   "published": "2026-12-18T15:56:04+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION - BERBICE\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Onverwagt Substation to replace a defective control cable for one of the switches. \n\nAs a result, customers from Onverwagt to Inverness will experience an interruption in electricity supply between approximately 12:00 hrs to 13:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
   "images": [],
-  "reactions": 18,
-  "comments": 11,
+  "reactions": 19,
+  "comments": 12,
   "shares": 3,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
   "type": "planned",
@@ -107,7 +107,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 5,
+  "missing_runs": 6,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -119,7 +119,7 @@
   "published": "2026-12-18T15:09:31+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from sections of Leonora, Tuschen, Meten-Meer-Zorg that they are currently experiencing a service interruption due to the distribution feeder tripping on an earth fault.\n\nOur technical teams are working to identify the cause of the fault and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 14,
+  "reactions": 15,
   "comments": 8,
   "shares": 6,
   "captured_at": "2026-12-18T15:10:03.495172+00:00",
@@ -160,7 +160,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 21,
+  "missing_runs": 22,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -173,7 +173,7 @@
   "text": "EMERGENCY SERVICE INTERRUPTION – (WEST COAST DEMERARA)\n\nDear Customers, please be advised that following the commencement of network upgrade works at Parika, GPL's technical teams discovered a defective switch requiring urgent replacement.\n\nAs a result, customers between Courts' Turn and Parika Junction will experience an interruption in electricity supply until approximately 12:00 noon today to facilitate these corrective works. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 9,
-  "comments": 13,
+  "comments": 14,
   "shares": 4,
   "captured_at": "2026-12-18T14:45:03.272060+00:00",
   "type": "planned",
