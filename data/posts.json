@@ -7,7 +7,7 @@
   "published": "2026-12-18T15:56:04+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION - BERBICE\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Onverwagt Substation to replace a defective control cable for one of the switches. \n\nAs a result, customers from Onverwagt to Inverness will experience an interruption in electricity supply between approximately 12:00 hrs to 13:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
   "images": [],
-  "reactions": 5,
+  "reactions": 7,
   "comments": 2,
   "shares": 1,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
@@ -130,7 +130,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -142,7 +142,7 @@
   "published": "2026-12-18T14:40:52+00:00",
   "text": "EMERGENCY SERVICE INTERRUPTION – (WEST COAST DEMERARA)\n\nDear Customers, please be advised that following the commencement of network upgrade works at Parika, GPL's technical teams discovered a defective switch requiring urgent replacement.\n\nAs a result, customers between Courts' Turn and Parika Junction will experience an interruption in electricity supply until approximately 12:00 noon today to facilitate these corrective works. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 7,
+  "reactions": 8,
   "comments": 13,
   "shares": 4,
   "captured_at": "2026-12-18T14:45:03.272060+00:00",
