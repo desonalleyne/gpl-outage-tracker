@@ -22,7 +22,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -36,7 +36,7 @@
   "images": [],
   "reactions": 18,
   "comments": 11,
-  "shares": 2,
+  "shares": 3,
   "captured_at": "2026-12-18T16:00:03.592575+00:00",
   "type": "planned",
   "region": "Berbice",
@@ -107,7 +107,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -119,7 +119,7 @@
   "published": "2026-12-18T15:09:31+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (WEST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from sections of Leonora, Tuschen, Meten-Meer-Zorg that they are currently experiencing a service interruption due to the distribution feeder tripping on an earth fault.\n\nOur technical teams are working to identify the cause of the fault and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 13,
+  "reactions": 14,
   "comments": 8,
   "shares": 6,
   "captured_at": "2026-12-18T15:10:03.495172+00:00",
@@ -160,7 +160,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
