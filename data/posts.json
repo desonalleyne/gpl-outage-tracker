@@ -1,5 +1,34 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797601826",
+  "fb_time": 1797601826,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "EMERGENCY SERVICE INTERRUPTION - EAST COAST DEMERARA",
+  "published": "2026-12-18T13:50:26+00:00",
+  "text": "EMERGENCY SERVICE INTERRUPTION - EAST COAST DEMERARA \n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency works at Columbia to replace a defective SPD switch and repair connections. \n\nAs a result, customers from Low Lands to Bygeval will experience an interruption in electricity supply between approximately 10:00 hrs to 11:00 hrs. \n\nGPL recognises the inconvenience caused by unscheduled service interruptions, however, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nWe apologise for the inconvenience caused and thank our customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/938439121_122217092300585308_8348929339461688555_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1OBr8BDnZHkQ7kNvwHsReoj&_nc_oc=AdrV4iL0sckvMFKmdzS_aurunhhCb927UG3F9rpj3jrMdyd0oU5K2IHdW6H2deGbF84&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=1tRHx7XktOHMy1ZndIRR-Q&oh=00_AQVGUWlBpeYqWwHlqi76IMN-XnCc7FcPUTxa0-P42qjRpw&oe=6B2B1453"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-18T13:55:03.650424+00:00",
+  "type": "planned",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Equipment failure",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Low Lands to Bygeval"
+  ],
+  "times": [
+   "10:00 hrs",
+   "11:00 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797596840",
   "fb_time": 1797596840,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -90,7 +119,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -118,7 +147,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -145,7 +174,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -174,7 +203,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -201,7 +230,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -230,7 +259,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 159,
+  "missing_runs": 160,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:40:03.597129+00:00"
  },
