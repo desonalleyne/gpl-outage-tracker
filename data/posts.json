@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797604852",
+  "fb_time": 1797604852,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "EMERGENCY SERVICE INTERRUPTION – (WEST COAST DEMERARA)",
+  "published": "2026-12-18T14:40:52+00:00",
+  "text": "EMERGENCY SERVICE INTERRUPTION – (WEST COAST DEMERARA)\n\nDear Customers, please be advised that following the commencement of network upgrade works at Parika, GPL's technical teams discovered a defective switch requiring urgent replacement.\n\nAs a result, customers between Courts' Turn and Parika Junction will experience an interruption in electricity supply until approximately 12:00 noon today to facilitate these corrective works. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-18T14:45:03.272060+00:00",
+  "type": "planned",
+  "region": "West Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Planned works",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Courts' Turn to Parika Junction",
+   "Parika"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797604434",
   "fb_time": 1797604434,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -71,7 +96,7 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/938439121_122217092300585308_8348929339461688555_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1OBr8BDnZHkQ7kNvwHsReoj&_nc_oc=AdrV4iL0sckvMFKmdzS_aurunhhCb927UG3F9rpj3jrMdyd0oU5K2IHdW6H2deGbF84&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=1tRHx7XktOHMy1ZndIRR-Q&oh=00_AQVGUWlBpeYqWwHlqi76IMN-XnCc7FcPUTxa0-P42qjRpw&oe=6B2B1453"
   ],
-  "reactions": 1,
+  "reactions": 2,
   "comments": 0,
   "shares": 2,
   "captured_at": "2026-12-18T13:55:03.650424+00:00",
