@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797596840",
+  "fb_time": 1797596840,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "LIGHT UP SAFELY THIS CHRISTMAS!",
+  "published": "2026-12-18T12:27:20+00:00",
+  "text": "LIGHT UP SAFELY THIS CHRISTMAS!\n\nThe Christmas season is here, and as you brighten your homes with festive decorations, remember to make electrical safety a priority!\n\nBefore plugging in your Christmas lights, take a moment to inspect them for:\n\n✅ Damaged or exposed wires.\n\n✅ Broken bulbs.\n\n✅ Loose electrical connections.\n\nDamaged Christmas lights can pose serious electrical hazards, including electric shocks and fires.\n\nThis Christmas, let your lights bring joy, not danger!\n\nGPL encourages everyone to celebrate the festive season safely by practising good electrical safety habits.\n\nA Safe Christmas is a Merry Christmas!",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/938370097_122217085310585308_5784830110775467619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1_kgrYadTx4Q7kNvwERJMI7&_nc_oc=AdrucaEkEqNH6P9rwST5enGJ6CTJ4SIqKrUrskIhfGt9AhFwdQFRaODX2xG0nSLSBgg&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=qyAlnyDlI7Ew3B_7Q4XXXQ&oh=00_AQVg9lXfN5hybYIE4EAZGjDalVgDR8wrXkYkF_u8lNAiKA&oe=6B2AF0E2"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-18T12:30:03.825295+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797593041",
   "fb_time": 1797593041,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -66,7 +90,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -94,7 +118,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -121,7 +145,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -150,7 +174,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -177,7 +201,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 18,
+  "missing_runs": 19,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T11:05:03.390353+00:00"
  },
@@ -206,7 +230,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 142,
+  "missing_runs": 143,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-17T23:40:03.597129+00:00"
  },
