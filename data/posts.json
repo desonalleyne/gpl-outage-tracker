@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797692187",
+  "fb_time": 1797692187,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UNPLUG AFTER THE CHRISTMAS FUN!",
+  "published": "2026-12-19T14:56:27+00:00",
+  "text": "UNPLUG AFTER THE CHRISTMAS FUN!\n\nAs you celebrate the Christmas season with family and friends, remember that practising energy conservation can help you manage your electricity consumption.\n\nAfter enjoying your favourite Christmas movies, music and festivities, make it a habit to:\n\n✅ Switch off televisions, sound systems and other entertainment devices when they are not in use.\n\n✅ Unplug appliances that are not needed, where safe and practical.\n\n✅ Avoid leaving electronic devices on standby for extended periods.\n\n✅ Encourage family members to practise energy-saving habits throughout the festive season.\n\nSmall actions can make a big difference in reducing electricity consumption.\n\nThis Christmas, GPL encourages everyone to celebrate responsibly while making energy conservation a part of their daily routine.\n\nSave Energy, Share the Christmas Cheer!",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t39.30808-6/938767204_122217202862585308_5572325294608784089_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2qWLMycmrYwQ7kNvwEc4Bwt&_nc_oc=AdpMdKA0QgB6m_VovVMvR7nHyOuI2li2lZbd8zbx7QYPixwHDCDCAHXVuEnVQXH2kbc&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=ctfKWkwx91UGlaNFVtCRsA&oh=00_AQU0uArD-rrjbnfehPfdfh1YOblXnEGLeWxzTWiIxNZ8WA&oe=6B2C5A1B"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-19T15:00:03.939409+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797684532",
   "fb_time": 1797684532,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -74,7 +98,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 53,
+  "missing_runs": 54,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T10:40:03.550828+00:00"
  },
@@ -102,7 +126,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 115,
+  "missing_runs": 116,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:30:03.068520+00:00"
  },
@@ -133,7 +157,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 116,
+  "missing_runs": 117,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -162,7 +186,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 116,
+  "missing_runs": 117,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -190,7 +214,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
@@ -218,7 +242,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
