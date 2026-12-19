@@ -8,7 +8,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION UPDATE (ESSEQUIBO COAST)\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers that electricity supply has been restored to the following areas:\n\n- Onderneeming to Riverstown\n- Riverstown to Vilvoorden\n- Vilvoorden to Supenaam\n\nThe service interruptions resulted from reduced generation capacity at the Anna Regina Power Station after Units #2 and #8 (Caterpillar), with a combined capacity of 1.8 megawatts (MW), went offline due to mechanical and electrical defects.\n\nCustomers from Somerset to Charity continue to experience a service interruption.\n\nGPL's technical teams are actively undertaking remedial works to return the affected generating units to service and restore electricity supply to the remaining affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 1,
-  "comments": 0,
+  "comments": 2,
   "shares": 2,
   "captured_at": "2026-12-19T05:30:03.068520+00:00",
   "type": "restored",
@@ -51,7 +51,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:30:03.068520+00:00"
  },
@@ -82,7 +82,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -111,7 +111,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
