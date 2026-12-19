@@ -24,6 +24,32 @@
   "suspected_shedding": []
  },
  {
+  "id": "fb:GuyanaPowerAndLight:1797687255",
+  "fb_time": 1797687255,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "President Irfaan Ali recently toured the Gas-to-Energy Project at Wales, West Bank Demerara, to see firsthand the progress being made on construction.",
+  "published": "2026-12-19T13:34:15+00:00",
+  "text": "President Irfaan Ali recently toured the Gas-to-Energy Project at Wales, West Bank Demerara, to see firsthand the progress being made on construction.",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/969346878_1025586190604567_370325417480259447_n.jpg?stp=dst-jpg_s526x296_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=RRivV9Ymt9sQ7kNvwH4U3mw&_nc_oc=AdrH3iW3Ei5askW_vegNdon6AJIBH23XIa6_lcUc9cCjyavOUogMjDBK675efkfNoNQ&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=wxl587KOcZ2ZgGNNCS-9tQ&oh=00_AQUr4nm1hqDQa0dGbn7IK-Ii2QvZnoxcOYO8WK95dcYaug&oe=6B2C9BD6"
+  ],
+  "reactions": null,
+  "comments": null,
+  "shares": null,
+  "captured_at": "2026-12-19T16:40:03.003904+00:00",
+  "type": "other",
+  "region": "West Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Wales"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797684532",
   "fb_time": 1797684532,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -98,7 +124,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 73,
+  "missing_runs": 74,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T10:40:03.550828+00:00"
  },
@@ -126,7 +152,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:30:03.068520+00:00"
  },
@@ -157,7 +183,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 136,
+  "missing_runs": 137,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -186,7 +212,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 136,
+  "missing_runs": 137,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -214,7 +240,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 130,
+  "missing_runs": 131,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
@@ -242,7 +268,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 130,
+  "missing_runs": 131,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
