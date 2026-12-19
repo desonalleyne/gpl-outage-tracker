@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797647975",
+  "fb_time": 1797647975,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION UPDATE (ESSEQUIBO COAST)",
+  "published": "2026-12-19T02:39:35+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION UPDATE (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers that, in addition to the service interruption affecting Riverstown to Supenaam, customers from Onderneeming to Supenaam are now also affected.\n\nThe interruption is due to Units #2 and #8 (Caterpillar) at the Anna Regina Power Station being offline as a result of mechanical and electrical defects.\n\nThe two generating units have a combined capacity of 1.8 megawatts (MW), and their unavailability has resulted in a reduction in generation capacity along the Essequibo Coast.\n\nGPL's technical teams are actively undertaking remedial works to return the affected units to service and restore electricity supply as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-19T02:40:03.881414+00:00",
+  "type": "unplanned",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Onderneeming to Supenaam",
+   "Anna Regina"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797640581",
   "fb_time": 1797640581,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
