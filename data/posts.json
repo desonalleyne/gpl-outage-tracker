@@ -9,7 +9,7 @@
   "images": [],
   "reactions": 13,
   "comments": 38,
-  "shares": 2,
+  "shares": 3,
   "captured_at": "2026-12-19T00:40:03.769898+00:00",
   "type": "unplanned",
   "region": "Essequibo Coast",
@@ -128,7 +128,7 @@
    "14:15 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -155,7 +155,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -185,7 +185,7 @@
    "13:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -212,7 +212,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 52,
+  "missing_runs": 53,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:05:03.449075+00:00"
  },
@@ -246,7 +246,7 @@
    "15:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 112,
+  "missing_runs": 113,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:05:03.795523+00:00"
  },
@@ -275,7 +275,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 51,
+  "missing_runs": 52,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T22:10:03.238975+00:00"
  },
@@ -302,7 +302,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 116,
+  "missing_runs": 117,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T15:20:03.049669+00:00"
  },
@@ -330,7 +330,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 91,
+  "missing_runs": 92,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T17:50:02.891026+00:00"
  },
@@ -365,7 +365,7 @@
    "14:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 89,
+  "missing_runs": 90,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -398,7 +398,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 89,
+  "missing_runs": 90,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
@@ -430,7 +430,7 @@
    "11:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 89,
+  "missing_runs": 90,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-18T18:00:03.384234+00:00"
  },
