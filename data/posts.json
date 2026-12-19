@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/938712447_122217188222585308_985669515139698294_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ItQc4bD0lZ4Q7kNvwE1hIQu&_nc_oc=Adpu1XLTUaPw95ec92omJA3Qc9DAyYasmH1UDWJ6-9k-M19qkXcKYU8_XIaQfavWRc8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=zCZEaKDNSFCFvUzbhaJ87w&oh=00_AQXJ3w4zDGDzEKlEPyPbEAitic7gOx1L6W9J7sxI6LKKCg&oe=6B2C263D"
   ],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 0,
-  "shares": 1,
+  "shares": 2,
   "captured_at": "2026-12-19T10:05:03.679279+00:00",
   "type": "other",
   "region": null,
@@ -75,7 +75,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:30:03.068520+00:00"
  },
@@ -106,7 +106,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -135,7 +135,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -163,7 +163,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 54,
+  "missing_runs": 55,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
@@ -191,7 +191,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 54,
+  "missing_runs": 55,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
@@ -208,7 +208,7 @@
    "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/972103535_122217138842585308_1468838225510121423_n.jpg?stp=dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yilnPK4KzDcQ7kNvwGRjuEH&_nc_oc=AdoG_MKQ9aupvdqYKApypIpFB4j2We6EOitEKiIr85_zr_RsAZx4jftMIC-W7i-5m8E&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=C6qEC3DEcNoN12pRahA8Gg&oh=00_AQVmKrzwrTU6y_SBf1sWUI36xtCPnm1bhsCZvSe0saC_lw&oe=6B2B888D"
   ],
   "reactions": 39,
-  "comments": 18,
+  "comments": 20,
   "shares": 8,
   "captured_at": "2026-12-18T23:15:03.074441+00:00",
   "type": "other",
