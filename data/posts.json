@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797684532",
+  "fb_time": 1797684532,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "DON'T OVERLOAD YOUR OUTLETS THIS CHRISTMAS!",
+  "published": "2026-12-19T12:48:52+00:00",
+  "text": "DON'T OVERLOAD YOUR OUTLETS THIS CHRISTMAS!\n\nAs you decorate your homes and prepare for the Christmas festivities, GPL reminds you to make electrical safety a priority.\n\nConnecting too many Christmas lights and appliances to a single electrical outlet can cause overheating, increasing the risk of electrical fires.\n\nKeep your home and loved ones safe by following these simple precautions:\n\n✅ Avoid connecting too many electrical devices to one outlet.\n\n✅ Use extension cords and power strips within their recommended capacity.\n\n✅ Check electrical cords and outlets for signs of overheating or damage.\n\n✅ Switch off Christmas lights and decorations before leaving home or going to bed.\n\nThis Christmas, let your celebrations be filled with joy, not electrical hazards!\n\nGPL encourages everyone to practise electrical safety throughout the festive season.\n\nA Safe Christmas is a Merry Christmas!",
+  "images": [
+   "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/936689859_122217202190585308_3434188221160239320_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pwQXtTtBBZ4Q7kNvwHN3KjX&_nc_oc=AdrvS4vFOa1YkrOejOOahpojJTb6M9SQPq96ur_QSIFYQBrXEn7EEsEs_qmwSZ2-5rQ&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=9wlpD6yiaprxNTVl8Kelxw&oh=00_AQWaj0tBuOOf1RqDnJQ3ibCszUvFcgVt-5YmleMjoj744g&oe=6B2C353D"
+  ],
+  "reactions": 1,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-19T12:50:03.765717+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797674630",
   "fb_time": 1797674630,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -50,7 +74,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 27,
+  "missing_runs": 28,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T10:40:03.550828+00:00"
  },
@@ -78,7 +102,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 89,
+  "missing_runs": 90,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:30:03.068520+00:00"
  },
@@ -109,7 +133,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 90,
+  "missing_runs": 91,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -138,7 +162,7 @@
    "01:00 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 90,
+  "missing_runs": 91,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:25:03.291487+00:00"
  },
@@ -166,7 +190,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 84,
+  "missing_runs": 85,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
@@ -194,7 +218,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 84,
+  "missing_runs": 85,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-19T05:55:03.735330+00:00"
  },
