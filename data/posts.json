@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797766108",
+  "fb_time": 1797766108,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "SWITCH OFF BEFORE YOU SLEEP!",
+  "published": "2026-12-20T11:28:28+00:00",
+  "text": "SWITCH OFF BEFORE YOU SLEEP!\n\nAs you light up your home this Christmas, remember to make electrical safety a priority!\n\n✅ Switch off Christmas lights and decorations before going to bed or leaving home.\n\n✅ Reduce the risk of overheating and electrical fires.\n\nThis Christmas, let your lights bring joy, not danger!\n\nA Safe Christmas is a Merry Christmas!",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/938725367_122217303230585308_5155193227158364768_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qq6xxzHC3kwQ7kNvwEcjNDj&_nc_oc=AdrCfLXXXsAJpsotjDbdpWNKrRexfMrw3coePHQ0Z_XH2NF6Os0zmWhxfXrhksfegfo&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=WBK1EHHJXaxyarTbDj_ZUQ&oh=00_AQVrmpnm_muEEnwf83a3YQsiphLgGJApa5bgVZHge13dQg&oe=6B2D88AF"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-20T11:30:03.586560+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797733081",
   "fb_time": 1797733081,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -24,7 +48,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 104,
+  "missing_runs": 105,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T02:55:03.441772+00:00"
  },
@@ -53,7 +77,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 123,
+  "missing_runs": 124,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T01:20:02.993367+00:00"
  },
