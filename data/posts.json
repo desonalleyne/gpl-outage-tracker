@@ -31,7 +31,7 @@
   "published": "2026-12-21T01:39:14+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (BARTICA)\n\nDear Customers in Mongrippa Hill, please be advised that you are currently experiencing a service interruption due to a defective 75 kVA transformer in the area.\n\nGPL’s technical teams have carried out inspections and will replace the defective transformer to restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 2,
   "shares": 1,
   "captured_at": "2026-12-21T01:40:03.309773+00:00",
@@ -77,7 +77,7 @@
    "16:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 117,
+  "missing_runs": 118,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T21:25:03.141849+00:00"
  },
@@ -130,7 +130,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 339,
+  "missing_runs": 340,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T02:55:03.441772+00:00"
  },
@@ -159,7 +159,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 358,
+  "missing_runs": 359,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T01:20:02.993367+00:00"
  },
