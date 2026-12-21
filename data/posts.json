@@ -1,5 +1,33 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797861825",
+  "fb_time": 1797861825,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "EMERGENCY SERVICE INTERRUPTION – WEST DEMERARA",
+  "published": "2026-12-21T14:03:45+00:00",
+  "text": "EMERGENCY SERVICE INTERRUPTION – WEST DEMERARA\n\nDear Customers, please be advised that Guyana Power and Light Inc. (GPL) will be conducting emergency remedial works at Best Village following an accident where a vehicle came into contact with the electricity network. These works will involve the erection of a new pole and the installation of the necessary network components.\n\nAs a result, customers from Best Village to Windsor Forest will experience an interruption in electricity supply from approximately 10:00 hrs to 12:30 hrs to facilitate the completion of these works.\n\nGPL recognises the inconvenience caused by unscheduled service interruptions. However, these measures are necessary to ensure the continued safety, reliability and integrity of the electricity network.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-21T14:05:03.616810+00:00",
+  "type": "planned",
+  "region": "West Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Planned works",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Best Village to Windsor Forest",
+   "Best"
+  ],
+  "times": [
+   "10:00 hrs",
+   "12:30 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797853476",
   "fb_time": 1797853476,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -31,7 +59,7 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/964233034_1171894078919738_5963504597433113434_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oddkOW80rXAQ7kNvwH_ieTZ&_nc_oc=AdqHY8ISgMpR7r4B7ZCMeD3u4VhLtefTgjQ0zrRqfEkJUnO9vqMIX3ob6LlcwSFbehw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=8POLvqMWX1l9BWv-IahWsg&oh=00_AQUQGWnM8bUHeeijhaGMMVXDGUV-IUc7B6_TLBuFC7yUzA&oe=6B2EE971"
   ],
-  "reactions": 4,
+  "reactions": 5,
   "comments": 0,
   "shares": 0,
   "captured_at": "2026-12-21T11:20:03.160912+00:00",
