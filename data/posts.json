@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797851975",
+  "fb_time": 1797851975,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "LIGHT UP YOUR CHRISTMAS WHILE SAVING ENERGY!",
+  "published": "2026-12-21T11:19:35+00:00",
+  "text": "LIGHT UP YOUR CHRISTMAS WHILE SAVING ENERGY!\n\nThis Christmas, make your celebrations brighter and more energy-efficient by choosing LED lights for your festive decorations.\n\n✅ LED lights use less electricity than traditional incandescent lights.\n\n✅ They last longer and help reduce energy consumption.\n\n✅ Switch off your Christmas lights when they are not needed.\n\nWatch GPL's Christmas energy conservation message and make saving energy part of your festive celebrations!\n\nSave Energy, Share the Christmas Cheer!\n\n#GPL #EnergyConservation #ChristmasTips #SaveEnergy #Guyana",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/964233034_1171894078919738_5963504597433113434_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oddkOW80rXAQ7kNvwH_ieTZ&_nc_oc=AdqHY8ISgMpR7r4B7ZCMeD3u4VhLtefTgjQ0zrRqfEkJUnO9vqMIX3ob6LlcwSFbehw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=8POLvqMWX1l9BWv-IahWsg&oh=00_AQUQGWnM8bUHeeijhaGMMVXDGUV-IUc7B6_TLBuFC7yUzA&oe=6B2EE971"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-21T11:20:03.160912+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797833164",
   "fb_time": 1797833164,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -77,7 +101,7 @@
    "16:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T21:25:03.141849+00:00"
  },
