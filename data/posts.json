@@ -8,8 +8,8 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Garden of Eden (GOE) to Timehri and Long Creek that they are currently experiencing a service interruption due to a trip on the distribution feeder supplying these areas.\n\nOur technical teams are investigating the cause of the trip and working to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 17,
-  "comments": 12,
-  "shares": 2,
+  "comments": 13,
+  "shares": 3,
   "captured_at": "2026-12-21T22:00:03.614569+00:00",
   "type": "unplanned",
   "region": "East Bank Demerara",
@@ -139,7 +139,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 58,
+  "missing_runs": 59,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
