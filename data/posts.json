@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797833164",
+  "fb_time": 1797833164,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "STAY COOL WITHOUT WASTING ENERGY THIS CHRISTMAS!",
+  "published": "2026-12-21T06:06:04+00:00",
+  "text": "STAY COOL WITHOUT WASTING ENERGY THIS CHRISTMAS!\n\nAs you enjoy the Christmas festivities, remember that staying cool doesn't have to mean using more electricity!\n\n✅ Set your air conditioner to 24°C where comfortable.\n\n✅ Keep doors and windows closed while your air conditioner is running.\n\n✅ Switch off your air conditioner when it is not needed.\n\nSmall energy-saving habits can make a big difference in managing your electricity consumption.\n\nSave Energy, Share the Christmas Cheer!",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/968909394_122217382544585308_8027620255086335602_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wthGeGUvnhEQ7kNvwEhh4y-&_nc_oc=Adp5sNk9LBC5-QwnZ1Ni1AEiGw0mKCr2a6R3jkQ6XqawiK4GKWDQL9BveLf7nlGVRhQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=ibpDuygd4eN3BiUlL6JYkw&oh=00_AQXU5EaTGg9CeD2tU_TBP6YIUS4RVu4K-7-Cc5wZ26r81g&oe=6B2EA289"
+  ],
+  "reactions": 1,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-21T06:10:03.301958+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797817154",
   "fb_time": 1797817154,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -53,7 +77,7 @@
    "16:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 106,
+  "missing_runs": 107,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T21:25:03.141849+00:00"
  },
@@ -106,7 +130,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 328,
+  "missing_runs": 329,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T02:55:03.441772+00:00"
  },
@@ -135,7 +159,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 347,
+  "missing_runs": 348,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T01:20:02.993367+00:00"
  },
