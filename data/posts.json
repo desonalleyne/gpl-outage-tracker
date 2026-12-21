@@ -52,7 +52,8 @@
    "10:00 hrs",
    "12:30 hrs"
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797853476",
