@@ -11,7 +11,7 @@
   ],
   "reactions": 7,
   "comments": 2,
-  "shares": 5,
+  "shares": 6,
   "captured_at": "2026-12-21T19:05:03.776637+00:00",
   "type": "unplanned",
   "region": "East Coast Demerara",
@@ -79,7 +79,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 22,
+  "missing_runs": 23,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
