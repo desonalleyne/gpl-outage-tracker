@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797910189",
+  "fb_time": 1797910189,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "GPL website temporarily offline",
+  "published": "2026-12-22T03:29:49+00:00",
+  "text": "GPL website temporarily offline\n\nOur public website, gplinc.cọm was defaced twice today, December 21. It has been taken offline and is being rebuilt. It will return once it has been secured and tested.\n\nThe website is hosted separately from our corporate and operational systems. Checks to date have found no impact on those systems.\n\nPlease be cautious of any message or link claiming to be from GPL that asks for passwords or payment details.\n\nWe apologise for the inconvenience and will update you when the site is back.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/977379989_122217476738585308_8841674294110068697_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=apv44oSwFB4Q7kNvwFsVSpg&_nc_oc=Adp9RFtaTVdTLLmtPGSEzxvzgLoWSbDt5aK5NUZXUiM0ZELixXk3YReQS6a5ah0oa34&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=-DpmNxGE8QJHYcmZO7FGTw&oh=00_AQVRFk5BQsXbRzxsb6ufgQFlZ1-_O8lXBuvE5wz4Ls9Rhg&oe=6B2FCD49"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-22T03:30:03.488696+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797892887",
   "fb_time": 1797892887,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -22,7 +46,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -54,7 +78,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -86,7 +110,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -117,7 +141,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -147,7 +171,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -178,7 +202,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
@@ -203,7 +227,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -278,7 +302,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 3,
+  "missing_runs": 4,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -312,7 +336,7 @@
    "16:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 176,
+  "missing_runs": 177,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T21:25:03.141849+00:00"
  },
@@ -365,7 +389,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 393,
+  "missing_runs": 394,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T02:55:03.441772+00:00"
  },
@@ -394,7 +418,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 412,
+  "missing_runs": 413,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T01:20:02.993367+00:00"
  },
