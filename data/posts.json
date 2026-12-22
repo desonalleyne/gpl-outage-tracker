@@ -59,7 +59,7 @@
   ],
   "reactions": 27,
   "comments": 3,
-  "shares": 12,
+  "shares": 13,
   "captured_at": "2026-12-22T03:30:03.488696+00:00",
   "type": "unplanned",
   "region": null,
@@ -94,7 +94,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -126,7 +126,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -158,7 +158,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -189,7 +189,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -219,7 +219,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -250,7 +250,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 164,
+  "missing_runs": 165,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
@@ -275,7 +275,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 105,
+  "missing_runs": 106,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -289,7 +289,7 @@
   "images": [
    "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/964233034_1171894078919738_5963504597433113434_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oddkOW80rXAQ7kNvwH_ieTZ&_nc_oc=AdqHY8ISgMpR7r4B7ZCMeD3u4VhLtefTgjQ0zrRqfEkJUnO9vqMIX3ob6LlcwSFbehw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=8POLvqMWX1l9BWv-IahWsg&oh=00_AQUQGWnM8bUHeeijhaGMMVXDGUV-IUc7B6_TLBuFC7yUzA&oe=6B2EE971"
   ],
-  "reactions": 10,
+  "reactions": 11,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-21T11:20:03.160912+00:00",
