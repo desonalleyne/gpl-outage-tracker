@@ -22,7 +22,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797890338",
@@ -52,7 +54,9 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797882745",
@@ -82,7 +86,9 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797879760",
@@ -111,7 +117,9 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797865387",
@@ -139,7 +147,9 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797861825",
@@ -168,7 +178,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
@@ -193,7 +203,9 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797851975",
@@ -266,7 +278,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797795515",
@@ -298,7 +312,7 @@
    "16:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 174,
+  "missing_runs": 175,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T21:25:03.141849+00:00"
  },
@@ -351,7 +365,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 391,
+  "missing_runs": 392,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T02:55:03.441772+00:00"
  },
@@ -380,7 +394,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 410,
+  "missing_runs": 411,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-20T01:20:02.993367+00:00"
  },
@@ -431,7 +445,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 55,
+  "missing_runs": 56,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T01:45:03.116988+00:00"
  },
