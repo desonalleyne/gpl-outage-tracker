@@ -31,7 +31,7 @@
   "published": "2026-12-22T15:07:06+00:00",
   "text": "ADVISORY – PLANNED SERVICE INTERRUPTION\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers of Mongrippa Hill and Old Housing Scheme that they will experience an interruption in electricity supply for approximately two (2) hours, from 10:30 hrs to 12:30 hrs, to facilitate system improvement works in the area.\n\nThese works are necessary to improve the reliability and quality of electricity service to customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
+  "reactions": 1,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-22T15:10:03.702767+00:00",
@@ -119,7 +119,9 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T15:50:03.918708+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797933644",
