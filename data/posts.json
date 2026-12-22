@@ -27,7 +27,9 @@
    "13:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797954097",
@@ -77,7 +79,9 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797950096",
