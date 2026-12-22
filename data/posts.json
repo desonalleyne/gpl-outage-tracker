@@ -1,5 +1,34 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797956885",
+  "fb_time": 1797956885,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – EMERGENCY SERVICE INTERRUPTION (EAST BANK DEMERARA)",
+  "published": "2026-12-22T16:28:05+00:00",
+  "text": "ADVISORY – EMERGENCY SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers of Providence Blocks 1 and 3, Red Road Providence, Green Acres and Windsor Estate that they will experience an interruption in electricity supply for approximately 45 minutes, from 13:00 hrs to 13:45 hrs.\n\nThis interruption is necessary to facilitate emergency works to replace a broken crossarm brace at Windsor Estate.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/980985804_122217560174585308_4411052181523257139_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_1xxRwaXKUYQ7kNvwGCnDZB&_nc_oc=AdqjR1saeA0DUBz23gOnjBmL-OOQLx6Kr5FvXxLvl7a4A01V24-10ssJfbgEc6J6J6k&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=mLK7W94Y3Hh2G1K4Zfhl4w&oh=00_AQXtIQcEM-mRUSNOIZ92JTgB0f8ZEMQm58rk2kX0kQ371w&oe=6B308E27"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-22T16:30:03.643748+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Equipment failure",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Providence"
+  ],
+  "times": [
+   "13:00 hrs",
+   "13:45 hrs"
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797954097",
   "fb_time": 1797954097,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
