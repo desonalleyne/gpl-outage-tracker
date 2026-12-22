@@ -24,6 +24,30 @@
   "suspected_shedding": []
  },
  {
+  "id": "fb:GuyanaPowerAndLight:1797933644",
+  "fb_time": 1797933644,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "President Irfaan Ali met with the senior leadership of the Guyana Power and Light Inc. (GPL) to review the corporation’s preparedness for the holiday season, as well as the status of critical ongoing ",
+  "published": "2026-12-22T10:00:44+00:00",
+  "text": "President Irfaan Ali met with the senior leadership of the Guyana Power and Light Inc. (GPL) to review the corporation’s preparedness for the holiday season, as well as the status of critical ongoing investment projects.\n\nPresident Ali emphasised the importance of the utility ensuring the availability of adequate generation and stable transmission and distribution (T&D) across its network, so that customers can enjoy the holiday season with minimal disruption to their electricity supply.\n\nHe also reiterated the importance of completing ongoing investment projects on time, including major upgrades to the T&D network and the installations required to ensure the smooth integration of the Gas to Energy project into the grid when it comes on stream in 2027.\n\nPresident Ali was joined at the meeting by Prime Minister Brigadier (rtd) Mark Phillips; Senior Minister in the Office of the President with Responsibility for Finance Dr Ashni Singh; Minister of Public Service, Government Efficiency and Implementation Mr Zulfikar Ally; Director General in the Ministry of Public Utilities and Aviation Mr Alfonso de Armas; and Team Leader of the Executive Management Committee at GPL, Mr Kesh Nandlall.\n\nThe meeting was also attended by GPL’s senior management, as well as the main contractors involved in major projects.",
+  "images": [
+   "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/939743579_1731877668305780_9022352445572231772_n.jpg?stp=dst-jpg_s565x565_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_jCRuj4yKtkQ7kNvwGYHIOL&_nc_oc=AdoYu4KpND_cgYSu9qtSmn9Ev8ztEZ7yMJ87nLUFzaYvCjZ-OC8ZpjDaUK5s3_4oETI&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=qXYQxNdCYwuMDjU-S9bEXA&oh=00_AQWxc68S94dD426iddlHq7ezruJr9opKx40j8x0t40nwzg&oe=6B304CAE"
+  ],
+  "reactions": null,
+  "comments": null,
+  "shares": null,
+  "captured_at": "2026-12-22T11:50:03.768890+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797910189",
   "fb_time": 1797910189,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -70,7 +94,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -102,7 +126,7 @@
    "peak hours",
    "rotation"
   ],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -134,7 +158,7 @@
    "18:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -165,7 +189,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -195,7 +219,7 @@
    "16:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
@@ -226,7 +250,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 162,
+  "missing_runs": 163,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-21T17:55:03.174815+00:00"
  },
@@ -251,7 +275,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 103,
+  "missing_runs": 104,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T03:20:03.294890+00:00"
  },
