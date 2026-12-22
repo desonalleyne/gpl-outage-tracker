@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797954097",
+  "fb_time": 1797954097,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "SMALL ACTIONS, BIG DIFFERENCE THIS CHRISTMAS!",
+  "published": "2026-12-22T15:41:37+00:00",
+  "text": "SMALL ACTIONS, BIG DIFFERENCE THIS CHRISTMAS!\n\nThis Christmas, GPL encourages everyone to make energy conservation part of their celebrations.\n\nSimple changes in our daily habits can help reduce electricity consumption and manage our electricity bills.\n\nSave Energy, Share the Christmas Cheer!\n\n#GPL #EnergyConservation #Christmas2026 #SaveEnergy #Guyana",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/981676063_1438776598054901_4133517825525610321_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=_C8BbgCKtRkQ7kNvwEmQg0b&_nc_oc=AdrWeyIjhGM3jiaD8Ezqu8BGMDbX6CXJi-YTCtIGw40bGihFGsdpA9VbDhhOZzXpJEY&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=X2aDDS3_sl02qvuUIUCKfA&oh=00_AQXAkck6MHKr-dvypW5tgQq2FgvwqU4t229E61otgShIrQ&oe=6B306C08"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-22T15:45:03.662277+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797952026",
   "fb_time": 1797952026,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -94,7 +118,8 @@
   "feeders": [],
   "areas": [],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797933644",
