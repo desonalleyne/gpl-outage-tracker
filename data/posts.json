@@ -22,7 +22,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:15:03.733099+00:00"
  },
@@ -49,7 +49,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 84,
+  "missing_runs": 85,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:10:03.209165+00:00"
  },
@@ -78,7 +78,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 84,
+  "missing_runs": 85,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:10:03.209165+00:00"
  },
@@ -140,7 +140,7 @@
    "13:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 193,
+  "missing_runs": 194,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
@@ -192,7 +192,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 190,
+  "missing_runs": 191,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
@@ -269,7 +269,7 @@
   "suspected_shedding": [],
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T19:30:03.588455+00:00",
-  "missing_runs": 153
+  "missing_runs": 154
  },
  {
   "id": "fb:GuyanaPowerAndLight:1797933644",
