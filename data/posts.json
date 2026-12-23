@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798035464",
+  "fb_time": 1798035464,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "MAKE YOUR CHRISTMAS MERRY AND ENERGY-SMART!",
+  "published": "2026-12-23T14:17:44+00:00",
+  "text": "MAKE YOUR CHRISTMAS MERRY AND ENERGY-SMART!\n\nThis Christmas, brighten your home while keeping energy conservation in mind!\n\n✅ Choose LED Christmas lights, which use less electricity than traditional incandescent lights.\n\n✅ LED lights last longer, making them an energy-efficient option for your festive decorations.\n\n✅ Switch off your Christmas lights when they are not needed.\n\nSmall changes can make a big difference in reducing electricity consumption.\n\nSave Energy, Share the Christmas Cheer!",
+  "images": [
+   "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/938781124_122217652100585308_5898608666939414413_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lFnhXzk31mkQ7kNvwHVIoYj&_nc_oc=AdoZcq5B_X03e9aoAgqFLbyLStOYfX08hurpM2qYIZ3o__v_UByhBwTvdUUSma_0YqU&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=6XQ05VhzGqGC_NmYq_hq3g&oh=00_AQWHpVdWALnd6aQ7elKloqVuj-ob64xDgdzg9KbsM_t9xQ&oe=6B319962"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-23T14:20:03.244166+00:00",
+  "type": "other",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797993965",
   "fb_time": 1797993965,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -22,7 +46,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 134,
+  "missing_runs": 135,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:15:03.733099+00:00"
  },
@@ -49,7 +73,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:10:03.209165+00:00"
  },
@@ -78,7 +102,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 135,
+  "missing_runs": 136,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-23T03:10:03.209165+00:00"
  },
@@ -140,7 +164,7 @@
    "13:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 244,
+  "missing_runs": 245,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
@@ -192,7 +216,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 241,
+  "missing_runs": 242,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
