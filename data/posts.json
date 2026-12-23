@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1797988445",
+  "fb_time": 1797988445,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — WAKENAAM",
+  "published": "2026-12-23T01:14:05+00:00",
+  "text": "ADVISORY — WAKENAAM \n\nDear customers in Wakenaam, please be advised that the service interruption being experienced is due to a trip at our power station. \n\nAll efforts are being made to restore power within the shortest possible time. \n\nAdditional information will be provided in a subsequent post. \n\nWe sincerely apologize for the inconvenience caused.",
+  "images": [],
+  "reactions": 1,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-23T01:15:03.098997+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Wakenaam"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "peak hours"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1797967403",
   "fb_time": 1797967403,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -57,7 +83,7 @@
    "13:45 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
@@ -109,7 +135,7 @@
    "12:30 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-22T18:05:03.239957+00:00"
  },
