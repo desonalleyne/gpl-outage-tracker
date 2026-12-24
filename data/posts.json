@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798071624",
+  "fb_time": 1798071624,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)",
+  "published": "2026-12-24T00:20:24+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Success and Lusignan to Enmore that they are currently experiencing a service interruption due to under frequency on the network. This occurs when the electricity system’s frequency falls below its normal operating level. \n\nOur technical teams are working to restore electricity supply to all affected customers.\n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
+  "images": [],
+  "reactions": 3,
+  "comments": 6,
+  "shares": 2,
+  "captured_at": "2026-12-24T00:25:03.801342+00:00",
+  "type": "unplanned",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "System shutdown",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Lusignan to Success",
+   "Lusignan",
+   "Enmore"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798069247",
   "fb_time": 1798069247,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -8,7 +34,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION \n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Low Lands to Bygeval that they are currently experiencing a service interruption. \n\nOur technical teams are working to identify the cause of the interruption and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 20,
-  "comments": 19,
+  "comments": 21,
   "shares": 4,
   "captured_at": "2026-12-23T23:45:03.986481+00:00",
   "type": "unplanned",
