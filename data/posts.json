@@ -7,8 +7,8 @@
   "published": "2026-12-24T19:07:00+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA/GEORGETOWN)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers in the following areas that they are currently experiencing a service interruption to facilitate corrective works on a defective component at the Garden of Eden Substation:\n\n- A–E Field Sophia\n- Industry to Chateau Margot\n- Garden of Eden to Craig\n\nTechnical teams are continuing to undertake the necessary works to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 2,
-  "comments": 7,
+  "reactions": 4,
+  "comments": 11,
   "shares": 1,
   "captured_at": "2026-12-24T19:10:03.745329+00:00",
   "type": "unplanned",
@@ -34,7 +34,7 @@
   "published": "2026-12-24T15:37:25+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA/GEORGETOWN/ WEST DEMERARA)\n\nDear Customers, please be advised that the following areas are currently experiencing a service interruption to facilitate corrective works on a defective component at the Garden of Eden Substation:\n\n- Industry to Chateau Margot\n- Charlestown, Princess and Louisa Row to North Road and Cummings Street\n- Edinburgh to Best\n- A to E Field Sophia\n\nTechnical teams are continuing to carry out the necessary works to restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 36,
+  "reactions": 38,
   "comments": 60,
   "shares": 9,
   "captured_at": "2026-12-24T15:40:03.842595+00:00",
@@ -79,7 +79,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 16,
+  "missing_runs": 17,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T18:10:03.493002+00:00"
  },
@@ -139,7 +139,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 19,
+  "missing_runs": 20,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:55:03.323600+00:00"
  },
@@ -171,7 +171,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 28,
+  "missing_runs": 29,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:10:03.392857+00:00"
  },
