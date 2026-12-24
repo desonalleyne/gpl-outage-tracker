@@ -7,7 +7,7 @@
   "published": "2026-12-24T21:01:46+00:00",
   "text": "UPDATE – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that restoration of electricity supply has commenced following a trip at the Anna Regina Power Station.\n\nOur technical teams are actively working to restore electricity supply to all remaining affected customers as quickly and safely as possible.\n\nGPL apologises for the continued inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 1,
+  "reactions": 3,
   "comments": 2,
   "shares": 1,
   "captured_at": "2026-12-24T21:05:03.144506+00:00",
@@ -31,7 +31,7 @@
   "published": "2026-12-24T20:28:26+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that they are currently experiencing a service interruption due to a trip at the Anna Regina Power Station.\n\nOur technical teams are investigating the cause of the trip and working to restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 17,
+  "reactions": 19,
   "comments": 17,
   "shares": 3,
   "captured_at": "2026-12-24T20:30:03.810804+00:00",
@@ -73,7 +73,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -105,7 +105,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -133,7 +133,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T18:10:03.493002+00:00"
  },
@@ -166,7 +166,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 10,
+  "missing_runs": 11,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -196,7 +196,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 38,
+  "missing_runs": 39,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:55:03.323600+00:00"
  },
@@ -228,7 +228,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 47,
+  "missing_runs": 48,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:10:03.392857+00:00"
  },
