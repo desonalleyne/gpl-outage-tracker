@@ -1,5 +1,34 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798120074",
+  "fb_time": 1798120074,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)",
+  "published": "2026-12-24T13:47:54+00:00",
+  "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Grove to Nandy and Garden of Eden to Timehri to Long Creek that they are currently experiencing a service interruption due to a defective component at the Garden of Eden substation. \n\nTechnical teams are working to restore electricity supply to all affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 2,
+  "captured_at": "2026-12-24T13:50:03.787578+00:00",
+  "type": "unplanned",
+  "region": "East Bank Demerara",
+  "rules": "2026-11-19a",
+  "cause": "No reason given",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Grove to Nandy",
+   "Garden of Eden",
+   "Timehri",
+   "Long Creek"
+  ],
+  "times": [],
+  "suspected_shedding": [
+   "rotation"
+  ]
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798117753",
   "fb_time": 1798117753,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,8 +36,8 @@
   "published": "2026-12-24T13:09:13+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST BANK DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from GOE to Timehri to Long Creek that they are currently experiencing a service interruption. \n\nOur technical teams are working to identify the cause of the interruption and restore electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 14,
-  "comments": 13,
+  "reactions": 17,
+  "comments": 16,
   "shares": 2,
   "captured_at": "2026-12-24T13:10:04.106248+00:00",
   "type": "unplanned",
@@ -22,7 +51,9 @@
    "Long Creek"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [
+   "rotation"
+  ]
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798115596",
