@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798077472",
+  "fb_time": 1798077472,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – SERVICE INTERRUPTION (EAST COAST DEMERARA)",
+  "published": "2026-12-24T01:57:52+00:00",
+  "text": "UPDATE – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Success that electricity supply has been restored.\n\nTechnical teams are continuing restoration efforts to restore electricity supply to the remaining affected customers from Lusignan to Enmore.\n\nGPL apologises for the inconvenience caused and thanks customers for their continued patience and understanding.",
+  "images": [],
+  "reactions": 1,
+  "comments": 1,
+  "shares": 1,
+  "captured_at": "2026-12-24T02:00:03.864652+00:00",
+  "type": "restored",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Lusignan to Success",
+   "Lusignan to Enmore"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798071624",
   "fb_time": 1798071624,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
