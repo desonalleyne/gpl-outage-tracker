@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798180039",
+  "fb_time": 1798180039,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — SERVICE INTERRUPTION",
+  "published": "2026-12-25T06:27:19+00:00",
+  "text": "ADVISORY — SERVICE INTERRUPTION\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers from 'A' to 'E' Field, Sophia; Industry to Chateau Margot, E.C.D., and Lusignan to Enmore, E.C.D., that the service interruption being experienced is due to a trip of one of our generating units. \n\nOur technical teams are working to restore electricity within the shortest possible time.\n\nGPL sincerely apologises for the inconvenience caused at this time.\n\nAdditional information will be provided in a subsequent post.",
+  "images": [],
+  "reactions": 2,
+  "comments": 2,
+  "shares": 2,
+  "captured_at": "2026-12-25T06:30:03.523928+00:00",
+  "type": "unplanned",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": "Generation shortfall",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [
+   "Sophia",
+   "Lusignan",
+   "Enmore"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798154363",
   "fb_time": 1798154363,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
