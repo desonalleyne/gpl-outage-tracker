@@ -24,7 +24,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 192,
+  "missing_runs": 193,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-25T06:40:03.693414+00:00"
  },
@@ -64,7 +64,7 @@
   ],
   "reactions": 90,
   "comments": 19,
-  "shares": 48,
+  "shares": 49,
   "captured_at": "2026-12-24T22:00:03.415921+00:00",
   "type": "other",
   "region": "Georgetown",
@@ -99,7 +99,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-25T22:35:03.541955+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798146106",
@@ -124,7 +126,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-25T22:35:03.541955+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798144106",
@@ -149,7 +153,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-25T22:35:03.541955+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798139220",
@@ -177,7 +183,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -209,7 +215,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -237,7 +243,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 60,
+  "missing_runs": 61,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T18:10:03.493002+00:00"
  },
@@ -270,7 +276,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T20:35:02.949336+00:00"
  },
@@ -300,7 +306,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 63,
+  "missing_runs": 64,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:55:03.323600+00:00"
  },
@@ -332,7 +338,7 @@
    "10:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 72,
+  "missing_runs": 73,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-24T17:10:03.392857+00:00"
  },
