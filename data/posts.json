@@ -7,7 +7,7 @@
   "published": "2026-12-26T21:34:00+00:00",
   "text": "UPDATE – SERVICE INTERRUPTION (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Mahaicony that they will experience a brief interruption in electricity supply to facilitate technical teams addressing the burning pole at Trafalgar.\n\nThese works are necessary to ensure the safety of the network and facilitate the restoration of electricity supply to all affected customers.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 4,
+  "reactions": 5,
   "comments": 2,
   "shares": 2,
   "captured_at": "2026-12-26T21:35:03.097372+00:00",
@@ -68,7 +68,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T21:25:03.272586+00:00"
  },
@@ -95,7 +95,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -124,7 +124,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -151,7 +151,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 35,
+  "missing_runs": 36,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -181,7 +181,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 69,
+  "missing_runs": 70,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -212,7 +212,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 69,
+  "missing_runs": 70,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -245,7 +245,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 100,
+  "missing_runs": 101,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -272,7 +272,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 108,
+  "missing_runs": 109,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -299,7 +299,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 108,
+  "missing_runs": 109,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -352,7 +352,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 66,
+  "missing_runs": 67,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -380,7 +380,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 184,
+  "missing_runs": 185,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
