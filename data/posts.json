@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798254557",
+  "fb_time": 1798254557,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "PRESS RELEASE — EMERGENCY WORKS ON L17 69kV TRANSMISSION LINE",
+  "published": "2026-12-26T03:09:17+00:00",
+  "text": "PRESS RELEASE — EMERGENCY WORKS ON L17 69kV TRANSMISSION LINE\n\nThe Guyana Power and Light Inc. (GPL) wishes to inform customers that emergency works will be conducted on Saturday, December 26, 2026, between 8:00 a.m. and 12:00 noon, to replace a fractured transmission line pole along the Railway Embankment at Bachelor's Adventure, East Coast Demerara, which was struck by a vehicle.\n\nThe damaged pole forms part of the L17 69kV Transmission Line, which connects the Good Hope and Columbia Substations.\n\nGPL wishes to assure customers that these emergency works will not result in any interruption in electricity supply.\n\nGPL has launched an investigation to determine the circumstances surrounding the collision. The Guyana Police Force (GPF) will also be informed of the incident, and GPL will work collaboratively with the Police to establish the circumstances surrounding the damage.\n\nGPL strongly condemns reckless and negligent driving that places critical electricity infrastructure at risk. Damage of this nature threatens the stability of the electricity network, creates unnecessary repair costs and can disrupt electricity supply to entire communities.\n\nThe Company once again urges vehicle operators to exercise extreme caution on the country's roadways. The consequences of reckless driving extend far beyond the immediate scene of an accident, potentially endangering lives and depriving customers of an essential service.\n\nGPL wishes to make it clear that damage to its infrastructure cannot be treated lightly, and those found responsible must be held accountable in accordance with the law.\n\nGPL thanks customers for their patience and understanding as we undertake these emergency works.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/981974273_969624459437433_4531764708513175547_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=WQ6Q-kiMxx0Q7kNvwGgihTL&_nc_oc=Adoy5WY3Oof20zdpTAIzbjJ91j8YK_IwFAQaH6X5v3AluTzOsFLob9QWgTard1q-0co&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=ZLMM5va1Tj78Rp7CHihltQ&oh=00_AQWJqUV1dhTxyTwlIjMnVw--9YpApeYoWnFpvpW_j43Wyg&oe=6B34F4A8"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-26T03:10:03.144572+00:00",
+  "type": "unplanned",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": "Third-party contact",
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "08:00 a.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798254231",
   "fb_time": 1798254231,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -7,9 +33,9 @@
   "published": "2026-12-26T03:03:51+00:00",
   "text": "UPDATE — ESSEQUIBO COAST\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that the fire at the Anna Regina Power Station has been brought under control, and our teams have managed to commence incremental restoration of electricity supply. \n\nElectricity has since been restored to customers from Anna Regina to Lima and Anna Regina to La Union. \n\nA team of senior GPL officials is currently en route to the location to assess the situation and oversee the ongoing restoration efforts.\n\nAdditional updates will be provided as restoration progresses.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 0,
+  "reactions": 4,
   "comments": 0,
-  "shares": 1,
+  "shares": 3,
   "captured_at": "2026-12-26T03:05:03.132964+00:00",
   "type": "restored",
   "region": "Essequibo Coast",
@@ -32,7 +58,7 @@
   "published": "2026-12-26T02:10:12+00:00",
   "text": "ADVISORY — ESSEQUIBO COAST\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that the service interruption being experienced is due to a trip at the power station, where a fire has been confirmed in one section of the facility.\n\nThe Guyana Fire Service is currently at the scene responding to the incident.\n\nAn assessment will be conducted once it is safe to do so, after which additional information on the scope of works required and the estimated time for restoration of electricity supply will be provided in a subsequent advisory.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 15,
+  "reactions": 16,
   "comments": 11,
   "shares": 10,
   "captured_at": "2026-12-26T02:15:03.235477+00:00",
