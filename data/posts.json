@@ -46,7 +46,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -75,7 +75,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -102,7 +102,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -132,7 +132,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 54,
+  "missing_runs": 55,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -163,7 +163,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 54,
+  "missing_runs": 55,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -196,7 +196,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 85,
+  "missing_runs": 86,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -223,7 +223,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -250,7 +250,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 93,
+  "missing_runs": 94,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -303,7 +303,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 51,
+  "missing_runs": 52,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -331,7 +331,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 169,
+  "missing_runs": 170,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
@@ -347,7 +347,7 @@
   ],
   "reactions": 509,
   "comments": 139,
-  "shares": 99,
+  "shares": 100,
   "captured_at": "2026-12-26T04:55:03.951052+00:00",
   "type": "restored",
   "region": "Essequibo Coast",
@@ -414,7 +414,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
