@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798260733",
+  "fb_time": 1798260733,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "𝐖𝐀𝐓𝐂𝐇 | 𝐆𝐏𝐋 𝐏𝐑𝐎𝐕𝐈𝐃𝐄𝐒 𝐔𝐏𝐃𝐀𝐓𝐄 𝐅𝐑𝐎𝐌 𝐀𝐍𝐍𝐀 𝐑𝐄𝐆𝐈𝐍𝐀 𝐏𝐎𝐖𝐄𝐑 𝐒𝐓𝐀𝐓𝐈𝐎𝐍",
+  "published": "2026-12-26T04:52:13+00:00",
+  "text": "𝐖𝐀𝐓𝐂𝐇 | 𝐆𝐏𝐋 𝐏𝐑𝐎𝐕𝐈𝐃𝐄𝐒 𝐔𝐏𝐃𝐀𝐓𝐄 𝐅𝐑𝐎𝐌 𝐀𝐍𝐍𝐀 𝐑𝐄𝐆𝐈𝐍𝐀 𝐏𝐎𝐖𝐄𝐑 𝐒𝐓𝐀𝐓𝐈𝐎𝐍\n\nGPL’s Executive Management Committee Team Leader, Mr. Kesh Nandlall, and Director of Safety and Support Services, Mr. Gary Hall, provide an update following the fire at the Anna Regina Power Station.\n\nWith approximately 80 per cent of the Essequibo Coast repowered at the time of the update, GPL’s technical team is working to restore electricity to the remaining affected customers before the end of the night.\n\nMr. Nandlall also outlined plans to bring additional generating capacity to the coast to replace the damaged engine and support the electricity supply.",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/980811530_1785396069807818_5916787287359888012_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=z7Mq9La9OqoQ7kNvwGYrCpk&_nc_oc=Adpw_TTQD57hgEmg8Ez7rL9_vHi5cnL01F39TnPkCjsaTK3z-xwZ_oLKQJyHcDQFmM0&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=7dggXoowZjYRJgKC7KIAcw&oh=00_AQWPEVjwxGxzZWbmJptdL-AhuK9GsrCtT4YO7i6xc9jKoQ&oe=6B352AAC"
+  ],
+  "reactions": 1,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-26T04:55:03.951052+00:00",
+  "type": "restored",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Anna Regina"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798259995",
   "fb_time": 1798259995,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
