@@ -1,5 +1,35 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798290765",
+  "fb_time": 1798290765,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "ADVISORY — KINGSTON, NORTH AND SOUTH CUMMINGSBURG",
+  "published": "2026-12-26T13:12:45+00:00",
+  "text": "ADVISORY — KINGSTON, NORTH AND SOUTH CUMMINGSBURG\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in Kingston, North and South Cummingsburg, Georgetown, that the service interruption being experienced is due to emergency works to repair a burnt yellow phase at the junction of Waterloo and New Market Streets.\n\nElectricity supply is expected to be restored by 10:15 a.m.\n\nWhile we recognise the inconvenience and frustration caused by unplanned service interruptions, we assure customers that our technical teams are working diligently to resolve the issue and restore electricity supply as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
+  "images": [
+   "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/976953434_122217988718585308_6223741969824882117_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_GjP8pRkOsQ7kNvwH7rDIa&_nc_oc=AdrF7raClQtp4qAYfN_AuRT6vqu6VIRWHWGAOVbfp3Vuh2bbk-bvk1lqFrNL7vKHSpw&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=NcH2pv1hQhTcFo12ettUqg&oh=00_AQUEW5VJHf8wpQDWlArgWdMhBLg1u0SfTUOhd-MJj3n2yg&oe=6B359C31"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-26T13:15:03.352947+00:00",
+  "type": "restored",
+  "region": "Georgetown",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Kingston",
+   "North",
+   "South Cummingsburg"
+  ],
+  "times": [
+   "10:15 a.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798277556",
   "fb_time": 1798277556,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -22,7 +52,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -49,7 +79,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 4,
+  "missing_runs": 5,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -127,7 +157,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
@@ -141,8 +171,8 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/980811530_1785396069807818_5916787287359888012_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=z7Mq9La9OqoQ7kNvwGYrCpk&_nc_oc=Adpw_TTQD57hgEmg8Ez7rL9_vHi5cnL01F39TnPkCjsaTK3z-xwZ_oLKQJyHcDQFmM0&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=7dggXoowZjYRJgKC7KIAcw&oh=00_AQWPEVjwxGxzZWbmJptdL-AhuK9GsrCtT4YO7i6xc9jKoQ&oe=6B352AAC"
   ],
-  "reactions": 325,
-  "comments": 83,
+  "reactions": 326,
+  "comments": 86,
   "shares": 76,
   "captured_at": "2026-12-26T04:55:03.951052+00:00",
   "type": "restored",
