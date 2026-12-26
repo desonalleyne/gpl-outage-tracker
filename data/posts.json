@@ -9,9 +9,9 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/976953434_122217988718585308_6223741969824882117_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_GjP8pRkOsQ7kNvwH7rDIa&_nc_oc=AdrF7raClQtp4qAYfN_AuRT6vqu6VIRWHWGAOVbfp3Vuh2bbk-bvk1lqFrNL7vKHSpw&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=NcH2pv1hQhTcFo12ettUqg&oh=00_AQUEW5VJHf8wpQDWlArgWdMhBLg1u0SfTUOhd-MJj3n2yg&oe=6B359C31"
   ],
-  "reactions": 2,
+  "reactions": 3,
   "comments": 0,
-  "shares": 1,
+  "shares": 2,
   "captured_at": "2026-12-26T13:15:03.352947+00:00",
   "type": "restored",
   "region": "Georgetown",
@@ -52,7 +52,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -79,7 +79,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 7,
+  "missing_runs": 8,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -157,7 +157,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 86,
+  "missing_runs": 87,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
@@ -171,8 +171,8 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/980811530_1785396069807818_5916787287359888012_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=z7Mq9La9OqoQ7kNvwGYrCpk&_nc_oc=Adpw_TTQD57hgEmg8Ez7rL9_vHi5cnL01F39TnPkCjsaTK3z-xwZ_oLKQJyHcDQFmM0&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=7dggXoowZjYRJgKC7KIAcw&oh=00_AQWPEVjwxGxzZWbmJptdL-AhuK9GsrCtT4YO7i6xc9jKoQ&oe=6B352AAC"
   ],
-  "reactions": 338,
-  "comments": 89,
+  "reactions": 345,
+  "comments": 91,
   "shares": 77,
   "captured_at": "2026-12-26T04:55:03.951052+00:00",
   "type": "restored",
