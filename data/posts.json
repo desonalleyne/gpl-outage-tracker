@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798310472",
+  "fb_time": 1798310472,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE – WAKENAAM",
+  "published": "2026-12-26T18:41:12+00:00",
+  "text": "UPDATE – WAKENAAM\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers between Belle Plaine, Maria's Pleasure and Zeelandia, Wakenaam, that electricity supply has been fully restored to all affected customers.\n\nGPL apologises for the prolonged inconvenience caused and thanks customers for their continued patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-26T18:45:03.022413+00:00",
+  "type": "restored",
+  "region": null,
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Wakenaam"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798308037",
   "fb_time": 1798308037,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -99,7 +123,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 31,
+  "missing_runs": 32,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -130,7 +154,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 31,
+  "missing_runs": 32,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -163,7 +187,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 62,
+  "missing_runs": 63,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -190,7 +214,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -217,7 +241,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 70,
+  "missing_runs": 71,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
