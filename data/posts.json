@@ -1,5 +1,32 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798295653",
+  "fb_time": 1798295653,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE — EMERGENCY WORKS ON L17 69kV TRANSMISSION LINE",
+  "published": "2026-12-26T14:34:13+00:00",
+  "text": "UPDATE — EMERGENCY WORKS ON L17 69kV TRANSMISSION LINE\n\nThe Guyana Power and Light Inc. (GPL) wishes to inform customers that emergency works to replace the damaged transmission line pole along the Railway Embankment at Bachelor's Adventure, East Coast Demerara, are now 50 percent complete.\n\nThe damaged pole, which was struck by a vehicle, forms part of the L17 69kV Transmission Line, which connects the Good Hope and Columbia Substations on the East Coast of Demerara.\n\nWorks commenced at 9:00 a.m. today, Saturday, December 26, 2026, and are expected to conclude at 1:00 p.m.\n\nNo customer has been affected by these works.",
+  "images": [
+   "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/980665792_122217995504585308_643138884116165237_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IOFwljLHSg0Q7kNvwHjQJpB&_nc_oc=AdrXOJnj7RRbKhIucBT1YavcaubXlXLQ_3jfaLA4hOlQZCeTi2mX76Z46pgy7hUQhIA&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=ADwHzz8EAAAA&_nc_gid=ijdCben8ynFY21udfRj7cQ&oh=00_AQWYJqG8uTo0dIKtozZBdQtOVwq05OqFIHoIqkMzxa_EzQ&oe=6B358FBA"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-26T14:35:03.743187+00:00",
+  "type": "update",
+  "region": "East Coast Demerara",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "09:00 a.m.",
+   "01:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798292499",
   "fb_time": 1798292499,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -56,7 +83,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 12,
+  "missing_runs": 13,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -83,7 +110,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -110,7 +137,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 20,
+  "missing_runs": 21,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -150,7 +177,7 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t39.30808-6/981277348_122217957848585308_4820958693378570126_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yWw0JH7PetEQ7kNvwHmtw1M&_nc_oc=AdrRxAZBlyy7KGGl4mUWPzsJd46kLXMvyyWX2NjMMUTYI1GhSeCYC4-TgqH8HBdO3tc&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=Osj3oJDq31-HOlG1KPdLfg&oh=00_AQUsCbrsWbXCS2N9-Oqc7xeA2nmNJxvSUOG0eZUP1iUBVw&oe=6B351BD8"
   ],
-  "reactions": 15,
+  "reactions": 16,
   "comments": 0,
   "shares": 2,
   "captured_at": "2026-12-26T05:15:03.122354+00:00",
@@ -188,7 +215,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 99,
+  "missing_runs": 100,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
@@ -202,8 +229,8 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/980811530_1785396069807818_5916787287359888012_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=z7Mq9La9OqoQ7kNvwGYrCpk&_nc_oc=Adpw_TTQD57hgEmg8Ez7rL9_vHi5cnL01F39TnPkCjsaTK3z-xwZ_oLKQJyHcDQFmM0&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=7dggXoowZjYRJgKC7KIAcw&oh=00_AQWPEVjwxGxzZWbmJptdL-AhuK9GsrCtT4YO7i6xc9jKoQ&oe=6B352AAC"
   ],
-  "reactions": 400,
-  "comments": 107,
+  "reactions": 401,
+  "comments": 108,
   "shares": 83,
   "captured_at": "2026-12-26T04:55:03.951052+00:00",
   "type": "restored",
