@@ -7,8 +7,8 @@
   "published": "2026-12-27T02:00:22+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (EAST COAST DEMERARA)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Lusignan to Enmore that they are currently experiencing a service interruption due to under-frequency on the network. This occurs when the electricity system’s frequency falls below its normal operating level. \n\nOur technical teams are working to restore electricity supply to all affected customers.\n\nWe apologize for the inconvenience caused and thank customers for their patience and understanding.",
   "images": [],
-  "reactions": 14,
-  "comments": 9,
+  "reactions": 17,
+  "comments": 15,
   "shares": 1,
   "captured_at": "2026-12-27T02:05:03.117278+00:00",
   "type": "unplanned",
@@ -46,7 +46,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T22:20:03.307560+00:00"
  },
@@ -71,7 +71,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 48,
+  "missing_runs": 49,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T22:20:03.307560+00:00"
  },
@@ -98,7 +98,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 59,
+  "missing_runs": 60,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T21:25:03.272586+00:00"
  },
@@ -125,7 +125,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -154,7 +154,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -181,7 +181,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 87,
+  "missing_runs": 88,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -211,7 +211,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 121,
+  "missing_runs": 122,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -242,7 +242,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 121,
+  "missing_runs": 122,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -275,7 +275,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 152,
+  "missing_runs": 153,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -302,7 +302,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 160,
+  "missing_runs": 161,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -329,7 +329,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 160,
+  "missing_runs": 161,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -382,7 +382,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 118,
+  "missing_runs": 119,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -410,7 +410,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 236,
+  "missing_runs": 237,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T06:25:03.441611+00:00"
  },
@@ -493,7 +493,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 83,
+  "missing_runs": 84,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
