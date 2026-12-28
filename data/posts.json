@@ -7,7 +7,7 @@
   "published": "2026-12-27T23:07:03+00:00",
   "text": "UPDATE – POWER RESTORED (BERBICE)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers from Onverwagt to Inverness that remedial works on the pole damaged by fire have been completed, and electricity supply has been restored to all affected customers.\n\nGPL thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 3,
+  "reactions": 4,
   "comments": 0,
   "shares": 2,
   "captured_at": "2026-12-27T23:10:03.438099+00:00",
@@ -127,7 +127,7 @@
    "13:00 hrs"
   ],
   "suspected_shedding": [],
-  "missing_runs": 73,
+  "missing_runs": 74,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T18:05:03.763706+00:00"
  },
@@ -159,7 +159,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 140,
+  "missing_runs": 141,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T12:30:03.917829+00:00"
  },
@@ -186,7 +186,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 159,
+  "missing_runs": 160,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T10:55:02.985586+00:00"
  },
@@ -213,7 +213,7 @@
   "suspected_shedding": [
    "rotation"
   ],
-  "missing_runs": 159,
+  "missing_runs": 160,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T10:55:02.985586+00:00"
  },
@@ -238,7 +238,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T10:10:03.321617+00:00"
  },
@@ -266,7 +266,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 168,
+  "missing_runs": 169,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T10:10:03.321617+00:00"
  },
@@ -293,7 +293,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 261,
+  "missing_runs": 262,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-27T02:25:03.572380+00:00"
  },
@@ -320,7 +320,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 310,
+  "missing_runs": 311,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T22:20:03.307560+00:00"
  },
@@ -345,7 +345,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 310,
+  "missing_runs": 311,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T22:20:03.307560+00:00"
  },
@@ -372,7 +372,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 321,
+  "missing_runs": 322,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T21:25:03.272586+00:00"
  },
@@ -399,7 +399,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 349,
+  "missing_runs": 350,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -428,7 +428,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 349,
+  "missing_runs": 350,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -455,7 +455,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 349,
+  "missing_runs": 350,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T19:05:03.300365+00:00"
  },
@@ -485,7 +485,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 383,
+  "missing_runs": 384,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -516,7 +516,7 @@
    "01:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 383,
+  "missing_runs": 384,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T16:15:03.280310+00:00"
  },
@@ -549,7 +549,7 @@
    "10:15 a.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 414,
+  "missing_runs": 415,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:40:03.607803+00:00"
  },
@@ -576,7 +576,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 422,
+  "missing_runs": 423,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
@@ -603,7 +603,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 422,
+  "missing_runs": 423,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-26T13:00:03.860873+00:00"
  },
