@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798538874",
+  "fb_time": 1798538874,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "UPDATE — SERVICE INTERRUPTION (ESSEQUIBO COAST)",
+  "published": "2026-12-29T10:07:54+00:00",
+  "text": "UPDATE — SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers along the Essequibo Coast that electricity supply has been restored to the majority of affected customers, with the exception of those from Riverstown to Supenaam. \n\nTechnical teams are continuing restoration efforts to repower the remaining affected customers.\n\nGPL apologises for the continued inconvenience and thanks customers for their patience and understanding.",
+  "images": [],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 1,
+  "captured_at": "2026-12-29T10:10:03.185979+00:00",
+  "type": "restored",
+  "region": "Essequibo Coast",
+  "rules": "2026-11-19a",
+  "cause": null,
+  "feeder_offline": false,
+  "feeders": [],
+  "areas": [
+   "Riverstown to Supenaam"
+  ],
+  "times": [],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798509769",
   "fb_time": 1798509769,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -37,7 +61,7 @@
   "images": [
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/982512471_122218232210585308_4032520992896790523_n.jpg?stp=dst-jpg_s565x565_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wuiW7eTneZIQ7kNvwFVrJs5&_nc_oc=AdplRG1Rz6C4p-LC1DvnjUmj2qBchdfA-bYEhD0YS6NY2ell0t51P_LF8p_HCTK_xFg&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=ZxR-zKlXtIhGg69KRFIODA&oh=00_AQaxGpjYcbYJsF3YJCxMDbipBhXqJuwSGaUNQHpTP3126A&oe=6B38BF82"
   ],
-  "reactions": 36,
+  "reactions": 38,
   "comments": 17,
   "shares": 24,
   "captured_at": "2026-12-29T00:15:03.772244+00:00",
@@ -80,7 +104,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -112,7 +136,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -147,7 +171,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -177,7 +201,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -204,7 +228,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -231,7 +255,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -256,7 +280,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 119,
+  "missing_runs": 120,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
