@@ -7,8 +7,8 @@
   "published": "2026-12-29T02:02:49+00:00",
   "text": "ADVISORY — ESSEQUIBO COAST\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in Somerset to Charity, Henrietta, Richmond Housing Scheme, Anna Regina Housing Scheme, Lima Sands, Mainstay and Bush Lot that the service interruption currently being experienced is due to the reduced generation capacity following an electrical issue affecting a breaker on one of our generators. \n\nOur technical teams are working to resolve the issue and restore electricity as soon as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 7,
-  "comments": 8,
+  "reactions": 8,
+  "comments": 16,
   "shares": 2,
   "captured_at": "2026-12-29T02:05:03.215240+00:00",
   "type": "unplanned",
@@ -35,7 +35,7 @@
    "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/982512471_122218232210585308_4032520992896790523_n.jpg?stp=dst-jpg_s565x565_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wuiW7eTneZIQ7kNvwFVrJs5&_nc_oc=AdplRG1Rz6C4p-LC1DvnjUmj2qBchdfA-bYEhD0YS6NY2ell0t51P_LF8p_HCTK_xFg&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=ADwHzz8EAAAA&_nc_gid=ZxR-zKlXtIhGg69KRFIODA&oh=00_AQaxGpjYcbYJsF3YJCxMDbipBhXqJuwSGaUNQHpTP3126A&oe=6B38BF82"
   ],
   "reactions": 11,
-  "comments": 5,
+  "comments": 6,
   "shares": 11,
   "captured_at": "2026-12-29T00:15:03.772244+00:00",
   "type": "other",
@@ -77,7 +77,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -109,7 +109,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -144,7 +144,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -174,7 +174,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -201,7 +201,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -228,7 +228,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -253,7 +253,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 24,
+  "missing_runs": 25,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
