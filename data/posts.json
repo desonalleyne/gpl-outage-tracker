@@ -8,7 +8,7 @@
   "text": "ADVISORY — ESSEQUIBO COAST\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers in Dartmouth, Reliance, Bounty Hall to Charity, Henrietta, Richmond Housing Scheme, Anna Regina Housing Scheme, Lima Sands, Mainstay and Bush Lot that the service interruption currently being experienced is due to the reduced generation capacity following an electrical issue affecting a breaker on one of our generators. \n\nOur technical teams are working to resolve the issue and restore electricity supply to all affected customers. \n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 25,
-  "comments": 38,
+  "comments": 39,
   "shares": 4,
   "captured_at": "2026-12-29T02:05:03.215240+00:00",
   "type": "unplanned",
@@ -80,7 +80,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -112,7 +112,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -147,7 +147,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -177,7 +177,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -204,7 +204,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -231,7 +231,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
@@ -256,7 +256,7 @@
   "areas": [],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 110,
+  "missing_runs": 111,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T00:20:03.874675+00:00"
  },
