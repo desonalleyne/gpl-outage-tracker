@@ -1,5 +1,31 @@
 [
  {
+  "id": "fb:GuyanaPowerAndLight:1798645161",
+  "fb_time": 1798645161,
+  "link": "https://www.facebook.com/GuyanaPowerAndLight",
+  "title": "EMERGENCY WORKS -  EAST BERBICE",
+  "published": "2026-12-30T15:39:21+00:00",
+  "text": "EMERGENCY WORKS -  EAST BERBICE\n\nThe Guyana Power and Light Inc. (GPL) wishes to advise customers that an emergency pole removal exercise along the L21 69kV Transmission Line, connecting the Onverwagt and Canefield Substations, will be conducted today, Wednesday, December 30, 2026.\n\nThe line will be taken out of service to safely facilitate these works, which are absolutely necessary to strengthen the transmission infrastructure and prevent transmission line trips that have the potential to cause unplanned service interruptions. The removal of these old poles is an important step towards improving the stability of the network and ensuring a more reliable electricity supply for customers.\n\nAs a result, customers in sections of East Berbice will experience an interruption in their electricity supply from 12:00 noon to 3:00 p.m.\n\nGPL sincerely apologises for the temporary inconvenience these works may cause and appreciates the patience and understanding of customers as we undertake these essential improvements.",
+  "images": [
+   "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/983028993_1168258799168501_3208335581870555661_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mgrArDTiptwQ7kNvwGOcEyO&_nc_oc=AdoYAv-BfJl9G9QaVAyY0sYMr_1plrDtZu-hlXC8Selw-X3v9LnxZgirHPVmbR_Ylw8&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=EqYScsg_LN2I_VKe-nCGsw&oh=00_AQaznbUqYUGEWk2A9TCnat0054HMJFowb9nqPo8d7BBK9Q&oe=6B3B038E"
+  ],
+  "reactions": 0,
+  "comments": 0,
+  "shares": 0,
+  "captured_at": "2026-12-30T15:40:03.488477+00:00",
+  "type": "unplanned",
+  "region": "East Berbice",
+  "rules": "2026-11-19a",
+  "cause": "Equipment failure",
+  "feeder_offline": true,
+  "feeders": [],
+  "areas": [],
+  "times": [
+   "03:00 p.m."
+  ],
+  "suspected_shedding": []
+ },
+ {
   "id": "fb:GuyanaPowerAndLight:1798641678",
   "fb_time": 1798641678,
   "link": "https://www.facebook.com/GuyanaPowerAndLight",
@@ -59,7 +85,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/982504102_122218381946585308_1706517537616185212_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-VBMaSZ8P34Q7kNvwHvDne9&_nc_oc=AdpQSCpfnaspb2IbCKiY4N-gtNpdIeoHEuoNvmjTpiUHw4ZvjqRdZEoN6jK6GgMaxQY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=iSgj2UKXweHd-jAtOyL_Og&oh=00_AQbVMadu36yQd0nCM239lEThP2Shbg-Urkrl-34sGaC_FQ&oe=6B3AEDE4"
   ],
-  "reactions": 5,
+  "reactions": 6,
   "comments": 4,
   "shares": 8,
   "captured_at": "2026-12-30T14:15:03.588585+00:00",
