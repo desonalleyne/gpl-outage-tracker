@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/985691966_122218394150585308_250123283348739015_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fRsJFJp4jywQ7kNvwFcrqIk&_nc_oc=AdowDEg5hvekxqu4MyAk5E_sN9pC2QjfdqgY1kNa1sWCnS3WNf_aJ7yt4sIFIpBMSfc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=TsgtuaF5VyAhdZMz1lR2ig&oh=00_AQaDeMpRsxzvta0GFaMyoTL44VmYinAUYCMQcTmIBgFLyA&oe=6B3B0D03"
   ],
-  "reactions": 4,
+  "reactions": 5,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-30T16:40:03.503260+00:00",
@@ -46,9 +46,9 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/983028993_1168258799168501_3208335581870555661_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mgrArDTiptwQ7kNvwGOcEyO&_nc_oc=AdoYAv-BfJl9G9QaVAyY0sYMr_1plrDtZu-hlXC8Selw-X3v9LnxZgirHPVmbR_Ylw8&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=EqYScsg_LN2I_VKe-nCGsw&oh=00_AQaznbUqYUGEWk2A9TCnat0054HMJFowb9nqPo8d7BBK9Q&oe=6B3B038E"
   ],
-  "reactions": 15,
+  "reactions": 17,
   "comments": 4,
-  "shares": 4,
+  "shares": 5,
   "captured_at": "2026-12-30T15:40:03.488477+00:00",
   "type": "unplanned",
   "region": "East Berbice",
@@ -87,7 +87,9 @@
    "12:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-30T17:10:03.869469+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798640694",
@@ -112,7 +114,9 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 1
+  "missing_runs": 2,
+  "deleted_from_source": true,
+  "deleted_seen_at": "2026-12-30T17:10:03.869469+00:00"
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798639931",
