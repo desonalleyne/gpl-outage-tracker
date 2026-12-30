@@ -9,7 +9,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/985691966_122218394150585308_250123283348739015_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fRsJFJp4jywQ7kNvwFcrqIk&_nc_oc=AdowDEg5hvekxqu4MyAk5E_sN9pC2QjfdqgY1kNa1sWCnS3WNf_aJ7yt4sIFIpBMSfc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=TsgtuaF5VyAhdZMz1lR2ig&oh=00_AQaDeMpRsxzvta0GFaMyoTL44VmYinAUYCMQcTmIBgFLyA&oe=6B3B0D03"
   ],
-  "reactions": 3,
+  "reactions": 4,
   "comments": 0,
   "shares": 1,
   "captured_at": "2026-12-30T16:40:03.503260+00:00",
@@ -46,8 +46,8 @@
   "images": [
    "https://scontent-gru1-3.xx.fbcdn.net/v/t15.5256-10/983028993_1168258799168501_3208335581870555661_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mgrArDTiptwQ7kNvwGOcEyO&_nc_oc=AdoYAv-BfJl9G9QaVAyY0sYMr_1plrDtZu-hlXC8Selw-X3v9LnxZgirHPVmbR_Ylw8&_nc_zt=23&_nc_ht=scontent-gru1-3.xx&edm=ADwHzz8EAAAA&_nc_gid=EqYScsg_LN2I_VKe-nCGsw&oh=00_AQaznbUqYUGEWk2A9TCnat0054HMJFowb9nqPo8d7BBK9Q&oe=6B3B038E"
   ],
-  "reactions": 13,
-  "comments": 3,
+  "reactions": 15,
+  "comments": 4,
   "shares": 4,
   "captured_at": "2026-12-30T15:40:03.488477+00:00",
   "type": "unplanned",
@@ -86,7 +86,8 @@
   "times": [
    "12:00 p.m."
   ],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798640694",
@@ -110,7 +111,8 @@
    "Anna Regina"
   ],
   "times": [],
-  "suspected_shedding": []
+  "suspected_shedding": [],
+  "missing_runs": 1
  },
  {
   "id": "fb:GuyanaPowerAndLight:1798639931",
@@ -122,7 +124,7 @@
   "images": [
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/982504102_122218381946585308_1706517537616185212_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-VBMaSZ8P34Q7kNvwHvDne9&_nc_oc=AdpQSCpfnaspb2IbCKiY4N-gtNpdIeoHEuoNvmjTpiUHw4ZvjqRdZEoN6jK6GgMaxQY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=iSgj2UKXweHd-jAtOyL_Og&oh=00_AQbVMadu36yQd0nCM239lEThP2Shbg-Urkrl-34sGaC_FQ&oe=6B3AEDE4"
   ],
-  "reactions": 8,
+  "reactions": 9,
   "comments": 5,
   "shares": 13,
   "captured_at": "2026-12-30T14:15:03.588585+00:00",
