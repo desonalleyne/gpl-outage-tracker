@@ -8,7 +8,7 @@
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that the interruption in electricity supply is due to a trip at the Anna Regina Power Station.\n\nIncremental restoration of electricity supply has commenced, while GPL’s technical teams continue working to determine the cause of the trip and restore electricity to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
   "reactions": 0,
-  "comments": 0,
+  "comments": 2,
   "shares": 1,
   "captured_at": "2026-12-30T14:25:03.503872+00:00",
   "type": "unplanned",
@@ -34,7 +34,7 @@
    "https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/982504102_122218381946585308_1706517537616185212_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-VBMaSZ8P34Q7kNvwHvDne9&_nc_oc=AdpQSCpfnaspb2IbCKiY4N-gtNpdIeoHEuoNvmjTpiUHw4ZvjqRdZEoN6jK6GgMaxQY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=ADwHzz8EAAAA&_nc_gid=iSgj2UKXweHd-jAtOyL_Og&oh=00_AQbVMadu36yQd0nCM239lEThP2Shbg-Urkrl-34sGaC_FQ&oe=6B3AEDE4"
   ],
   "reactions": 3,
-  "comments": 1,
+  "comments": 2,
   "shares": 5,
   "captured_at": "2026-12-30T14:15:03.588585+00:00",
   "type": "unplanned",
@@ -57,7 +57,7 @@
   "published": "2026-12-30T09:58:30+00:00",
   "text": "ADVISORY – SERVICE INTERRUPTION (ESSEQUIBO COAST)\n\nGuyana Power and Light Inc. (GPL) wishes to advise customers on the Essequibo Coast that they are currently experiencing an interruption in electricity supply due to a trip at the Anna Regina Power Station.\n\nGPL’s technical teams are working to determine the cause of the trip and restore electricity supply to all affected customers as quickly and safely as possible.\n\nGPL apologises for the inconvenience caused and thanks customers for their patience and understanding.",
   "images": [],
-  "reactions": 23,
+  "reactions": 24,
   "comments": 29,
   "shares": 2,
   "captured_at": "2026-12-30T10:00:03.414220+00:00",
@@ -98,7 +98,7 @@
   "suspected_shedding": [
    "peak hours"
   ],
-  "missing_runs": 90,
+  "missing_runs": 91,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T23:15:03.111402+00:00"
  },
@@ -125,7 +125,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 193,
+  "missing_runs": 194,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T14:40:03.295618+00:00"
  },
@@ -156,7 +156,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 245,
+  "missing_runs": 246,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-29T10:20:03.117885+00:00"
  },
