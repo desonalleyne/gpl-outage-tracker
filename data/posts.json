@@ -48,7 +48,7 @@
   ],
   "reactions": 22,
   "comments": 4,
-  "shares": 6,
+  "shares": 7,
   "captured_at": "2026-12-30T15:40:03.488477+00:00",
   "type": "unplanned",
   "region": "East Berbice",
@@ -87,7 +87,7 @@
    "12:00 p.m."
   ],
   "suspected_shedding": [],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-30T17:10:03.869469+00:00"
  },
@@ -114,7 +114,7 @@
   ],
   "times": [],
   "suspected_shedding": [],
-  "missing_runs": 11,
+  "missing_runs": 12,
   "deleted_from_source": true,
   "deleted_seen_at": "2026-12-30T17:10:03.869469+00:00"
  },
